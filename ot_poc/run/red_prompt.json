@@ -1,0 +1,9 @@
+{
+  "method": "red_prompt",
+  "tau": null,
+  "eta": 0.0,
+  "seconds": 26.909320099999604,
+  "nfe": 40,
+  "peak_mib": 6000,
+  "injection": []
+}

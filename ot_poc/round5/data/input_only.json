@@ -1,0 +1,127 @@
+{
+  "source": "fixed_round3_candidates",
+  "steps": [
+    {
+      "step": 4,
+      "w": 0.9377644432910771,
+      "b": 0.04699371209984867,
+      "old_input_defect": 0.7922326892438182,
+      "ray": {
+        "status": "ok",
+        "input_distortion": 2.9776504823518923,
+        "midpoint_defect": 0.7042993901690487,
+        "probe_distance_ratio": 1.4294129361854642,
+        "off_physical_ray": 4.618967110236505
+      },
+      "grid": {
+        "status": "ok",
+        "input_distortion": 2.9776504823518923,
+        "midpoint_defect": 0.017925443512023635,
+        "probe_distance_ratio": 1.9990309648451339,
+        "off_physical_ray": 6.250026844816428
+      },
+      "old": {
+        "gram": [
+          [
+            0.9999996061048393,
+            -0.06581531217018666
+          ],
+          [
+            -0.06581531217018666,
+            5.048356696962194
+          ]
+        ],
+        "fit_error": 0.24285252600199597,
+        "motion_error": 0.8634732618441368,
+        "motion_cos": 0.5535368925938325,
+        "predicted_metric": 7851.0289305725955,
+        "actual_metric": 81022.41799575453,
+        "metric_ratio": 0.09689946467635636,
+        "anchor_prediction_error": 0.007541422100241531,
+        "guard_prediction_error": 0.011908570799798408
+      }
+    },
+    {
+      "step": 5,
+      "w": 0.9514443106349408,
+      "b": 0.020857753709130226,
+      "old_input_defect": 0.8882968296670094,
+      "ray": {
+        "status": "ok",
+        "input_distortion": 3.67118557084681,
+        "midpoint_defect": 0.7031451662230519,
+        "probe_distance_ratio": 1.4166972346098519,
+        "off_physical_ray": 6.903738159026565
+      },
+      "grid": {
+        "status": "ok",
+        "input_distortion": 3.67118557084681,
+        "midpoint_defect": 0.014983479578439525,
+        "probe_distance_ratio": 1.9993258033803383,
+        "off_physical_ray": 8.638015178444249
+      },
+      "old": {
+        "gram": [
+          [
+            0.9999993598521002,
+            -0.1855417475653575
+          ],
+          [
+            -0.1855417475653575,
+            7.867694232075379
+          ]
+        ],
+        "fit_error": 0.3981963833879232,
+        "motion_error": 0.9285978528412482,
+        "motion_cos": 0.5016714183003207,
+        "predicted_metric": 5044.3471969902075,
+        "actual_metric": 197594.17098122535,
+        "metric_ratio": 0.02552882593621399,
+        "anchor_prediction_error": 0.0035969355778907464,
+        "guard_prediction_error": 0.0021213682668303896
+      }
+    },
+    {
+      "step": 11,
+      "w": 0.9619004611853127,
+      "b": 0.003377076971895283,
+      "old_input_defect": 0.9294790841009196,
+      "ray": {
+        "status": "ok",
+        "input_distortion": 3.025536553387612,
+        "midpoint_defect": 0.7006375842565187,
+        "probe_distance_ratio": 1.4243875679916023,
+        "off_physical_ray": 4.9183571999075015
+      },
+      "grid": {
+        "status": "ok",
+        "input_distortion": 3.025536553387612,
+        "midpoint_defect": 0.02356904397894559,
+        "probe_distance_ratio": 1.9983294062113597,
+        "off_physical_ray": 6.514658835627642
+      },
+      "old": {
+        "gram": [
+          [
+            0.9999994024522761,
+            -0.8382874521252233
+          ],
+          [
+            -0.8382874521252233,
+            13.504059888623079
+          ]
+        ],
+        "fit_error": 0.5740953214004472,
+        "motion_error": 0.972752746292937,
+        "motion_cos": 0.40821920108879145,
+        "predicted_metric": 2034.5606514406397,
+        "actual_metric": 481681.5569343167,
+        "metric_ratio": 0.004223870775517522,
+        "anchor_prediction_error": 0.019154810606657323,
+        "guard_prediction_error": 0.01294596431833969
+      }
+    }
+  ],
+  "new_nfe": 0,
+  "input_only": true
+}

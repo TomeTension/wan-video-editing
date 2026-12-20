@@ -1,0 +1,119 @@
+{
+  "arm": "e2.8125_l2.6875",
+  "seed": 42,
+  "cfg": 5.0,
+  "astd": false,
+  "base": "white",
+  "total_steps": 20,
+  "early_eta": 2.8125,
+  "late_eta": 2.6875,
+  "first_late": 4,
+  "seconds": 35.27996019999955,
+  "nfe": 60,
+  "steps": [
+    {
+      "step": 0,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 1,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 2,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 3,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 4,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 5,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 6,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 7,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 8,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 9,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 10,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 11,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 12,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 13,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 14,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 15,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 16,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 17,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 18,
+      "eta": 2.6875,
+      "calls": 3
+    },
+    {
+      "step": 19,
+      "eta": 2.6875,
+      "calls": 3
+    }
+  ],
+  "event": null,
+  "peak_mib": 6005.7626953125,
+  "decodes": 1,
+  "final": "f07de4c7d47aa81b19f00764fbac98745e1b6f5f63471e2eaa456782475b5336"
+}

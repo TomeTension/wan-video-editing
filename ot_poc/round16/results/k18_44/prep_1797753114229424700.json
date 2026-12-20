@@ -1,0 +1,19 @@
+{
+  "scene": "k18",
+  "seed": 44,
+  "source": "aafb5a3fa67e008a41beba2845b1d4bdb44b9d9a3c0b0a9f4167ec81f2974fb0",
+  "noise": "c2df06a70d4349c9f7952288cdbc51181247f3e1051ebb8c2afd98884bd2e2b2",
+  "control": "13e0c6241dc5b8e070359b0a7c69a9b21f112bba1e05ae1d112f984e0a37b187",
+  "latent": "40e6cb68de33dbfc30f1b2c6123edc277fdabe6fc85952dedd2c5f2ac40bde30",
+  "mirror": false,
+  "text": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "27aaa8b3904bd5dbc9c4f1b50cbc2c0f4f188d86a6512375dba30276541d49e3",
+    "d041fbc74780212be344e04a486f7c5e51d280187d03c4295b61af3b7adb4529"
+  ],
+  "stamp": "bbd14d2b45e8f08b8d79a0d96b91f01cdc85d038dcfe1afeb14f9c92b4ae4ded",
+  "nfe": 0,
+  "seconds": 4.520389899989823,
+  "peak_mib": 6015.35888671875,
+  "finished": "2026-12-20T15:51:54+08:00"
+}

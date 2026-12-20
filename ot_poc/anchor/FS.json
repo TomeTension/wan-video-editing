@@ -1,0 +1,10 @@
+{
+  "method": "FS",
+  "tau": null,
+  "eta": 5.0,
+  "seconds": 26.909320099999604,
+  "nfe": 40,
+  "peak_mib": 6000,
+  "injection": [],
+  "reused": "red_prompt"
+}

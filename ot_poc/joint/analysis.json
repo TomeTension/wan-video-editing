@@ -1,0 +1,73 @@
+{
+  "support_vs_ler": {
+    "all": {
+      "n": 20,
+      "pearson": 0.9770820277414427,
+      "spearman": 0.393984962406015
+    },
+    "steps_0_3": {
+      "n": 4,
+      "pearson": 0.9763640325532448,
+      "spearman": 1.0
+    },
+    "steps_4_19": {
+      "n": 16,
+      "pearson": 0.4722404360221883,
+      "spearman": -0.18529411764705883
+    },
+    "steps_5_19": {
+      "n": 15,
+      "pearson": -0.32837105923020754,
+      "spearman": -0.4392857142857142
+    },
+    "steps_6_19": {
+      "n": 14,
+      "pearson": -0.467565777874371,
+      "spearman": -0.48571428571428577
+    },
+    "differences": {
+      "n": 19,
+      "pearson": 0.9448158472325194,
+      "spearman": 0.419298245614035
+    },
+    "differences_after_4": {
+      "n": 15,
+      "pearson": 0.3408704001553663,
+      "spearman": -0.1714285714285714
+    },
+    "ler_dilated": {
+      "n": 20,
+      "pearson": 0.9727502634089683,
+      "spearman": 0.38345864661654133
+    },
+    "ler_eroded": {
+      "n": 20,
+      "pearson": 0.9809019419304917,
+      "spearman": 0.40751879699248117
+    }
+  },
+  "online_gain_vs_applied_direction_drop_pp": {
+    "n": 0,
+    "pearson": null,
+    "spearman": null
+  },
+  "offline_gain_vs_proposed_direction_drop_pp": {
+    "n": 3,
+    "pearson": 0.9826605345119244,
+    "spearman": 1.0
+  },
+  "offline_gain_vs_response_drop_pp": {
+    "n": 3,
+    "pearson": 0.9994411489555244,
+    "spearman": 1.0
+  },
+  "threshold": 0.49932417251097133,
+  "early_cos": 0.7841788157722488,
+  "probed": 3,
+  "accepted": 0,
+  "comparison_T2": {
+    "equal": true,
+    "changed_pixels": 0,
+    "max_channel_delta": 0
+  }
+}

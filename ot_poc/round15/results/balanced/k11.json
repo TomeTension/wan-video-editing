@@ -1,0 +1,40 @@
+{
+  "scene": "k11",
+  "seed": 42,
+  "source": "7f3dc3eaeb2b3b011ebc62a2626b09a01a0fc6e7a491fb7730639fbd5fd14db3",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "1cddd5c446d1ef39cae079c53de18b27285de5c4cff458c9b31677441c9c99c2",
+  "latent": "88656275b8eefa8c319dfcbe34be7c2f94f8122ec287f54f7ee27b8f05f062ec",
+  "mirror": false,
+  "stamp": "e43ba5ef998082eada9e11be78464f0096cdbf212f11fb595633244be28d79f5",
+  "words": [
+    "The original white SUV on the left of the convertible is now unchanged. The original dark burgundy convertible on the right of the SUV is now unchanged.",
+    "The original white SUV on the left of the convertible is now bright red. The original dark burgundy convertible on the right of the SUV is now unchanged.",
+    "The original white SUV on the left of the convertible is now unchanged. The original dark burgundy convertible on the right of the SUV is now bright red.",
+    "The original white SUV on the left of the convertible is now bright red. The original dark burgundy convertible on the right of the SUV is now bright red."
+  ],
+  "embeddings": [
+    "b19e2d63d78056b6dc2722e3c5efc3652650cedd83d750f51a4ad23883a6f364",
+    "9dc99481d98669eafda22d4344e7a9a8aa09b3e0a172dfc3366dfc2d12abfc7c",
+    "f3c6c4c6a141e8bea6483b07d6e99794016acef1a97f114b657399f177e536b0",
+    "4c373fae6ce6166f8da645e6fb1b9f7facc5d3d202f1ce593cf2da247595aeab"
+  ],
+  "mode": "balanced",
+  "steps": [
+    9,
+    15
+  ],
+  "sigmas": [
+    0.7853399515151978,
+    0.4996665418148041
+  ],
+  "states": [
+    "98d3dce360e2cb3e73f99b3d41bbd1ec69b205987e7a973c7069712bb4a83ef0",
+    "bfb192b470f5ba0c54710c5fb550dae5fab836f76d8e1896f6bd976376023f25"
+  ],
+  "file": "b5337541a8475521a9540931ef0b9022a639ad961eacb3db22f82b4783b84be6",
+  "nfe": 8,
+  "seconds": 8.7438567999925,
+  "peak_mib": 5758.47802734375,
+  "finished": "2026-12-20T15:23:37+08:00"
+}

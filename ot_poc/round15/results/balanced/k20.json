@@ -1,0 +1,40 @@
+{
+  "scene": "k20",
+  "seed": 42,
+  "source": "3c9868bab02cf24df0573009ff33bb032ff924ed00553c70c7cab024e1ae27de",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "d83a76a90b00bb82e561e06865c80dbb3f8f209af7038237761375ea593033b6",
+  "latent": "54567f37df52f4e9e8eb6ac71dc6129fd0586825fb063c8dfe517d5f40724286",
+  "mirror": false,
+  "stamp": "e43ba5ef998082eada9e11be78464f0096cdbf212f11fb595633244be28d79f5",
+  "words": [
+    "The original white hatchback in the left lane by the guardrail is now unchanged. The original silver hatchback in the lane immediately to its right is now unchanged.",
+    "The original white hatchback in the left lane by the guardrail is now bright red. The original silver hatchback in the lane immediately to its right is now unchanged.",
+    "The original white hatchback in the left lane by the guardrail is now unchanged. The original silver hatchback in the lane immediately to its right is now bright red.",
+    "The original white hatchback in the left lane by the guardrail is now bright red. The original silver hatchback in the lane immediately to its right is now bright red."
+  ],
+  "embeddings": [
+    "b97bb0de9bcae5dc955bdd9a5d9fdbae01a320506e31587dca0c0a520f1e5b1d",
+    "e156b76faa0de76c38544f2a01a1ee7af9eba9c8fde8c9321971703271339d42",
+    "4e81bab48fe1a968b61ff0270ff24b9213da44c47a7b41367b39cc8d7a7081f2",
+    "07356288fedad33d2b245212aa4d462d59e0ce71bafcccc9365c015e48f5c842"
+  ],
+  "mode": "balanced",
+  "steps": [
+    9,
+    15
+  ],
+  "sigmas": [
+    0.7853399515151978,
+    0.4996665418148041
+  ],
+  "states": [
+    "2b54d46a82fe68b67ecc05bb3ecebc3e2996bffe9d5ddf10f81f1bfc95305c1d",
+    "ed1529a6401f73237c3bf493269f6896a04355e0dab987f02693e0cb50b46e3e"
+  ],
+  "file": "6154e0cb1d52c7c8feb4e7a1f880e3bd89c0a4d692a3a07bd16285748eb979fe",
+  "nfe": 8,
+  "seconds": 8.73676699999487,
+  "peak_mib": 5758.47802734375,
+  "finished": "2026-12-20T15:23:54+08:00"
+}

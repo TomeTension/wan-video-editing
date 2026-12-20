@@ -1,0 +1,40 @@
+{
+  "scene": "k18",
+  "seed": 42,
+  "source": "aafb5a3fa67e008a41beba2845b1d4bdb44b9d9a3c0b0a9f4167ec81f2974fb0",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "13e0c6241dc5b8e070359b0a7c69a9b21f112bba1e05ae1d112f984e0a37b187",
+  "latent": "40e6cb68de33dbfc30f1b2c6123edc277fdabe6fc85952dedd2c5f2ac40bde30",
+  "mirror": false,
+  "stamp": "e43ba5ef998082eada9e11be78464f0096cdbf212f11fb595633244be28d79f5",
+  "words": [
+    "A street scene. The large hatchback on the left in the foreground is light silver. The smaller car ahead on the right is black.",
+    "A street scene. The large hatchback on the left in the foreground is bright red. The smaller car ahead on the right is black.",
+    "A street scene. The large hatchback on the left in the foreground is light silver. The smaller car ahead on the right is bright red.",
+    "A street scene. The large hatchback on the left in the foreground is bright red. The smaller car ahead on the right is bright red."
+  ],
+  "embeddings": [
+    "da86fe99e83d607bd9ffedd53aac7cacba942389c896ddf6810cd4019ba42adb",
+    "f75cc7607857bbff7a48d9d34631ecefbdac89d83ab1c1d9c0749e19f57c758d",
+    "d572d66eb492280a4dd5b3e5c79800e38c2e82f23f9866db0fcaaed977384c68",
+    "5387819b9b9af64039cd4b1afc58a9c218f9a68ef5944face1b03246ea9570de"
+  ],
+  "mode": "main",
+  "steps": [
+    9,
+    15
+  ],
+  "sigmas": [
+    0.7853399515151978,
+    0.4996665418148041
+  ],
+  "states": [
+    "091288bfff1485164489fd470df394618b337b9a5414b898cc5f750a0071044a",
+    "d2e72daf3ef44c0d890a85aac672d875c4199650da116074650767a4ca82fc89"
+  ],
+  "file": "bef04ba0587a954dfca1b0e0203f2ccea30763a8d3b20cd47dad5318b7b8ad35",
+  "nfe": 8,
+  "seconds": 8.737721999990754,
+  "peak_mib": 5758.47802734375,
+  "finished": "2026-12-20T15:21:25+08:00"
+}

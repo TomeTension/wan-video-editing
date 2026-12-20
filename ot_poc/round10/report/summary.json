@@ -1,0 +1,15 @@
+{
+  "shapes": {
+    "videos": 320,
+    "pairs": 320,
+    "frames": 2720,
+    "by_source": 190,
+    "macro": 76,
+    "costs": 189
+  },
+  "nfe": 8372,
+  "seconds": 5349.827473799953,
+  "peak_mib": 6011.00927734375,
+  "replay_nfe": 405,
+  "replay_seconds": 259.8079751000114
+}

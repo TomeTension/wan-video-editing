@@ -1,0 +1,122 @@
+{
+  "scene": "car-turn",
+  "hist": "R",
+  "arm": "BM",
+  "q": 0.8,
+  "k": 3,
+  "seed": 42,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "branch_input": "2a6f56b0fee2b9a634e3fba345e0bb5383e9bf90f0bc18af9c6ab15e6dcf44c8",
+  "mask_source": "B",
+  "nfe": 48,
+  "steps": [
+    {
+      "i": 3,
+      "applied": 18.611316680908203,
+      "ordinary": null,
+      "bright": 22.338205337524414
+    },
+    {
+      "i": 4,
+      "applied": 24.829219818115234,
+      "ordinary": null,
+      "bright": 27.87765884399414
+    },
+    {
+      "i": 5,
+      "applied": 23.784690856933594,
+      "ordinary": null,
+      "bright": 26.806562423706055
+    },
+    {
+      "i": 6,
+      "applied": 17.718982696533203,
+      "ordinary": null,
+      "bright": 21.165103912353516
+    },
+    {
+      "i": 7,
+      "applied": 13.621598243713379,
+      "ordinary": null,
+      "bright": 17.496726989746094
+    },
+    {
+      "i": 8,
+      "applied": 10.402359008789062,
+      "ordinary": null,
+      "bright": 14.840729713439941
+    },
+    {
+      "i": 9,
+      "applied": 8.174154281616211,
+      "ordinary": null,
+      "bright": 13.17031192779541
+    },
+    {
+      "i": 10,
+      "applied": 6.706636428833008,
+      "ordinary": null,
+      "bright": 12.346266746520996
+    },
+    {
+      "i": 11,
+      "applied": 5.876281261444092,
+      "ordinary": null,
+      "bright": 11.784538269042969
+    },
+    {
+      "i": 12,
+      "applied": 5.42767858505249,
+      "ordinary": null,
+      "bright": 11.593475341796875
+    },
+    {
+      "i": 13,
+      "applied": 5.279002666473389,
+      "ordinary": null,
+      "bright": 11.858019828796387
+    },
+    {
+      "i": 14,
+      "applied": 5.214293479919434,
+      "ordinary": null,
+      "bright": 12.160724639892578
+    },
+    {
+      "i": 15,
+      "applied": 5.319789409637451,
+      "ordinary": null,
+      "bright": 12.786410331726074
+    },
+    {
+      "i": 16,
+      "applied": 5.630589008331299,
+      "ordinary": null,
+      "bright": 13.708481788635254
+    },
+    {
+      "i": 17,
+      "applied": 6.120090484619141,
+      "ordinary": null,
+      "bright": 15.193925857543945
+    },
+    {
+      "i": 18,
+      "applied": 6.9972052574157715,
+      "ordinary": null,
+      "bright": 17.78733253479004
+    },
+    {
+      "i": 19,
+      "applied": 8.822734832763672,
+      "ordinary": null,
+      "bright": 23.856138229370117
+    }
+  ],
+  "alias": null,
+  "verified": null,
+  "rgb": "e0c6e563cb7cc8d9df42b44dd1ff486f2206962403cd6665159fe54c37ce3f91",
+  "seconds": 30.33189080000011,
+  "peak_mib": 6017.60009765625,
+  "finished": "2026-12-20T06:15:03+08:00"
+}

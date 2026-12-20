@@ -1,0 +1,20 @@
+{
+  "steps": [
+    0,
+    3,
+    4,
+    5,
+    11
+  ],
+  "prompts": [
+    "A bright white car driving along a road surrounded by trees.",
+    "低质量，过曝，模糊，扭曲，变形，闪烁，重影，重复物体，文字，字幕，水印，边框，噪点，画面抖动",
+    "A red car driving along a road surrounded by trees.",
+    "A white car driving along a road surrounded by trees."
+  ],
+  "white_embedding_exact": true,
+  "nfe": 10,
+  "seconds": 5.733647099999871,
+  "sha256": "47168e4301bef4ac7a2f5b6486bae46062127de54952318f0b4e36c93a8d96f6",
+  "trace_sha256": "d8403f51d55fd3112e7e502153421e0af81dea0935b0f00ca0e3a4bb470163c2"
+}

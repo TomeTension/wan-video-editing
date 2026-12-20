@@ -1,0 +1,21 @@
+{
+  "round": 14,
+  "created_bj": "2026-12-20 11:06",
+  "seed": 42,
+  "sources": [
+    "k00",
+    "k09",
+    "k11",
+    "k15",
+    "k18",
+    "k19",
+    "k20"
+  ],
+  "arms": [
+    "ON",
+    "NO"
+  ],
+  "reference": "Original O uses the original road surrounded by trees, N ends at road. The two components of d always use the same description.",
+  "method": "At each step in each trajectory use n+5(w_base-n)+2.8125*(bright_direction-white_direction). Source and noise fixed. Independent schedules. OO=R11 BU and NN=R13 NU. New ON and NO cost 80 each standalone, use R11 exact predictions at initial state and share new N step 0; bill actual costs separately.",
+  "decision": "Exploratory, prompted by R13 first seed. Include all seven in order, no selection on drop or recovery. If time limit reached, stop before a new pair. No individual instances treated as a clean new test set. Use both R and G=R-W_base. A=NO-OO, D=ON-OO, I=NN-NO-ON+OO. Also symmetric main effects. Include all exits and other labeled-car response. Interventions on model conditions, not isolation of an individual word meaning."
+}

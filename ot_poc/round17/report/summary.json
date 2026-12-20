@@ -1,0 +1,21 @@
+{
+  "gated": {
+    "Binding": 0.009523334205707465,
+    "pos": 3,
+    "both_joint": 0,
+    "both_prefer": 1
+  },
+  "text": {
+    "Binding": 0.09180135108392451,
+    "pos": 5,
+    "both_joint": 0,
+    "both_prefer": 2
+  },
+  "binding_criterion": false,
+  "scenes": 5,
+  "new": 65,
+  "zero": 5,
+  "seconds": 1629.1423055000196,
+  "nfe": 2575,
+  "peak_mib": 6016.76708984375
+}

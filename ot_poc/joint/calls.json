@@ -1,0 +1,371 @@
+{
+  "calls": [
+    {
+      "n": 0,
+      "step": 0,
+      "condition": 3
+    },
+    {
+      "n": 1,
+      "step": 0,
+      "condition": 1
+    },
+    {
+      "n": 2,
+      "step": 0,
+      "condition": 2
+    },
+    {
+      "n": 3,
+      "step": 1,
+      "condition": 3
+    },
+    {
+      "n": 4,
+      "step": 1,
+      "condition": 1
+    },
+    {
+      "n": 5,
+      "step": 1,
+      "condition": 2
+    },
+    {
+      "n": 6,
+      "step": 2,
+      "condition": 3
+    },
+    {
+      "n": 7,
+      "step": 2,
+      "condition": 1
+    },
+    {
+      "n": 8,
+      "step": 2,
+      "condition": 2
+    },
+    {
+      "n": 9,
+      "step": 3,
+      "condition": 3
+    },
+    {
+      "n": 10,
+      "step": 3,
+      "condition": 1
+    },
+    {
+      "n": 11,
+      "step": 3,
+      "condition": 2
+    },
+    {
+      "n": 12,
+      "step": 4,
+      "condition": 3
+    },
+    {
+      "n": 13,
+      "step": 4,
+      "condition": 1
+    },
+    {
+      "n": 14,
+      "step": 4,
+      "condition": 2
+    },
+    {
+      "n": 15,
+      "step": 5,
+      "condition": 3
+    },
+    {
+      "n": 16,
+      "step": 5,
+      "condition": 3
+    },
+    {
+      "n": 17,
+      "step": 5,
+      "condition": 2
+    },
+    {
+      "n": 18,
+      "step": 5,
+      "condition": 3
+    },
+    {
+      "n": 19,
+      "step": 5,
+      "condition": 3
+    },
+    {
+      "n": 20,
+      "step": 5,
+      "condition": 1
+    },
+    {
+      "n": 21,
+      "step": 5,
+      "condition": 2
+    },
+    {
+      "n": 22,
+      "step": 6,
+      "condition": 3
+    },
+    {
+      "n": 23,
+      "step": 6,
+      "condition": 3
+    },
+    {
+      "n": 24,
+      "step": 6,
+      "condition": 2
+    },
+    {
+      "n": 25,
+      "step": 6,
+      "condition": 3
+    },
+    {
+      "n": 26,
+      "step": 6,
+      "condition": 3
+    },
+    {
+      "n": 27,
+      "step": 6,
+      "condition": 1
+    },
+    {
+      "n": 28,
+      "step": 6,
+      "condition": 2
+    },
+    {
+      "n": 29,
+      "step": 7,
+      "condition": 3
+    },
+    {
+      "n": 30,
+      "step": 7,
+      "condition": 1
+    },
+    {
+      "n": 31,
+      "step": 7,
+      "condition": 2
+    },
+    {
+      "n": 32,
+      "step": 8,
+      "condition": 3
+    },
+    {
+      "n": 33,
+      "step": 8,
+      "condition": 1
+    },
+    {
+      "n": 34,
+      "step": 8,
+      "condition": 2
+    },
+    {
+      "n": 35,
+      "step": 9,
+      "condition": 3
+    },
+    {
+      "n": 36,
+      "step": 9,
+      "condition": 1
+    },
+    {
+      "n": 37,
+      "step": 9,
+      "condition": 2
+    },
+    {
+      "n": 38,
+      "step": 10,
+      "condition": 3
+    },
+    {
+      "n": 39,
+      "step": 10,
+      "condition": 1
+    },
+    {
+      "n": 40,
+      "step": 10,
+      "condition": 2
+    },
+    {
+      "n": 41,
+      "step": 11,
+      "condition": 3
+    },
+    {
+      "n": 42,
+      "step": 11,
+      "condition": 1
+    },
+    {
+      "n": 43,
+      "step": 11,
+      "condition": 2
+    },
+    {
+      "n": 44,
+      "step": 12,
+      "condition": 3
+    },
+    {
+      "n": 45,
+      "step": 12,
+      "condition": 3
+    },
+    {
+      "n": 46,
+      "step": 12,
+      "condition": 2
+    },
+    {
+      "n": 47,
+      "step": 12,
+      "condition": 3
+    },
+    {
+      "n": 48,
+      "step": 12,
+      "condition": 3
+    },
+    {
+      "n": 49,
+      "step": 12,
+      "condition": 1
+    },
+    {
+      "n": 50,
+      "step": 12,
+      "condition": 2
+    },
+    {
+      "n": 51,
+      "step": 13,
+      "condition": 3
+    },
+    {
+      "n": 52,
+      "step": 13,
+      "condition": 1
+    },
+    {
+      "n": 53,
+      "step": 13,
+      "condition": 2
+    },
+    {
+      "n": 54,
+      "step": 14,
+      "condition": 3
+    },
+    {
+      "n": 55,
+      "step": 14,
+      "condition": 1
+    },
+    {
+      "n": 56,
+      "step": 14,
+      "condition": 2
+    },
+    {
+      "n": 57,
+      "step": 15,
+      "condition": 3
+    },
+    {
+      "n": 58,
+      "step": 15,
+      "condition": 1
+    },
+    {
+      "n": 59,
+      "step": 15,
+      "condition": 2
+    },
+    {
+      "n": 60,
+      "step": 16,
+      "condition": 3
+    },
+    {
+      "n": 61,
+      "step": 16,
+      "condition": 1
+    },
+    {
+      "n": 62,
+      "step": 16,
+      "condition": 2
+    },
+    {
+      "n": 63,
+      "step": 17,
+      "condition": 3
+    },
+    {
+      "n": 64,
+      "step": 17,
+      "condition": 1
+    },
+    {
+      "n": 65,
+      "step": 17,
+      "condition": 2
+    },
+    {
+      "n": 66,
+      "step": 18,
+      "condition": 3
+    },
+    {
+      "n": 67,
+      "step": 18,
+      "condition": 1
+    },
+    {
+      "n": 68,
+      "step": 18,
+      "condition": 2
+    },
+    {
+      "n": 69,
+      "step": 19,
+      "condition": 3
+    },
+    {
+      "n": 70,
+      "step": 19,
+      "condition": 1
+    },
+    {
+      "n": 71,
+      "step": 19,
+      "condition": 2
+    }
+  ],
+  "decodes": 1,
+  "astd": false,
+  "origin": "wan_adaptive.py",
+  "sha256": "b1f04eb2078b4891032036631f15cc14acf73a97cd673908c71ecc10f5f73293",
+  "peak_allocated_mib": 6076.85595703125,
+  "baseline_sha256": "d32a3f2342f7b8d48ffd5fdc007bf4fe57c4b9f62959e2498cfcb90107a6f0bb",
+  "joint_sha256": "d32a3f2342f7b8d48ffd5fdc007bf4fe57c4b9f62959e2498cfcb90107a6f0bb"
+}

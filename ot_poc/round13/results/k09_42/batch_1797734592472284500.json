@@ -1,0 +1,23 @@
+{
+  "scene": "k09",
+  "seed": 42,
+  "source": "a9b81b9976e32c8704d451ebf45ba09b00761590136b107e485d894edd9526f3",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "5be58617e5af3d20984e99194ae9daf18043bb7dc3c32dfccfe2f86260b887a8",
+  "cache": "0785fb5ea900959bc7a0fee2c561127559a86cc9846dfeed644b861b8c384a6f",
+  "k": 6,
+  "branch_input": "03ab3b4c7bcf0103f09a48b6a0925e245d89d6e913e280b404e6d4214723a711",
+  "weights": "186c41f7ab1fef90c412bfd5017f96298128b23dd3f63f113b3568650cc687ff",
+  "stamp": "63f6546737d51ccb833cc3625ec089cb3a09ec9bca36e82ccbbe51b55a99ee91",
+  "nfe": 0,
+  "jobs": [
+    "N0",
+    "NU",
+    "NM",
+    "TK",
+    "T0"
+  ],
+  "seconds": 4.499041800008854,
+  "finished": "2026-12-20T10:43:12+08:00",
+  "peak_mib": 6025.92431640625
+}

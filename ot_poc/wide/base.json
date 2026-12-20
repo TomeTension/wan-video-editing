@@ -1,0 +1,9 @@
+{
+  "method": "base",
+  "tau": null,
+  "eta": 0.0,
+  "seconds": 26.709642199999507,
+  "nfe": 40,
+  "peak_mib": 5998,
+  "injection": []
+}

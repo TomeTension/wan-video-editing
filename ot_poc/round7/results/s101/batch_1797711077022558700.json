@@ -1,0 +1,52 @@
+{
+  "new_calls": 288,
+  "prefix_new_calls": 3,
+  "cache_hits": 15,
+  "plan": {
+    "scene": "s101",
+    "event": 3,
+    "last_prefix": 4,
+    "prefix": 15,
+    "event_red_and_probes": 3,
+    "suffix": {
+      "scalar": 48,
+      "frame": 48,
+      "shift_frame": 48,
+      "fixed4": 45,
+      "late_red": 48,
+      "late_red_mask": 48
+    },
+    "red_base": 0,
+    "new_min": 303,
+    "red_mask_extra_if_both": null,
+    "max_extra_if_both": 0
+  },
+  "bright_event": 3,
+  "checked_support": [
+    0.34612104049382975,
+    0.6974850437979909,
+    0.5143023254964525,
+    0.6847503649769267,
+    0.7796099662099079
+  ],
+  "seconds": 175.58942519999982,
+  "requested": [
+    "scalar",
+    "frame",
+    "shift_frame",
+    "fixed4",
+    "late_red",
+    "late_red_mask"
+  ],
+  "executed": [
+    "scalar",
+    "frame",
+    "shift_frame",
+    "fixed4",
+    "late_red",
+    "late_red_mask"
+  ],
+  "probe": true,
+  "version": "9b9adffbd89fa9f04acdcc0ba411fc1a78c8e094d8dfd840db5b9e977400b1fb",
+  "peak_mib": 6015.35107421875
+}

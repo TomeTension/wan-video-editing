@@ -1,0 +1,110 @@
+{
+  "scene": "car-shadow",
+  "hist": "W",
+  "arm": "BU",
+  "q": 1.0,
+  "k": 5,
+  "seed": 42,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "branch_input": "176925071d044fdffc30c12ff5c7be3f8b0cf28aeb5da51714dbbaaa2512e7e4",
+  "mask_source": null,
+  "nfe": 42,
+  "steps": [
+    {
+      "i": 5,
+      "applied": 12.121880531311035,
+      "ordinary": null,
+      "bright": 12.121880531311035
+    },
+    {
+      "i": 6,
+      "applied": 11.905128479003906,
+      "ordinary": null,
+      "bright": 11.905128479003906
+    },
+    {
+      "i": 7,
+      "applied": 11.653903007507324,
+      "ordinary": null,
+      "bright": 11.653903007507324
+    },
+    {
+      "i": 8,
+      "applied": 11.531676292419434,
+      "ordinary": null,
+      "bright": 11.531676292419434
+    },
+    {
+      "i": 9,
+      "applied": 11.550198554992676,
+      "ordinary": null,
+      "bright": 11.550198554992676
+    },
+    {
+      "i": 10,
+      "applied": 11.436684608459473,
+      "ordinary": null,
+      "bright": 11.436684608459473
+    },
+    {
+      "i": 11,
+      "applied": 11.501725196838379,
+      "ordinary": null,
+      "bright": 11.501725196838379
+    },
+    {
+      "i": 12,
+      "applied": 11.682276725769043,
+      "ordinary": null,
+      "bright": 11.682276725769043
+    },
+    {
+      "i": 13,
+      "applied": 12.09821605682373,
+      "ordinary": null,
+      "bright": 12.09821605682373
+    },
+    {
+      "i": 14,
+      "applied": 12.630179405212402,
+      "ordinary": null,
+      "bright": 12.630179405212402
+    },
+    {
+      "i": 15,
+      "applied": 13.366738319396973,
+      "ordinary": null,
+      "bright": 13.366738319396973
+    },
+    {
+      "i": 16,
+      "applied": 14.671144485473633,
+      "ordinary": null,
+      "bright": 14.671144485473633
+    },
+    {
+      "i": 17,
+      "applied": 16.07137680053711,
+      "ordinary": null,
+      "bright": 16.07137680053711
+    },
+    {
+      "i": 18,
+      "applied": 18.92514991760254,
+      "ordinary": null,
+      "bright": 18.92514991760254
+    },
+    {
+      "i": 19,
+      "applied": 25.323875427246094,
+      "ordinary": null,
+      "bright": 25.323875427246094
+    }
+  ],
+  "alias": null,
+  "verified": null,
+  "rgb": "b59d881798923950c5d25f3010662bf15627956f9a41b79008a7a69bd0f6b109",
+  "seconds": 26.89004240000213,
+  "peak_mib": 6020.3505859375,
+  "finished": "2026-12-20T06:35:49+08:00"
+}

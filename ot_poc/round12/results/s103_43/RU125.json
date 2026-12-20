@@ -1,0 +1,104 @@
+{
+  "scene": "s103",
+  "seed": 43,
+  "control": "c4cc39d83df8e9dfa97d19ccc77662c60377607e54ca87486617b9cb2aea94a8",
+  "weights": "86be892d25b3c05b44f80aabfb6a17ce4f327fdc23204fb3811ca32d8b934a7b",
+  "k": 4,
+  "noise": "8151cca9972476f74616193248adaca01cb3d33e0bb1d43af8aabc1a2b34dfb1",
+  "source": "4c0cb5d0c6512dc714da60c854005db61aca2c129cd71890392e310dda008f74",
+  "branch_input": "95ab50595326db76d0c6557d49629c0abe60af9e5193977e098ab97e52562604",
+  "cache": "1a97f70a2b89811f378f65c9e2da7697af2fa788334a97e34f843186dabf51a4",
+  "stamp": "b7ad298e8852c0e406d5c8b8bf77dc0c4552529561b35a6fa441009745c57703",
+  "arm": "RU125",
+  "standalone": 61,
+  "nfe": 45,
+  "steps": [
+    {
+      "i": 4,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 5,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 6,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 7,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 8,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 9,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 10,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 11,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 12,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 13,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 14,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 15,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 16,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 17,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 18,
+      "d": false,
+      "c": true
+    },
+    {
+      "i": 19,
+      "d": false,
+      "c": true
+    }
+  ],
+  "q": 1.25,
+  "verified": false,
+  "fallback": false,
+  "rgb": "80e24851239be31022ee5a35871539f5b566b1e0de938a3dbce6f15e23d53f9c",
+  "seconds": 28.70762939999986,
+  "peak_mib": 6009.90673828125,
+  "finished": "2026-12-20T10:38:50+08:00"
+}

@@ -1,0 +1,39 @@
+{
+  "key": "T2",
+  "eta": 2.8125,
+  "fraction": 0.49560913172066745,
+  "accepted": true,
+  "tried": [
+    {
+      "key": "A6",
+      "eta": 2.5,
+      "fraction": -0.017149721528365285
+    },
+    {
+      "key": "A7",
+      "eta": 1.25,
+      "fraction": 0.10346959530225264
+    },
+    {
+      "key": "A8",
+      "eta": 3.75,
+      "fraction": 0.9603017784251154
+    },
+    {
+      "key": "T1",
+      "eta": 3.125,
+      "fraction": 0.9243339335976021
+    },
+    {
+      "key": "T2",
+      "eta": 2.8125,
+      "fraction": 0.49560913172066745
+    }
+  ],
+  "criterion": [
+    0.25,
+    0.75
+  ],
+  "source": "only full-window white-base FS at seed 42",
+  "astd": false
+}

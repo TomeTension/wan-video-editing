@@ -1,0 +1,27 @@
+{
+  "scene": "car-turn",
+  "seed": 43,
+  "stamp": "f51ce46b9a82e9544c5a71fdc2975a7693f017ef85e74facc97263d44880af49",
+  "replay": false,
+  "source": "686a526c281c2b6473e723721922dcfa011fd5abf4442d05b66b903d1654758a",
+  "control": "469d05e166e3b2eb274a6d367ee70d210551f1ff15e661e6b65ce4e32a945af1",
+  "noise": "8151cca9972476f74616193248adaca01cb3d33e0bb1d43af8aabc1a2b34dfb1",
+  "text": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "27aaa8b3904bd5dbc9c4f1b50cbc2c0f4f188d86a6512375dba30276541d49e3",
+    "d041fbc74780212be344e04a486f7c5e51d280187d03c4295b61af3b7adb4529",
+    "28cd09135070167b092df3300274271fd54a0ebe854ac384201d38b9f0f94baa"
+  ],
+  "k": 2,
+  "branch_input": "f84e39753dac2ddacd52088a9f65160ba6a19dfad06c93792e75b09fbe371c9e",
+  "weights": "156e57f1325bc2247545b97f878c503a8dd09e258b1d03a6ced88f28f17efdc2",
+  "nfe": 40,
+  "arm": "W0",
+  "standalone": 40,
+  "steps": [],
+  "fallback_to": null,
+  "rgb": "c581ad20b85ded9ad9a33380967f4e85d5b2926aa96e8adb4c8a93a45d95715e",
+  "seconds": 26.144852999997966,
+  "peak_mib": 6009.89990234375,
+  "finished": "2026-12-20T07:30:42+08:00"
+}

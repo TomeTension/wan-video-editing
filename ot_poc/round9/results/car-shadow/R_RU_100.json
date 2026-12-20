@@ -1,0 +1,16 @@
+{
+  "scene": "car-shadow",
+  "hist": "R",
+  "arm": "RU",
+  "q": 1.0,
+  "k": 5,
+  "seed": 42,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "branch_input": "ca7055ab6eb7444f6244c2f6f5b37771f6030e19d52335b8cd13d8121c342f82",
+  "mask_source": null,
+  "rgb": "be98bbdf3c2fdf5a03ef2332f848f182439a09b36c42caeec675b937ed42e343",
+  "alias": "red",
+  "nfe": 0,
+  "seconds": 0.0,
+  "peak_mib": 0
+}

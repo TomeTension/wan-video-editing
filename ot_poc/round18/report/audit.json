@@ -1,0 +1,18 @@
+[
+  {
+    "group": "development",
+    "stamp": "a71b654f044956e1c28b6857d5300b1f788ef5807fe254d0638a22f8be0e76b4",
+    "frames": 1870,
+    "pairs": 55,
+    "new": 100,
+    "nfe": 4855
+  },
+  {
+    "group": "holdout",
+    "stamp": "4074bc6d801868465e6c58094bcd42c7d0c1cb087d13dd247abdb4e9ae967396",
+    "frames": 510,
+    "pairs": 15,
+    "new": 30,
+    "nfe": 1500
+  }
+]

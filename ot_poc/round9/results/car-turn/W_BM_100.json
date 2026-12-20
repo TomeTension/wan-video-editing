@@ -1,0 +1,122 @@
+{
+  "scene": "car-turn",
+  "hist": "W",
+  "arm": "BM",
+  "q": 1.0,
+  "k": 3,
+  "seed": 42,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "branch_input": "aa02350c47521bf7877b4672ee7c588604ce089f807825e946198a21db3a32ee",
+  "mask_source": "B",
+  "nfe": 48,
+  "steps": [
+    {
+      "i": 3,
+      "applied": 4.589112281799316,
+      "ordinary": null,
+      "bright": 12.661473274230957
+    },
+    {
+      "i": 4,
+      "applied": 4.870678901672363,
+      "ordinary": null,
+      "bright": 12.350234031677246
+    },
+    {
+      "i": 5,
+      "applied": 5.210339546203613,
+      "ordinary": null,
+      "bright": 11.997117042541504
+    },
+    {
+      "i": 6,
+      "applied": 5.735759735107422,
+      "ordinary": null,
+      "bright": 11.924155235290527
+    },
+    {
+      "i": 7,
+      "applied": 6.424510478973389,
+      "ordinary": null,
+      "bright": 12.184671401977539
+    },
+    {
+      "i": 8,
+      "applied": 6.878496170043945,
+      "ordinary": null,
+      "bright": 12.273140907287598
+    },
+    {
+      "i": 9,
+      "applied": 7.75137996673584,
+      "ordinary": null,
+      "bright": 12.825166702270508
+    },
+    {
+      "i": 10,
+      "applied": 8.089542388916016,
+      "ordinary": null,
+      "bright": 13.083860397338867
+    },
+    {
+      "i": 11,
+      "applied": 5.860263824462891,
+      "ordinary": null,
+      "bright": 11.690176963806152
+    },
+    {
+      "i": 12,
+      "applied": 5.5921630859375,
+      "ordinary": null,
+      "bright": 11.615243911743164
+    },
+    {
+      "i": 13,
+      "applied": 5.356801509857178,
+      "ordinary": null,
+      "bright": 11.770820617675781
+    },
+    {
+      "i": 14,
+      "applied": 5.3789167404174805,
+      "ordinary": null,
+      "bright": 12.181447982788086
+    },
+    {
+      "i": 15,
+      "applied": 5.419629096984863,
+      "ordinary": null,
+      "bright": 12.822464942932129
+    },
+    {
+      "i": 16,
+      "applied": 5.583978176116943,
+      "ordinary": null,
+      "bright": 13.657231330871582
+    },
+    {
+      "i": 17,
+      "applied": 6.132544040679932,
+      "ordinary": null,
+      "bright": 15.192704200744629
+    },
+    {
+      "i": 18,
+      "applied": 7.030132293701172,
+      "ordinary": null,
+      "bright": 17.746028900146484
+    },
+    {
+      "i": 19,
+      "applied": 8.917594909667969,
+      "ordinary": null,
+      "bright": 23.878787994384766
+    }
+  ],
+  "alias": null,
+  "verified": null,
+  "rgb": "2b23a93db3f426016fbe4f12ca9db65f6e354be9120fd83ccdde1269a3a4e8a4",
+  "seconds": 30.500604699998803,
+  "peak_mib": 6017.60009765625,
+  "finished": "2026-12-20T06:19:05+08:00"
+}

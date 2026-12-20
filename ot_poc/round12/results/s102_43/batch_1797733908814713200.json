@@ -1,0 +1,16 @@
+{
+  "scene": "s102",
+  "seed": 43,
+  "control": "093494f6d979a1175e4b971801193357b9fc648b3ae0c35e95bd3fd460b52462",
+  "weights": "dd7bfa15f5e7d34ada5bdba8a8da80b727c52503182b79bf51ec32448ef458cd",
+  "k": 2,
+  "noise": "8151cca9972476f74616193248adaca01cb3d33e0bb1d43af8aabc1a2b34dfb1",
+  "source": "4fc4f7ab8512b7762554dfccaa6399d1e1f87aff77ddbffea3880bce0e02dce3",
+  "branch_input": "220b5fc94995b4e59ad333b6a940261b7541afad88ba1cbe3473673bae0823ee",
+  "cache": "6ccbfb844c304d2c2db499e952686360d66b3a71a9844641cbf1aeaef5ed5fdb",
+  "stamp": "b7ad298e8852c0e406d5c8b8bf77dc0c4552529561b35a6fa441009745c57703",
+  "nfe": 0,
+  "seconds": 4.549439299997175,
+  "finished": "2026-12-20T10:31:48+08:00",
+  "peak_mib": 6009.90673828125
+}

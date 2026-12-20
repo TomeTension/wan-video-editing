@@ -1,0 +1,6 @@
+﻿scene,status,target,w0_psnr,eligible,actual,viable,BU,BM,RU,RM,BG
+car-turn,no_tuple,0.2024577917611866,19.26544133949527,True,27,0,,,,,
+car-shadow,incomplete,0.3008491209553511,18.595147967978328,True,7,0,,,,,
+s101,incomplete,0.4395413498307236,16.303394258993894,True,6,0,,,,,
+s102,incomplete,0.08807085379481411,18.715498723973628,True,6,0,,,,,
+s103,incomplete,0.030727297869270365,19.596792840454963,True,6,0,,,,,

@@ -1,0 +1,36 @@
+{
+  "new_calls": 48,
+  "prefix_new_calls": 0,
+  "cache_hits": 12,
+  "plan": {
+    "scene": "car-turn",
+    "event": 3,
+    "last_prefix": 3,
+    "prefix": 12,
+    "event_red_and_probes": 0,
+    "suffix": {
+      "verify_mask": 48
+    },
+    "red_base": 0,
+    "new_min": 60,
+    "red_mask_extra_if_both": null,
+    "max_extra_if_both": 0
+  },
+  "bright_event": 3,
+  "checked_support": [
+    0.3326149722460747,
+    0.3037940757937737,
+    0.34381424958545986,
+    0.6899433098205795
+  ],
+  "seconds": 29.893324300006498,
+  "requested": [
+    "verify_mask"
+  ],
+  "executed": [
+    "verify_mask"
+  ],
+  "probe": false,
+  "version": "9b9adffbd89fa9f04acdcc0ba411fc1a78c8e094d8dfd840db5b9e977400b1fb",
+  "peak_mib": 6005.77197265625
+}

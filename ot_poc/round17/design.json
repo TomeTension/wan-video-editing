@@ -1,0 +1,43 @@
+{
+  "scope": "Conditional on R15 and R16 screens. Mechanism test only, no benchmark. R11 five multi-car inputs, fixed seed 42. A/B labels match R15. Freeze all choices before endpoint generation. No annotation in sampling. For each clip run both targeted A and B using the same four primary captions. The requested instance determines the pair of bits and map, not an evaluation id. Source colors differ.",
+  "sources": [
+    "k00",
+    "k09",
+    "k11",
+    "k18",
+    "k20"
+  ],
+  "seed": 42,
+  "sigmas": [
+    9,
+    15
+  ],
+  "steps": 20,
+  "eta": 2.8125,
+  "lambda": 2,
+  "cap": 1.5,
+  "alt_cap": 2,
+  "offset": 28,
+  "astd": false,
+  "arms": {
+    "A": "Residual without a gate, pair-specific c00 to c11, no compensation or prox. Distinct from R16 generic cue.",
+    "B": "Residual with M_A only",
+    "C": "M_A with local compensation capped at 1.5",
+    "D": "M_A with prox lambda 2",
+    "Full": "M_A with both factors",
+    "Cap2": "Full with cap 2",
+    "Swap": "Request B using M_B from the same four conditions, compensate and prox as Full",
+    "Q0": "q=0 implies zero weight. Check zero trajectory and VAE identity, not extra independent videos.",
+    "Shift": "Full with M_A translated by half a frame exactly preserving area, mean, and histogram",
+    "Ponly": "Match M_A histogram to local common-attribute energy ranks on the two states. No instance sign at application. Matched comparator uses the empirical distribution of M_A.",
+    "Position": "Translate the M_A empirical quantiles to monotone left/right weights by averaging each column group of the sorted weights. Preserve only total mass, not each individual value.",
+    "Instance": "Full using v10-v00 instead of v11-v00 for the local drive",
+    "TextA": "Unguarded v10-v00 with c00 source. Text-only request A",
+    "TextB": "Unguarded v01-v00 with c00 source. Text-only request B"
+  },
+  "formula": "On the exact R16 normalized source path use F_s=v00, drive at edited state. Use fixed R15 maps, active from the beginning. Compensation = min(cap, sqrt(sum(M*d^2)/(sum((M*d)^2)+1e-12))) when enabled. Prox = divide the full predicted next residual by 1+lambda*abs(dt)*(1-M)^2. Euler FP32. Shared exact source and first-step velocities; report actual and standalone costs. No changes to masks or guidance after inspection. For cap=1 use no correction. Rank controls use the full empirical quantile list, averaging ranks tied on horizontal position. The exact histogram is kept for Shift.",
+  "evaluation": "Keep all five clips and report R16 thresholds, relative to the VAE. For each requested target also require G_target-G_foil>=.02 and check per-instance other vehicles >=1%, even when target B is visible in fewer than 17 frames. Baselines BU/BM are the R11 originals, not given the new paired wording. Compare Full to B,C,D,A and fixed falsification controls on their own terms. Report original R16 ResidualM as a reference only. Binding = (G_A(Full)-G_B(Full)+G_B(Swap)-G_A(Swap))/2. Compare to TextA versus TextB. Include both absolute target gains and paired success, and use scene-level descriptive uncertainty. Report changes in direction energy and proximal contraction separately from endpoint effects.",
+  "readout": "Claim candidate binding only if mean Binding positive, majority of paired videos have positive binding, both targets succeed jointly on a majority of clips and the Full success count exceeds Shift and Position. Otherwise identify the failure mechanism. This screen is descriptive and not a significance threshold.",
+  "guard": "Launch the full trial after checking round15/report/summary.json binding_screen and round16/report/summary.json screen. If a screen fails, defer the full stack and isolate failure on paired prompts.",
+  "created": "2026-12-20 15:33 +08:00"
+}

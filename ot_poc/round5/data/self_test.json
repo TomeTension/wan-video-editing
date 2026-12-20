@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "affine_grid_prediction_abs_error": 1.7971902654690645e-15,
+  "synthetic_input_midpoint_defect_median_grid_ray": [
+    0.010715350002881437,
+    0.6933746718527911
+  ],
+  "note": "Input geometry only. This is not a Wan fit error."
+}

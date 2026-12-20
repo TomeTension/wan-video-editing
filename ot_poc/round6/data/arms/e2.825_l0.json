@@ -1,0 +1,119 @@
+{
+  "arm": "e2.825_l0",
+  "seed": 42,
+  "cfg": 5.0,
+  "astd": false,
+  "base": "white",
+  "total_steps": 20,
+  "early_eta": 2.825,
+  "late_eta": 0.0,
+  "first_late": 4,
+  "seconds": 27.14060470000004,
+  "nfe": 44,
+  "steps": [
+    {
+      "step": 0,
+      "eta": 2.825,
+      "calls": 3
+    },
+    {
+      "step": 1,
+      "eta": 2.825,
+      "calls": 3
+    },
+    {
+      "step": 2,
+      "eta": 2.825,
+      "calls": 3
+    },
+    {
+      "step": 3,
+      "eta": 2.825,
+      "calls": 3
+    },
+    {
+      "step": 4,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 5,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 6,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 7,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 8,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 9,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 10,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 11,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 12,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 13,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 14,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 15,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 16,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 17,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 18,
+      "eta": 0.0,
+      "calls": 2
+    },
+    {
+      "step": 19,
+      "eta": 0.0,
+      "calls": 2
+    }
+  ],
+  "event": null,
+  "peak_mib": 6005.7626953125,
+  "decodes": 1,
+  "final": "dd7c42f7f82d95de75c3a72bf52a75c2d42b3d35823c23d4b51af10734ce04fe"
+}

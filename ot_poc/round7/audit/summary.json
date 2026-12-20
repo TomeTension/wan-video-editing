@@ -1,0 +1,43 @@
+{
+  "new_nfe": 0,
+  "part": "both",
+  "dev": {
+    "weights_max_err": 1.0387151139212847e-07,
+    "raw_ler_max_err": 1.1102230246251565e-16,
+    "roi_fraction": 0.28225446428571427,
+    "shift_fallback_frames": 0,
+    "interpretation": "Frozen R3 states. R6 activated at step 4 on this development clip. No edited rollout.",
+    "mean_4_19": {
+      "kappa": 0.4572271676337824,
+      "raw_ler": 0.7153403415639917,
+      "gate_ler": 0.1556444219360855,
+      "shift_frame_ler": 0.5360076737936406,
+      "ler_change_pp": -55.969591962790616,
+      "ler_time_pp": -0.11593946020176035,
+      "ler_space_pp": -55.85365250258886,
+      "ler_gate_minus_shift_pp": -38.0363251857555,
+      "frame_mass_tv": 0.02872389379959562
+    },
+    "mean_5_19": {
+      "kappa": 0.4427996865093961,
+      "raw_ler": 0.7298204250970723,
+      "gate_ler": 0.1619056778878643,
+      "shift_frame_ler": 0.5510377469217643,
+      "ler_change_pp": -56.79147472092081,
+      "ler_time_pp": -0.11109981281937446,
+      "ler_space_pp": -56.680374908101435,
+      "ler_gate_minus_shift_pp": -38.91320690339,
+      "frame_mass_tv": 0.028643256209559775
+    }
+  },
+  "validation": {
+    "scenes": [
+      "car-turn",
+      "car-shadow",
+      "s101",
+      "s102",
+      "s103"
+    ],
+    "interpretation": "Static M and M^2 only. No per-step direction energies or LER inferred."
+  }
+}

@@ -1,0 +1,36 @@
+{"scene": "car-turn", "event": 3, "last_prefix": 2, "prefix": 9, "event_red_and_probes": 0, "suffix": {"timing_swap": 51}, "red_base": 58, "new_min": 118, "red_mask_extra_if_both": "3*(19-k_red) if triggered, else 0", "max_extra_if_both": 51}
+{"scene": "car-shadow", "event": 5, "last_prefix": 2, "prefix": 9, "event_red_and_probes": 0, "suffix": {"timing_swap": 51}, "red_base": 58, "new_min": 118, "red_mask_extra_if_both": "3*(19-k_red) if triggered, else 0", "max_extra_if_both": 51}
+{"scene": "s101", "event": 3, "last_prefix": 5, "prefix": 18, "event_red_and_probes": 0, "suffix": {"timing_swap": 42}, "red_base": 58, "new_min": 118, "red_mask_extra_if_both": "3*(19-k_red) if triggered, else 0", "max_extra_if_both": 51}
+{"scene": "s102", "event": 2, "last_prefix": 3, "prefix": 12, "event_red_and_probes": 0, "suffix": {"timing_swap": 48}, "red_base": 58, "new_min": 118, "red_mask_extra_if_both": "3*(19-k_red) if triggered, else 0", "max_extra_if_both": 51}
+{"scene": "s103", "event": 2, "last_prefix": 3, "prefix": 12, "event_red_and_probes": 0, "suffix": {"timing_swap": 48}, "red_base": 58, "new_min": 118, "red_mask_extra_if_both": "3*(19-k_red) if triggered, else 0", "max_extra_if_both": 51}
+Cold R7 budget ignoring resumed arms and existing R7 prefixes: 590 to 845 condition calls.
+Encoding prompts
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 40.80it/s]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.59s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.01s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.10s/it]
+Saved car-turn timing_swap branch NFE 51
+Saved car-turn red branch NFE 57
+Saved car-turn red_mask branch NFE 51
+car-turn 159 new calls, 12 prediction hits.
+Saved car-shadow timing_swap branch NFE 51
+Saved car-shadow red branch NFE 57
+Saved car-shadow red_mask branch NFE 39
+car-shadow 147 new calls, 12 prediction hits.
+Saved s101 timing_swap branch NFE 42
+Saved s101 red branch NFE 57
+Saved s101 red_mask branch NFE 48
+s101 150 new calls, 18 prediction hits.
+Saved s102 timing_swap branch NFE 48
+Saved s102 red branch NFE 57
+Saved s102 red_mask branch NFE 45
+s102 150 new calls, 15 prediction hits.
+Saved s103 timing_swap branch NFE 48
+Saved s103 red branch NFE 57
+Saved s103 red_mask branch NFE 51
+s103 156 new calls, 15 prediction hits.
+Total new conditional calls: 762

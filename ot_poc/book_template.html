@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>白车变红实验记录 · Wan2.1-VACE</title>
+<style>
+:root{--ink:#182f40;--muted:#526777;--paper:#fff;--line:#d7e1e6;--sea:#096c64;--blue:#185a85;--nav:#10293a}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:#f1f5f6;color:var(--ink);font:16px/1.85 "Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif}
+a{color:var(--blue);text-decoration-thickness:1px;text-decoration-color:#a9c4d5;text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover{color:var(--sea);text-decoration-color:currentColor}
+a:focus-visible,button:focus-visible,.grid:focus-visible{outline:3px solid #df8e48;outline-offset:3px}
+aside{position:fixed;inset:0 auto 0 0;display:flex;flex-direction:column;width:272px;background:var(--nav);color:#eaf1f5;padding:35px 18px 25px;overflow:auto}
+.brand{display:flex;gap:12px;align-items:center;padding:0 12px 23px;border-bottom:1px solid #335165}
+.brand b{display:block;font-size:18px;line-height:1.5}
+.brand small{display:block;color:#9fc3d7;font-size:12px;letter-spacing:1.4px}
+nav{margin:22px 0;font-size:14px;line-height:1.55}
+nav a{display:block;color:#d1e1eb;padding:11px 10px;margin-bottom:3px;border-left:3px solid transparent;text-decoration:none;border-radius:3px}
+nav a:hover,nav a[aria-current]{background:#1c4051;border-left-color:#6cddbd;color:white}
+.actions{display:flex;gap:20px;align-items:center;margin-top:auto;border-top:1px solid #335165;padding:18px 10px 0;font-size:14px}
+.actions a,.actions button{color:#b6e4dc;padding:0;background:none;font:inherit;text-decoration:none;border:none;cursor:pointer}
+main{margin-left:272px}
+article{max-width:1160px;margin:0 auto;background:var(--paper);padding:55px clamp(32px,4.6vw,78px) 90px;border-top:6px solid var(--sea);overflow-wrap:anywhere}
+h1,h2,h3{color:#102c3e;line-height:1.45}
+h1{font-size:clamp(30px,3vw,42px);margin:0 0 11px;letter-spacing:.02em}
+h1+p{color:var(--muted);font-size:15px;margin:0 0 26px}
+h1+p strong{color:var(--sea)}
+h2{font-size:26px;margin-top:48px;padding-top:23px;border-top:2px solid var(--ink);letter-spacing:.025em}
+h3{margin:29px 0 12px;font-size:20px}
+p{margin:15px 0}
+strong{color:#112e40}
+blockquote{margin:22px 0;background:#ecf7f4;border-left:4px solid var(--sea);padding:18px 22px;font-size:16px}
+blockquote p{margin:0}
+blockquote strong{color:var(--sea)}
+ul,ol{padding-left:1.55em}
+li{margin-bottom:9px}
+li::marker{color:var(--sea);font-weight:700}
+.grid{overflow-x:auto;margin:18px 0 16px;border:1px solid var(--line);border-radius:6px}
+table{width:100%;border-collapse:collapse;text-align:left;line-height:1.65;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:10px 12px;vertical-align:top;border-bottom:1px solid var(--line);word-break:normal}
+th{font-weight:600;color:#234459;background:#eaf1f5;white-space:nowrap}
+td:first-child{font-weight:600;min-width:6.5em;color:#204356}
+article>.grid:first-of-type td:first-child,article>.grid:first-of-type td:last-child a{white-space:nowrap}
+article>.grid:first-of-type td:nth-child(2){min-width:10em}
+article>.grid:first-of-type td:last-child{min-width:14em}
+td[style*="right"]{white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tr:nth-child(even) td{background:#f7fafb}
+tbody tr:hover td{background:#eff9f5}
+pre,code{font-family:Consolas,"Cascadia Mono","Microsoft YaHei UI",monospace}
+code{font-size:.91em;background:#edf3f6;color:#244f68;padding:.1em .3em;border-radius:4px;overflow-wrap:anywhere}
+pre{background:#142f42;color:#ecf5f7;padding:20px;line-height:1.75;white-space:pre-wrap;border-radius:7px;overflow:auto;tab-size:4}
+pre code{padding:0;color:inherit;background:none}
+figure{margin:27px auto 22px;text-align:center}
+figure img{display:block;margin:0 auto;width:auto;max-width:100%;height:auto;cursor:zoom-in}
+figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+dialog{max-height:97vh;max-width:97vw;padding:4px;border:none;border-radius:5px;background:#fff;cursor:zoom-out}
+dialog img{display:block;max-height:93vh;max-width:94vw}
+dialog::backdrop{background:#081c29df}
+@media(min-width:1051px){blockquote+p:has(a[href="#status"]){display:none}}
+@media(max-width:1050px){
+  aside{position:static;padding:16px 24px;flex-direction:row;justify-content:space-between;width:100%}
+  nav{display:none}.brand,.actions{padding:0;border:none;margin:0}
+  main{margin:0}article{padding-top:30px}
+}
+@media(max-width:640px){
+  body{font-size:15px}article{padding:22px 16px 55px}aside{padding:13px 16px}
+  h2{font-size:22px;margin-top:32px}h3{font-size:18px}blockquote{padding:14px}
+  .brand svg{display:none}.actions{gap:15px;font-size:13px}
+  td,th{padding:9px}table:has(th:nth-child(3)){min-width:510px}
+  article>.grid:first-of-type table{min-width:700px}
+  .grid th:first-child,.grid td:first-child{position:sticky;left:0;background:#f1f6f7;box-shadow:1px 0 var(--line)}
+}
+@page{size:A4;margin:16mm}
+@media print{
+  body,article{font-size:10.5pt;background:white}aside,dialog,.actions{display:none}
+  article,main{border:none;margin:0;padding:0;max-width:none}
+  h1{font-size:22pt}h2{font-size:16pt}h3{font-size:13pt}
+  h1,h2,h3,figcaption{break-after:avoid}tr,figure,blockquote{break-inside:avoid}
+  .grid{overflow:visible;border:0}table{font-size:8.5pt;min-width:0}
+  td,th,td[style*="right"]{padding:4px;white-space:normal;overflow-wrap:anywhere}
+  pre,code{font-size:9pt;background:#f2f5f8;color:#17374c}
+  a{color:#1b485d;text-decoration:none}img{max-height:180mm}
+}
+</style>
+</head>
+<body>
+<aside>
+  <div class="brand">
+    <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke-width="2.2">
+      <rect x="3" y="3" width="28" height="22" rx="3" stroke="#a6e3d6"/>
+      <path d="M8 20l6-7 5 4 7-9M8 31h24" stroke="#a6e3d6"/>
+      <circle cx="26" cy="8" r="3" fill="#f48f66"/>
+    </svg>
+    <div><b>视频语义编辑</b><small>Wan2.1-VACE</small></div>
+  </div>
+  <nav aria-label="实验记录目录"><!-- navigation --></nav>
+  <div class="actions"><a href="#start">页首</a><a href="EXPERIMENTS.md">源文档</a><button onclick="window.print()">打印</button></div>
+</aside>
+<main id="start">
+  <article><!-- document --></article>
+</main>
+<dialog aria-label="放大查看图片，点击或按 Esc 关闭"><img alt=""></dialog>
+<script>
+const headings=[...document.querySelectorAll('article h2')];
+const links=[...document.querySelectorAll('nav a')];
+let current=-1;
+function highlight(){
+  let index=0;
+  for(let i=0;i<headings.length;i++)if(headings[i].getBoundingClientRect().top<130)index=i;
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)index=headings.length-1;
+  if(current===index)return;
+  links.forEach((a,i)=>i===index?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+  current=index;
+}
+addEventListener('scroll',highlight,{passive:true});addEventListener('load',highlight);highlight();
+const dialog=document.querySelector('dialog');
+document.querySelectorAll('figure img').forEach(img=>{
+  img.tabIndex=0;
+  img.setAttribute('role','button');
+  function open(){
+    dialog.firstElementChild.src=img.src;
+    dialog.firstElementChild.alt=img.alt;
+    dialog.showModal();
+  }
+  img.onclick=open;
+  img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};
+});
+dialog.onclick=()=>dialog.close();
+</script>
+</body>
+</html>

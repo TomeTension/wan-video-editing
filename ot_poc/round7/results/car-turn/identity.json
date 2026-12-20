@@ -1,0 +1,18 @@
+{
+  "source": "686a526c281c2b6473e723721922dcfa011fd5abf4442d05b66b903d1654758a",
+  "protocol": "a59523d77c1f2e79966f1b6eb29d62fef9c7079af31122ffe03ba01f92722d6e",
+  "control": "469d05e166e3b2eb274a6d367ee70d210551f1ff15e661e6b65ce4e32a945af1",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "text": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "27aaa8b3904bd5dbc9c4f1b50cbc2c0f4f188d86a6512375dba30276541d49e3",
+    "d041fbc74780212be344e04a486f7c5e51d280187d03c4295b61af3b7adb4529"
+  ],
+  "version": "9b9adffbd89fa9f04acdcc0ba411fc1a78c8e094d8dfd840db5b9e977400b1fb",
+  "weights": "7192bf3a98ece00edbb0c9c252b8e48db6c946790e6d885af2e8e26d03b3d364",
+  "r6_trace": "d9808eb8c96028eb4fed1732bc6b7f8858db68d0dec6b49fbb5c6e0df22ccbec",
+  "torch": "2.9.1+cu128",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "base_key": "0da29cba50f823d72c4f45c779bedca64b45a13f3f87d1584d40ef1b9ea76d40",
+  "red_key": "28cd09135070167b092df3300274271fd54a0ebe854ac384201d38b9f0f94baa"
+}

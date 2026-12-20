@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R8 · 后段强度与措辞对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f6;color:#142f44;font:15px/1.55 'Microsoft YaHei UI',sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{margin:auto;width:min(1290px,96vw)}header{background:#122b40;color:#fff;padding:16px 0}header a{color:#b0f3df}
+h1,h2,p,figure{margin:0}h1{font-size:23px}h2{font-size:17px}a{color:#21558b;text-decoration:none}
+.row,.tabs,header>div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tabs{margin:16px 0;gap:7px}.tabs button{flex:1;min-width:120px}.tabs small{display:block}
+button,select{background:white;color:inherit;font:inherit;border:1px solid #c6d4de;border-radius:7px;padding:7px 12px;cursor:pointer}
+button[aria-pressed=true],button:hover{border-color:#08796c;background:#e4f6f2;color:#095d56}
+.panel{margin:13px 0;border-radius:10px;border:1px solid #dce4eb;background:white;padding:17px;min-width:0}
+.grid{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}svg{display:block;width:100%;height:auto}#plot circle{cursor:pointer}#plot circle:hover{stroke:#0d253e;stroke-width:4}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;margin:8px 0}p{color:#506879;font-size:14px}.ok{color:#086e63}.warn{color:#a44716}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;margin-top:8px}td,th{padding:5px;border-bottom:1px solid #e3ebef}td:first-child,th:first-child{text-align:left}
+.comparison{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#10283a;border-radius:8px;overflow:hidden}
+figcaption{color:#fff;padding:8px 12px}figure>div{aspect-ratio:1.75;overflow:hidden;background:#203848}img{width:100%;height:auto;display:block}
+#play{background:#086c63;color:white;border:none;padding:9px 22px}
+input{flex:1;accent-color:#047062}.controls{padding:10px}footer{padding:10px 0 28px}select{max-width:100%}
+@media(max-width:850px){.grid{grid-template-columns:minmax(0,1fr);gap:0}.panel{margin:6px 0}.row{gap:6px}.comparison{grid-template-columns:repeat(2,minmax(0,1fr))}.comparison figure:first-child{grid-column:1/-1}figcaption{font-size:12px}.panel{padding:10px}table{font-size:12px}td,th{padding:4px 2px}header>div{display:block}h1{font-size:20px}.row label{width:100%;display:flex;align-items:center;gap:6px}.row select{flex:1;min-width:0}input{min-width:65px}#play{padding:7px 12px}}
+</style></head><body>
+<header><div><h1>R8　后段强度与措辞对照</h1><nav><a href="../EXPERIMENTS.html#r8">长期记录</a>　<a href="visuals/curves.png">五点曲线</a>　<a href="../round7/review.html">R7 复核</a></nav></div></header>
+<main>
+<div class="tabs" id="tabs"></div>
+<div class="row">
+<label>策略 A　<select id="arm"></select></label><label>对照 B　<select id="base"></select></label>
+<label>参照　<select id="ref"><option value="source">源片</option><option value="white">同噪声重建 W0</option></select></label>
+</div>
+<div class="grid">
+<div class="panel"><div class="row"><h2>每个点是一条实测成片</h2><select id="metric" aria-label="纵轴指标"><option value="B">车外绝对色偏</option><option value="positive">红度上升项</option><option value="negative">红度下降项</option><option value="MAE">车外 RGB MAE</option><option value="flicker">车内闪烁</option></select></div>
+<div class="legend" id="legend"></div>
+<svg id="plot" viewBox="0 0 660 332" role="group" aria-label="成片响应曲线"></svg>
+<p id="detail"></p><p>点击点选择 A，按住 Shift 点击选择 B。连接顺序按后段倍率排列。浅绿带为净增红目标 ±5%，纵轴随当前片源缩放。</p></div>
+<div class="panel"><h2 id="summary"></h2><table><thead><tr><th>指标</th><th>A</th><th>B</th><th>A 减 B</th></tr></thead><tbody id="stats"></tbody></table>
+<p>增红 G 始终以 W0 为基准。偏色的上升项与下降项均取非负值，两者相加等于车外绝对色偏。</p></div></div>
+<div class="comparison">
+<figure><figcaption id="tr"></figcaption><div><img id="pr" alt="参照片"></div></figure>
+<figure><figcaption id="ta"></figcaption><div><img id="pa" alt="策略 A"></div></figure>
+<figure><figcaption id="tb"></figcaption><div><img id="pb" alt="对照 B"></div></figure>
+</div>
+<div class="row controls"><button id="play">播放</button><input aria-label="同步帧" id="frame" type="range" min="0" max="16" value="8"><output id="number"></output></div>
+<footer><p id="note"></p><p>图中不画停注和 W0。手动选择只用于复查。正式结论以只读增红值的配对规则为准。预览有压缩，所有分数取自无损数组。</p></footer>
+</main>
+<script>
+const DATA=/*INPUT*/null, $=id=>document.getElementById(id),names={...DATA.names,W0:'白车重建',stop:'触发停注'},statusText={anchor_failed:'基线增红未达标',matched:'四组配平',no_tuple:'四组失配',W0:'重建未达标',incomplete:'生成中'};
+let scene=Object.keys(DATA.scenes)[0],timer;
+const label=z=>names[z.arm]+(z.q?' × '+z.q:'')+(z.matched?' ＊':'')+(z.phase==='refine'?' 细分':'');
+const fmt=(v,n=5)=>v==null?'—':v.toFixed(n);
+function choose(s){
+ scene=s;const row=DATA.scenes[s];$('tabs').replaceChildren();
+ for(const [name,r] of Object.entries(DATA.scenes)){
+  let b=document.createElement('button');b.setAttribute('aria-pressed',name===s);b.innerHTML='<b>'+name+'</b><small>'+statusText[r.status]+'</small>';b.onclick=()=>choose(name);$('tabs').appendChild(b);
+ }
+ for(const [id,arm] of [['arm','BM'],['base','BU']]){
+  let sel=$(id);sel.replaceChildren();
+  for(const z of [...row.pts].sort((a,b)=>a.arm.localeCompare(b.arm)||a.q-b.q))sel.add(new Option(label(z),z.tag));
+  sel.value=(row.pts.find(v=>v.arm===arm&&v.matched)||row.pts.find(v=>v.arm===arm&&v.q===1)).tag;
+ }
+ $('note').innerHTML='＊ 标出正式选择。<a href="'+DATA.phase+'/selection.csv">配对结果</a>　<a href="'+DATA.phase+'/videos.csv">所有数值</a>　<a href="'+DATA.phase+'/interaction.csv">交互效应</a>';
+ render()
+}
+function render(){
+ let r=DATA.scenes[scene],a=r.pts.find(v=>v.tag===$('arm').value),b=r.pts.find(v=>v.tag===$('base').value),ref=$('ref').value,k=$('metric').value;
+ const pts=r.pts.filter(v=>v.q>0),C=DATA.colors;
+ let xx=pts.map(v=>v.g),yy=pts.map(v=>v[ref][k]);let x0=Math.min(...xx,r.target*.95),x1=Math.max(...xx,r.target*1.05),y0=Math.min(...yy),y1=Math.max(...yy);
+ const dx=Math.max((x1-x0)*.06,.0005),dy=Math.max((y1-y0)*.12,.0002);x0-=dx;x1+=dx;y0-=dy;y1+=dy;
+ const x=g=>78+553*(g-x0)/(x1-x0),y=v=>267-245*(v-y0)/(y1-y0);
+ let svg=r.target>=.05?'<rect x="'+x(.95*r.target)+'" y="22" height="245" width="'+(x(1.05*r.target)-x(.95*r.target))+'" fill="#d6f4eb"/>':'';
+ for(let j=0;j<5;j++){
+  let u=x0+j*(x1-x0)/4,v=y0+j*(y1-y0)/4;
+  svg+='<path d="M78 '+y(v)+'H631 M'+x(u)+' 22V267" stroke="#dbe4e9" fill="none"/>';
+  svg+='<g font-size="14" fill="#496277"><text x="71" y="'+(y(v)+4)+'" text-anchor="end">'+fmt(v,4)+'</text><text x="'+x(u)+'" y="289" text-anchor="middle">'+fmt(u,4)+'</text></g>'
+ }
+ svg+='<text x="350" y="320" text-anchor="middle" font-size="15" fill="#294254">净增红 G</text>';
+ let dots='';
+ for(const [key,color] of Object.entries(C)){
+  const z=pts.filter(v=>v.arm===key).sort((a,b)=>a.q-b.q);
+  if(!z.length)continue;
+  svg+='<polyline points="'+z.map(v=>[x(v.g),y(v[ref][k])].join(',')).join(' ')+'" fill="none" stroke="'+color+'" opacity=".68" stroke-width="2.2"/>';
+  for(const v of z){
+   let active=v===a||v===b;
+   dots+='<circle data-id="'+v.tag+'" cx="'+x(v.g)+'" cy="'+y(v[ref][k])+'" r="'+(active?7:4.8)+'" fill="'+color+'" stroke="'+(active?'#142f44':'white')+'" stroke-width="'+(active?2:1)+'"><title>'+label(v)+'　G '+fmt(v.g)+'　Y '+fmt(v[ref][k])+'</title></circle>'
+  }
+ }
+ $('plot').innerHTML=svg+dots;
+ for(const z of $('plot').querySelectorAll('circle'))z.onclick=e=>{$(e.shiftKey?'base':'arm').value=z.dataset.id;render()};
+ $('legend').innerHTML=Object.entries(C).filter(([key])=>pts.some(v=>v.arm===key)).map(([k,c])=>'<span style="color:'+c+'">● '+names[k]+'</span>').join('');
+ $('detail').textContent='目标 G '+fmt(r.target)+'　'+statusText[r.status]+'　当前 A 相对 B 色偏变化 '+(b[ref].B>0?fmt(100*(a[ref].B/b[ref].B-1),2)+'%':'—');
+ const pass=a.success&&b.success&&Math.abs(a.g/b.g-1)<=.05+1e-12&&r.status!=='W0';
+ $('summary').className=pass?'ok':'warn';$('summary').textContent=pass?'当前两片直接配对通过':'当前两片未通过直接配对';
+ $('stats').innerHTML=[['g','净增红 G'],['B','车外绝对色偏'],['positive','红度上升项'],['negative','红度下降项'],['pad8','轮廓外扩 8 px'],['MAE','背景 MAE'],['PSNR','PSNR (dB)'],['SSIM','背景 SSIM'],['high','高红比例'],['flicker','闪烁'],['cancel','与停注残差抵消量']].map(([key,title])=>{
+  const f=o=>key==='g'?o.g:o[ref][key],u=f(a),v=f(b),n=key==='PSNR'?2:5;
+  return '<tr><td>'+title+'</td><td>'+fmt(u,n)+'</td><td>'+fmt(v,n)+'</td><td>'+fmt(u==null||v==null?null:u-v,n)+'</td></tr>'
+ }).join('');
+ for(const [id,z,p] of [['r',ref==='source'?'source':r.pts.find(v=>v.arm==='W0').tag,ref==='source'?'源片':'白车重建'],['a',a.tag,'A　'+label(a)],['b',b.tag,'B　'+label(b)]]){
+  $('t'+id).textContent=p;$('p'+id).src='visuals/previews/'+scene+'/'+z+'.jpg'
+ }
+ frame();
+}
+function frame(){let i=+$('frame').value;$('number').textContent=(i+1)+' / 17';for(const el of document.images)el.style.transform='translateY('+(-100*i/17)+'%)'}
+function pause(){clearInterval(timer);timer=null;$('play').textContent='播放'}
+$('play').onclick=()=>{if(timer){pause();return}$('play').textContent='暂停';timer=setInterval(()=>{$('frame').value=(+$('frame').value+1)%17;frame()},1000/12)};
+$('frame').oninput=()=>{pause();frame()};for(const id of ['ref','arm','base','metric'])$(id).onchange=render;
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});choose(scene)
+</script></body></html>

@@ -1,0 +1,27 @@
+{
+  "scene": "s103",
+  "seed": 45,
+  "stamp": "f51ce46b9a82e9544c5a71fdc2975a7693f017ef85e74facc97263d44880af49",
+  "replay": false,
+  "source": "4c0cb5d0c6512dc714da60c854005db61aca2c129cd71890392e310dda008f74",
+  "control": "c4cc39d83df8e9dfa97d19ccc77662c60377607e54ca87486617b9cb2aea94a8",
+  "noise": "5c1add20a0f2fb3be11caaa73bb827d65728dfa8362757eb7147d6b567a76f40",
+  "text": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "27aaa8b3904bd5dbc9c4f1b50cbc2c0f4f188d86a6512375dba30276541d49e3",
+    "d041fbc74780212be344e04a486f7c5e51d280187d03c4295b61af3b7adb4529",
+    "28cd09135070167b092df3300274271fd54a0ebe854ac384201d38b9f0f94baa"
+  ],
+  "k": 5,
+  "branch_input": "8bf5fe476fa0bc86edc3a40edf9101efa69b7e6b347be1aa6c6872741af56a72",
+  "weights": "620a3f54a367347e1db96f6b7a524b43c18acf378b9ba35d8d0add650ccf1ddc",
+  "nfe": 28,
+  "arm": "stop",
+  "standalone": 46,
+  "steps": [],
+  "fallback_to": null,
+  "rgb": "207b4f9e71ebc9beed9dd53742530d928b894d9112321f2f940e1e7c5fb8cf15",
+  "seconds": 19.321782999992138,
+  "peak_mib": 6011.00927734375,
+  "finished": "2026-12-20T08:33:46+08:00"
+}

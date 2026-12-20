@@ -1,0 +1,187 @@
+{
+  "seq": 6,
+  "start": 107,
+  "ab": [
+    1006,
+    1010
+  ],
+  "left": 586,
+  "aim": "left and right",
+  "height": 375,
+  "width": 656,
+  "frame": 115,
+  "frames": [
+    {
+      "frame": 107,
+      "image": "357262ee12e6b8cee56eb5c4e4934e336765b7c4b817fcd626569c5ff1e2cb66",
+      "mask": "91c5a68f48c91353e9006b0565d20e15903eca4c1cb6441f5ec6d11ec0fed1a6"
+    },
+    {
+      "frame": 108,
+      "image": "0cd1d094d33c519d633bb461c7c6ec89d4c4a579740d748b723a2517215566f8",
+      "mask": "458d65bf8d74fc77bdfe1273b4be7b6f09afc7ea3f90117d3ca1dbf14512df52"
+    },
+    {
+      "frame": 109,
+      "image": "ab20e4840c5181aaee903deb93ca2771eeb245cba553087c1257dc7af9613282",
+      "mask": "1d0f230715da199406bb939eb2fd218491447723e302bbab41cbb8eedc81a019"
+    },
+    {
+      "frame": 110,
+      "image": "dced2c3f8604ffff259d1736636f1cc0a96708329d6bd3fa91b701717fa06e11",
+      "mask": "5376536c556ca8f6a5e711908c4308ac119bc4838720b876d83403f55845da94"
+    },
+    {
+      "frame": 111,
+      "image": "f08de960818f4103ad3a2228f4427b097cf8e14364ec6c74482d8e517792cc9e",
+      "mask": "0d496232e53ae43921ca6b475e52fa8b373780d75bf1722cbc586297d7fa3c42"
+    },
+    {
+      "frame": 112,
+      "image": "786ccc1e4eb3096de72aeefeff96e0d5d6d39de3dd2edc41531dc1154ccfaa06",
+      "mask": "265964ddb44c8b9e584ff649dd615c9637c01f46a780f2cc6241ba98f73a33ea"
+    },
+    {
+      "frame": 113,
+      "image": "c5bfc00e857ecb953ea51561f64975ecd819bee5cedf6afa0ea07e7426c9d407",
+      "mask": "cc507a73ec7fedabb9a121322c89cd9fd25aba1142fdd285237cf184b60aa7e0"
+    },
+    {
+      "frame": 114,
+      "image": "1afc38e87bf6778150b22bec57cc598d2dd7f914c2f8efc24a5966c1a8232484",
+      "mask": "aab4bdda64e5c8e1805109b15fd3a4b5aab00770da3668740578d7a78cd308c2"
+    },
+    {
+      "frame": 115,
+      "image": "19198b19ec41707cb34e5c62cde49100719dd69cf567c3dbf913ad8c88b162e5",
+      "mask": "b5ee8d58e6f9c565ce52897d7c1245a379b9ce2bf7e87db749f5963905d6cb06"
+    },
+    {
+      "frame": 116,
+      "image": "6146b699e356f260a08489ff8d2b6d0349b2e867c8aefb080d34a06b3a0ce1b8",
+      "mask": "206649816fb73795eae630b42f6536276c62824c93155d570e8b9d3436563778"
+    },
+    {
+      "frame": 117,
+      "image": "b17634081773d8cd12a6b565c9b4c2e0a6e8fd4bd655f76eb299d28edb9c7e49",
+      "mask": "fcb83c48e93858ba5ffc78ea853551af7aaa42f8b02c53b97c4237432c39fc8c"
+    },
+    {
+      "frame": 118,
+      "image": "2ceaa9fe6259b87d7671b43b8868b478d231abd310cdccc079e7201459b36922",
+      "mask": "9e4c2030c5ac9a5f7455a390fdbccbb39515d331dfa8c7e7c1371ff159aa6b50"
+    },
+    {
+      "frame": 119,
+      "image": "d76ede2adc0034cd94565b82a9b11cb8724d44bfea4933190ab9494e8b2c9370",
+      "mask": "45f5cad2522b4b1398a46ec7f59385b0d2f8574660d2b068cdd11576d6f521b1"
+    },
+    {
+      "frame": 120,
+      "image": "1a262b5ad9370dffa5f8ccacfbed5e8cfe3298abbaf1d22d5c8fe46efa8ad9a3",
+      "mask": "5e872b4d9dd5b26bca1c2edb975614f2af08303e065d2154c1c895808471f6de"
+    },
+    {
+      "frame": 121,
+      "image": "aa19c8314cf8ea8113af57bdec76b07d7fc7818598bd91f81226bc6534880e29",
+      "mask": "9cc28cfa955c3f730629fbf0961598ffff41acc3b1e3a32441e86879b0565f75"
+    },
+    {
+      "frame": 122,
+      "image": "eb7105a068c8478e8f03a035014c81fc57a2ee22a795e18622ec2e5d38ebfae4",
+      "mask": "de0767f8942bf893c9884d057deee5ec1bd45bddff61a45bc24bcfd2bd68d29e"
+    },
+    {
+      "frame": 123,
+      "image": "119a01347594ba50d2178b227916a837df4f96ca498e8cf329abce0f72c60824",
+      "mask": "d0da082ea3fcf1bf1c28440550ee62637360cd5dc8e1dfde0455716684f5262b"
+    }
+  ],
+  "source": "34c43f4b7f60f1cfee6d78aabdb4c1a1c4362827dd1c4591fb26543fe50ea61d",
+  "labels": "093c4f68e9898cb0d6de3fe8ade5be9bbf446de3339f1da80a229a95ad57e370",
+  "mots": "1d4f68713a061a40b0cd46ebc2fe57874b39fe48c7b74bdd02e1538b41c0c2dc",
+  "stats": {
+    "A": {
+      "fraction": 0.016200474330357144,
+      "area": [
+        4827,
+        3971,
+        3339,
+        2822,
+        2448,
+        2119,
+        1855,
+        1590,
+        1408,
+        1264,
+        1137,
+        1001,
+        895,
+        823,
+        748,
+        710,
+        629
+      ],
+      "xs": [
+        166.55,
+        153.94,
+        142.91,
+        133.07,
+        125.09,
+        117.48,
+        110.6,
+        104.38,
+        99.07,
+        93.86,
+        89.17,
+        85.08,
+        81.34,
+        77.73,
+        74.38,
+        71.54,
+        68.73
+      ]
+    },
+    "B": {
+      "fraction": 0.025103913635766806,
+      "area": [
+        8022,
+        6507,
+        5364,
+        4451,
+        3746,
+        3228,
+        2757,
+        2389,
+        2081,
+        1845,
+        1657,
+        1472,
+        1294,
+        1187,
+        1082,
+        969,
+        894
+      ],
+      "xs": [
+        336.72,
+        309.82,
+        287.06,
+        266.97,
+        249.52,
+        234.26,
+        220.96,
+        208.74,
+        197.76,
+        187.97,
+        178.93,
+        170.96,
+        162.98,
+        156.07,
+        149.68,
+        143.72,
+        138.17
+      ]
+    }
+  }
+}

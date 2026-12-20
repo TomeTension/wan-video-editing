@@ -1,0 +1,107 @@
+{
+  "scene": "k15",
+  "seed": 42,
+  "stamp": "d2316ad3993c16d7aa34dbf20bf38fb04ba20f18c16f1fba0c5f63a8f2eb9348",
+  "source": "b4cd3086ff4345d6ab51cfdb7f8a525099c7c40b7f60bd5c4b56714a29de2f19",
+  "control": "95ca8176a8befd133b9518e4d3c159b5633a0efcb3167b2fb42611f9da92e72a",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "O": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "27aaa8b3904bd5dbc9c4f1b50cbc2c0f4f188d86a6512375dba30276541d49e3",
+    "d041fbc74780212be344e04a486f7c5e51d280187d03c4295b61af3b7adb4529"
+  ],
+  "N": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "abccdbc9ca0e1b2a1bbb7c96ab5b7a16ec1379db7f0ec452c2a281272bf6f0b0",
+    "b2c63720c1f3712b7ddaa49ea5f14530c3377cc7ad4a24069e92ef8f602e1af4"
+  ],
+  "nfe": 76,
+  "standalone": 80,
+  "arm": "NO",
+  "trace": [
+    {
+      "i": 0,
+      "magnitude": 29.141069412231445
+    },
+    {
+      "i": 1,
+      "magnitude": 24.780019760131836
+    },
+    {
+      "i": 2,
+      "magnitude": 28.977519989013672
+    },
+    {
+      "i": 3,
+      "magnitude": 27.250782012939453
+    },
+    {
+      "i": 4,
+      "magnitude": 24.127338409423828
+    },
+    {
+      "i": 5,
+      "magnitude": 19.469736099243164
+    },
+    {
+      "i": 6,
+      "magnitude": 15.005375862121582
+    },
+    {
+      "i": 7,
+      "magnitude": 13.08976936340332
+    },
+    {
+      "i": 8,
+      "magnitude": 12.184389114379883
+    },
+    {
+      "i": 9,
+      "magnitude": 11.92763900756836
+    },
+    {
+      "i": 10,
+      "magnitude": 11.919124603271484
+    },
+    {
+      "i": 11,
+      "magnitude": 11.842506408691406
+    },
+    {
+      "i": 12,
+      "magnitude": 12.182365417480469
+    },
+    {
+      "i": 13,
+      "magnitude": 12.068735122680664
+    },
+    {
+      "i": 14,
+      "magnitude": 12.478601455688477
+    },
+    {
+      "i": 15,
+      "magnitude": 12.971842765808105
+    },
+    {
+      "i": 16,
+      "magnitude": 13.876776695251465
+    },
+    {
+      "i": 17,
+      "magnitude": 15.412042617797852
+    },
+    {
+      "i": 18,
+      "magnitude": 17.755462646484375
+    },
+    {
+      "i": 19,
+      "magnitude": 22.65074348449707
+    }
+  ],
+  "rgb": "fea1d89b9de0f5c7bff3f3b9640a8c97f1c84894c6945959e26d921f279593fc",
+  "seconds": 45.33948969999619,
+  "peak_mib": 6026.01220703125,
+  "finished": "2026-12-20T11:48:13+08:00"
+}

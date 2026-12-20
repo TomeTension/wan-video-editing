@@ -1,0 +1,58 @@
+{
+  "scene": "h03",
+  "seed": 42,
+  "source": "fee783930c460ac53832c10c14d477c78169ac6afc0989198fc56f161411a080",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "7930d22db801340dd1f09e0e05369a8c734a9554e29c05b383799a867221c9dc",
+  "latent": "f7a83a2bf98414b9b22c2cc64d24f12173bee03043b2024f387aec6a8bc51c8c",
+  "mirror": false,
+  "stamp": "4074bc6d801868465e6c58094bcd42c7d0c1cb087d13dd247abdb4e9ae967396",
+  "text": [
+    "277889cc1e64b1890d277f2f864f869d67ae84c57195e3f2400315cff2464d8f",
+    "14f7437541f5944d11802365dff745541f333ce9453133cc01954da18641722e",
+    "0a0e18d1c8ae24ccec31373d9db3c1cdbe3e14f8ff7e35f86d078c44e6a8c961",
+    "7341b1d018ce1da0b51747d18de43069f8ca9b3cdf05726db356229696b1d47c"
+  ],
+  "words": [
+    "A street scene. The large minivan initially on the right near the camera is black. The smaller sedan farther ahead on the left is black.",
+    "A street scene. The large minivan initially on the right near the camera is bright red. The smaller sedan farther ahead on the left is black.",
+    "A street scene. The large minivan initially on the right near the camera is black. The smaller sedan farther ahead on the left is bright red.",
+    "A street scene. The large minivan initially on the right near the camera is bright red. The smaller sedan farther ahead on the left is bright red."
+  ],
+  "raw": "b59a78c5ec158209e625abfeb4442dc4b0c6e90c746438b25b89eca51ca6dfc9",
+  "masks": {
+    "posA": "7e51bfde374d2ef82b793ca2079f0d1af18ac4282982918af5d662f10db44e63",
+    "posB": "ec055516b3118981650d1bc44d532d3f7756e533db5adacc53d8f7167642762f",
+    "cfA": "cfdf2aadddd7860483c14b3556ea59ad172064bbe016461f9ad84946b3b1b8d6",
+    "cfB": "46db04572edb921246a5c94f2625ba655d9a5ce5a33531c7fb66373ba77ee3de",
+    "shiftA": "6225f6c5d03a6c1ae13e84e444ce65c89f8e5053f63b11b01336ca9e177e48ad",
+    "shiftB": "d7e2b9942c2c59f893cd4bc44b2912db820c4f6bfe9049015fef97afb8487075",
+    "H": "2b8a73222d5cbcb62a17cc5b50594305e681788a4a32ebc75b0508e8ac86e540"
+  },
+  "source_v": [
+    "d41e002e51c5678c48dcc7c5345d03be042b57e35d03a99f8025fd2b6c12f4b1",
+    "6ac210e4553f031090dbf9e740de45182cca90e2e1a8da412a39ceb4b64cb705",
+    "ea584441c26d71d41d989e1e9026ea309dcffcc3bf9451279a7b9995e0b78b80",
+    "e9716baa7fbd09bdf54ad18b7fc01371a971dfb33b6a2a9734508801fe0bc878",
+    "686d0e5ab7730e10f33f04f40c19efa088e7287d8fdc5648bd5a66cf328d57d8",
+    "9cacb231d87b6626a6d1ea47a19e479eb0aacc2687473497f8f1d1275f385cb2",
+    "e98b14103ba4a3a6e315cb6016c3476197f78f4bf5fe95f866a02275761760cc",
+    "7f6c5cd5ec592c721a554f74b895d4d487c405dfbbf0244a293024c9d1b88903",
+    "c5b6355e11fdb6dc1c54c13d72ec3fad406b648d6b8731849c6025860f516eda",
+    "cd0cf250c7ce05531008d4ca840c5de09b5836df043c7588fd6911433a124013",
+    "0859e53d01a6d1e358f6bdcf87352494a60d51d0119d57fabd8b097bd7a3985a",
+    "0f8bf3710b8f6cc748d611cec755ab7ce5a0c1d41308e0d8772bff360fa831ba",
+    "d3a3b51c7df1a9ef98679c29e49bc8f7e95ec1aa4089f32a29e05ea990052bad",
+    "a173867e98f332531b733e9a750bcd39c2633e6b18889b386cd803bc187aff09",
+    "fef840f1fca37303b1c572e9e41b734ad93adeb5296a82cebb162d0ba40f9274",
+    "4fdd15699a24309dc80d195e807f4d0bf9e0471e12b3228556a189c72ee6507f",
+    "e54f558375b76b470c78877ce0d344d00f0241d1e6e9dbef2406b7d4a1d308e4",
+    "06ba84868a046ac63b73bec8d74b68ca996dd8283d540437d02caf969dbadd14",
+    "f39da93a506cd70f24c7c290f0a6bf636e7545409b706a800add9344fd9e282c",
+    "5f007422fe07315f814dbc98eb75fc619484c1dce0d97c8e7e11d681fd624ca3"
+  ],
+  "nfe": 34,
+  "seconds": 23.228575200002524,
+  "peak_mib": 6033.34521484375,
+  "finished": "2026-12-20T18:55:51+08:00"
+}

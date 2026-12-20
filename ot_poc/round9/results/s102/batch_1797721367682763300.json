@@ -1,0 +1,19 @@
+{
+  "scene": "s102",
+  "k": 2,
+  "nfe": 7,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "forks": {
+    "B": "f479d046fff467809cf17124fb971689fc02bb39d8a1ecb5c6e0cc19114ea509",
+    "R": "495a06593946e40cfb876fac4a40e3817dfff5600bda0b144cc3415ec6a6c7aa",
+    "W": "ff0958c38a2b6cb41ad3f98188f0ba8a29e5028a0449069d680654576ff978a6"
+  },
+  "maps": {
+    "B": "c005986e8677ef05a8352d684880a6fcbd4e3bdb1d8d4dee8c9476de70817ebc",
+    "R": "c771d1f73672308d0603bffae5a1be8daaec5e9dfd98f29d1e2d5bcab2620a44"
+  },
+  "mean_absolute_difference": 0.010228430852293968,
+  "seconds": 8.465880099996866,
+  "finished": "2026-12-20T07:02:47+08:00",
+  "peak_mib": 6020.8974609375
+}

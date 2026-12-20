@@ -1,0 +1,26 @@
+{
+  "selected_bj": "2026-12-20 06:39",
+  "ids": [
+    0,
+    15,
+    18,
+    23,
+    24,
+    29,
+    38
+  ],
+  "selection": "Input only. Check all 42 candidates visually at the middle frame with the indicated MOTS target. One light neutral car per sequence. Prefer clearer white to light silver. No editor outputs available for selection. Fixed crop covering full path, no per-frame motion compensation. Freeze all seven regardless of later reconstruction or response.",
+  "label": {
+    "k00": "silver in shade",
+    "k09": "white",
+    "k11": "white, occluded",
+    "k15": "light silver in shade",
+    "k18": "pale silver, highlights",
+    "k19": "silver, occluded",
+    "k20": "white or silver in direct sun"
+  },
+  "source": "KITTI tracking training + KITTI MOTS",
+  "candidate_min_px": 4500,
+  "frames": 17,
+  "source_only": true
+}

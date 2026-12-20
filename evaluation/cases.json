@@ -1,0 +1,16 @@
+[
+  {
+    "name": "apple",
+    "run": "outputs/demo",
+    "target": "a photo of a red apple",
+    "alternatives": ["a photo of a blue ball", "a photo of an orange pumpkin"],
+    "demo_color_tracking": true
+  },
+  {
+    "name": "pumpkin",
+    "run": "outputs/pumpkin",
+    "target": "a photo of an orange pumpkin",
+    "alternatives": ["a photo of a blue ball", "a photo of a red apple"],
+    "demo_color_tracking": true
+  }
+]

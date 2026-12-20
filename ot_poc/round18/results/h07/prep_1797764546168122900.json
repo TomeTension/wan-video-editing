@@ -1,0 +1,58 @@
+{
+  "scene": "h07",
+  "seed": 42,
+  "source": "a400af5c7e02e38ba8b4d698b1fcd1c31ff56bda898b51f3f65b28b89e15dde4",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "a81cca35fe06c7c03559a3bcf42c2a7a5c4f8352e8456e50e679ac0ac849f68c",
+  "latent": "db03ef2dc2717b955b9387844256b52791b1b8672d21c8dfbdc8670a2b2c0fdb",
+  "mirror": false,
+  "stamp": "4074bc6d801868465e6c58094bcd42c7d0c1cb087d13dd247abdb4e9ae967396",
+  "text": [
+    "ae4399f2bdf4bf8965755425d1e10a2bfd71a5d055c68d257745efa9af6fc69b",
+    "529e5c32b88b56ee61e05cf288da1a48bc7360685c974ba1590eea40b1c6eefe",
+    "f2daaa8c2f87eb4343d4c91e29b33232274438a66aa6e774182a19a6a1ee09e7",
+    "04017c2837a88890fbb7dcaea34d64841b4fd8de7daa75bce8558456bc2d6832"
+  ],
+  "words": [
+    "A street scene. The station wagon initially to the right of the hatchback near the garages is dark gray. The hatchback initially to the left of the station wagon and closer to the camera is black.",
+    "A street scene. The station wagon initially to the right of the hatchback near the garages is bright red. The hatchback initially to the left of the station wagon and closer to the camera is black.",
+    "A street scene. The station wagon initially to the right of the hatchback near the garages is dark gray. The hatchback initially to the left of the station wagon and closer to the camera is bright red.",
+    "A street scene. The station wagon initially to the right of the hatchback near the garages is bright red. The hatchback initially to the left of the station wagon and closer to the camera is bright red."
+  ],
+  "raw": "85a12711d87c760f40d65ee1a44c0e13ab67cabe4aae8bf4cf9a6c9b540ba5b9",
+  "masks": {
+    "posA": "7e51bfde374d2ef82b793ca2079f0d1af18ac4282982918af5d662f10db44e63",
+    "posB": "ec055516b3118981650d1bc44d532d3f7756e533db5adacc53d8f7167642762f",
+    "cfA": "eac2e7bd1bbe72632abc98d03e8554b47f39343e34c563cacd99b0a57bf3a0b5",
+    "cfB": "cb73bd01ed6f967cbbf3287e9e99a8c4eebd6304ef255415dad066775dc338bd",
+    "shiftA": "993d918dd865e5c61180f9195c0caa50116979bbe427468e2d96671fc663c0c9",
+    "shiftB": "a3b7c8d511d45c547f206112f642a4c9159e0784c8b3879b076f51ee9108dcdd",
+    "H": "32dc1f0a99311a312810cf90aacf42ac52a0e541e522cd31422afed579dff410"
+  },
+  "source_v": [
+    "08b5f491fd50e459266d1aff8042d2c5f6113928f9b37fbe3fec0d7db4a3878d",
+    "345977fff0bb3c0516472bae14e0992c73b3170cd3b3a2f2c3f53aa3e7417442",
+    "235157bed4d69625b8e7bc4d1a7629723174173a35b118a73212920babb7c307",
+    "45b4ed11ed7007690146279e0e42df1c04d0d3dcf93bcb158898bd9f3c968109",
+    "07a2d0ac2228bc9a086530213cff2b36f8069baf6046e736deaa27963ac87a25",
+    "e9e2519a49fe5cabeddf21824687029022b98a196c3b47ec3af36c0153fccbce",
+    "081e2c4a9007208bce9320245877187b2ea163e7f95bf87f34f0fc84665110a8",
+    "5aecc84dbe40e82e6f0e782d8c64ad5a2f534cd667bcefec5c9bd012cd4f48e1",
+    "006f5fbd99476c4e7591942fed654d0516e5369004f49a10f3071f7b93360ddf",
+    "c65789b2718a4079820fe47cbafc80e40fdb9016c1a1889457ce9f69815c7863",
+    "41eb94c68e9158ee6d9c508c3a58a92b293a52ab38ee310e80ea07df434ee715",
+    "4e9fdf26eaa3e715fdc21e3c1050ba623a6f1d2b9a013d5f63f295d05ef38a27",
+    "ba366dfb3ffcd6e1a28d54c6b66bcf8d23c4f11d5bce06541f85d2d6542c43cc",
+    "c94cbf7de85fddb2d2c5192efd1fa3c289277f5aa2b0cf6e553676c5d4de392d",
+    "b84c2f6feea54fd20a6c4b8d2527cd5e6ad6e1385165fba1c670a9a1697ab00c",
+    "3ebca2fea153eb468f2929f568e1584bfe5282a77036b0d5234d83876382dbdd",
+    "0a5d7c91efa0ee1caad3b24a5e2006039098a490d2ea47f35784cc13eee13c43",
+    "90560523c2e6512790a6273e89fcf60cbad387dc479d9e7732a835a3b5e36aed",
+    "a8b13352001a10cdb471026db500ee9690d88508f0ae598ec6ddf77e81a31a2f",
+    "a50738e06c90620b4099dbc099ecc98a0e6eb62090df7ac9e426bcd9ff2f2ea1"
+  ],
+  "nfe": 34,
+  "seconds": 23.340791900001932,
+  "peak_mib": 6033.345703125,
+  "finished": "2026-12-20T19:02:26+08:00"
+}

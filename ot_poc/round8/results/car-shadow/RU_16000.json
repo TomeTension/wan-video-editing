@@ -1,0 +1,19 @@
+{
+  "scene": "car-shadow",
+  "arm": "RU",
+  "multiplier": 1.6,
+  "k": 5,
+  "plan": "536be0b1db8e80cff27e9bf12bbd61a520a129b382c65c76de2814cef5b1b3fd",
+  "phase": "grid",
+  "code": "54901f0e0722626b0c57966879ef32e98c2634d43bf6ae69407f7ed8087c5ad9",
+  "base_key": "51e847853ec1a6187b2ee8fc42a241d94e164e885d077dc82a56879e38e93582",
+  "branch_input": "4ca242ec4bf03f01d2016c1fb4a6c1eec6a121b16dc4e6d5bc90fb44c7db91bb",
+  "rgb": "ca9b0143ca1dbe0e99794d8ecfa34ae4f661aad6f1fb961ae894cabedaaf399b",
+  "maps": "bf6f95f7a8e3317c77c008127a30d33b70d898bc3a1641fc0e42d88359ad4245",
+  "nfe": 42,
+  "standalone": 61,
+  "gram": [],
+  "seconds": 27.067090900003677,
+  "finished": "2026-12-20T05:24:29+08:00",
+  "peak_mib": 6010.46240234375
+}

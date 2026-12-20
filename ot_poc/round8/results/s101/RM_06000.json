@@ -1,0 +1,19 @@
+{
+  "scene": "s101",
+  "arm": "RM",
+  "multiplier": 0.6,
+  "k": 3,
+  "plan": "536be0b1db8e80cff27e9bf12bbd61a520a129b382c65c76de2814cef5b1b3fd",
+  "phase": "grid",
+  "code": "54901f0e0722626b0c57966879ef32e98c2634d43bf6ae69407f7ed8087c5ad9",
+  "base_key": "e6a4132dc1f65963b210c4187d54bb9b0f022705c004525ad66d521686f1d843",
+  "branch_input": "bfea8ee6076f52a01e43f777b59e23d53fb17e9a4dbc5161d27e6d3a5f7c5aa4",
+  "rgb": "ff79344893146f056bc53abb7ad1306e6ddd0a6fc7c8893f4d395b490f50cb6f",
+  "maps": "080818a5acb7e7a44980fd1f532c1b330550e6d753bce3c2739f86eb5fef6065",
+  "nfe": 48,
+  "standalone": 61,
+  "gram": [],
+  "seconds": 30.18939319999481,
+  "finished": "2026-12-20T05:29:55+08:00",
+  "peak_mib": 6011.00927734375
+}

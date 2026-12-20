@@ -1,0 +1,101 @@
+{
+  "arm": "reverse",
+  "seed": 42,
+  "cfg": 5.0,
+  "astd": false,
+  "base": "white",
+  "total_steps": 20,
+  "lam": -1.0,
+  "step4_w": 1.0622355567089228,
+  "step4_b": -0.04699371209984867,
+  "scale": 1.0632745585753656,
+  "angle": -2.5331356923019066,
+  "reused_prefix": true,
+  "after_step4": "5c270f108071b0bb2230dba264068676aeae8c2000d54ae1811f485128f00e5d",
+  "early_eta": 2.8125,
+  "late_eta": 2.8125,
+  "first_late": 4,
+  "seconds": 27.477120499999728,
+  "nfe": 45,
+  "steps": [
+    {
+      "step": 5,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 6,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 7,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 8,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 9,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 10,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 11,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 12,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 13,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 14,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 15,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 16,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 17,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 18,
+      "eta": 2.8125,
+      "calls": 3
+    },
+    {
+      "step": 19,
+      "eta": 2.8125,
+      "calls": 3
+    }
+  ],
+  "event": null,
+  "peak_mib": 6006.31005859375,
+  "decodes": 1,
+  "final": "74ef786e2446b721900377304f198bfdd1c2a0f907ac30094d8281dc0fc2b0e1"
+}

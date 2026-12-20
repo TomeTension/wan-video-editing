@@ -1,0 +1,78 @@
+{
+  "created": "2026-12-20 15:18 +08:00",
+  "seed": 42,
+  "aim": "Four text conditions on two fixed source states, no edited endpoints, no ASTD. R11 RGB and noise only for generation. Independent archived R11 M comparator. The holds are diagnostics on already examined inputs.",
+  "sigma": [
+    0.8,
+    0.5
+  ],
+  "eps": 1e-12,
+  "tau": 0.5,
+  "conditions": [
+    "00",
+    "10",
+    "01",
+    "11"
+  ],
+  "main": "7x8, actual source colors for both objects. Index A is the R11 target. Describe A first. B is largest other marked car by full duration area. k19 is a deliberately absent foil. k15 has a tiny end-only car.",
+  "checks": "Five multi-car clips. 40 calls each. reverse gives B first with different phrasing and B as the requested target. mirror flips RGB, spatial positions in text and noise, then unflips scores for evaluation. balanced describes starting colors explicitly in both prompts, exchanging only unchanged versus bright red. Keep A as index one in the stored bits for all prompts.",
+  "scores": "At steps nearest requested sigmas, sum inner products and squared norms across the two states and channels per 8x8 latent site. Reliability uses median of joint energy. Compare signed s, MA, MB, matched p energy and v10-v00 energy using R6 two-state rule, archived R11 mask and simple position. Evaluate nearest sites with area weights over labeled pixels at frames 0,4,8,12,16. Compare A to all other cars and individually to B. Weighted AUROC with ties=1/2. Report per clip, equal weight among R11 multi (others >=1% clip, n=5). Report directions separately by state and stacked.",
+  "go": "For evidence of binding, require positive mean selection and mean AUROC above 0.5 on both original-A and independently reworded/reordered-B versus their paired car, with both selections positive on a majority of the five. Check against matched energy and mirror separately. Do not treat algebraic reversal or isolated A detection as binding. These are exploratory diagnostics, not significance tests.",
+  "variants": [
+    "main",
+    "reverse",
+    "mirror",
+    "balanced"
+  ],
+  "records": {
+    "k00": [
+      "silver",
+      "hatchback parked nearest the camera on the right",
+      "dark brown",
+      "sedan parked just ahead on the left"
+    ],
+    "k09": [
+      "white",
+      "sedan initially on the right facing the camera",
+      "dark blue",
+      "SUV initially on the left moving out of view"
+    ],
+    "k11": [
+      "white",
+      "SUV on the left of the convertible",
+      "dark burgundy",
+      "convertible on the right of the SUV"
+    ],
+    "k15": [
+      "light silver",
+      "hatchback waiting close to the camera at the traffic light",
+      "light gray",
+      "distant car on the right across the intersection"
+    ],
+    "k18": [
+      "light silver",
+      "large hatchback on the left in the foreground",
+      "black",
+      "smaller car ahead on the right"
+    ],
+    "k19": [
+      "silver",
+      "sedan facing the camera next to the pedestrians",
+      "black",
+      "second car on the far right"
+    ],
+    "k20": [
+      "white",
+      "hatchback in the left lane by the guardrail",
+      "silver",
+      "hatchback in the lane immediately to its right"
+    ]
+  },
+  "multi": [
+    "k00",
+    "k09",
+    "k11",
+    "k18",
+    "k20"
+  ]
+}

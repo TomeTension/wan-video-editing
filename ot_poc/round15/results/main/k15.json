@@ -1,0 +1,40 @@
+{
+  "scene": "k15",
+  "seed": 42,
+  "source": "b4cd3086ff4345d6ab51cfdb7f8a525099c7c40b7f60bd5c4b56714a29de2f19",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "95ca8176a8befd133b9518e4d3c159b5633a0efcb3167b2fb42611f9da92e72a",
+  "latent": "6545b89881669e71dac6e792b79a8370a6c8fe3d6d11458d6818db0146b4feda",
+  "mirror": false,
+  "stamp": "e43ba5ef998082eada9e11be78464f0096cdbf212f11fb595633244be28d79f5",
+  "words": [
+    "A street scene. The hatchback waiting close to the camera at the traffic light is light silver. The distant car on the right across the intersection is light gray.",
+    "A street scene. The hatchback waiting close to the camera at the traffic light is bright red. The distant car on the right across the intersection is light gray.",
+    "A street scene. The hatchback waiting close to the camera at the traffic light is light silver. The distant car on the right across the intersection is bright red.",
+    "A street scene. The hatchback waiting close to the camera at the traffic light is bright red. The distant car on the right across the intersection is bright red."
+  ],
+  "embeddings": [
+    "58ce372563b68cb561217bd07d33d1358afe1c97434d6dd2b32b3cf8eeca3826",
+    "00ec75accb64cb322e80f680f53f8ba96aa380843596a0a8b6b90bcfd0e22c9d",
+    "9e413fb59d19e0a7698eb2c8d411ca9df3133f333480aacb443781d55e576fde",
+    "998c0626a096eab87e51d2f252437681a6d56a57f2ede5de6ae79b45df59eac0"
+  ],
+  "mode": "main",
+  "steps": [
+    9,
+    15
+  ],
+  "sigmas": [
+    0.7853399515151978,
+    0.4996665418148041
+  ],
+  "states": [
+    "b2b4658eb3bf37b86ff3f7f5d355c816a1447d529c9f1d2d590e5387b25662a4",
+    "61d807a3e47a66fee87e5f10b3f4019b691a397afb11c65a3b307a6d725648fd"
+  ],
+  "file": "b9087362cce18c216b000e54840a027e61d738b56b0d462aa77fc2b35ec99c90",
+  "nfe": 8,
+  "seconds": 8.74664239998674,
+  "peak_mib": 5758.47802734375,
+  "finished": "2026-12-20T15:21:17+08:00"
+}

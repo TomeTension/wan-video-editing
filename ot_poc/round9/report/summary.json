@@ -1,0 +1,21 @@
+{
+  "shapes": {
+    "videos": 392,
+    "strata": 368,
+    "rho": 96,
+    "residual_swap": 864,
+    "pairs": 304,
+    "interaction": 72,
+    "factorial": 288,
+    "opposite": 144
+  },
+  "nfe": 6779,
+  "seconds": 4266.829028099994,
+  "peak_mib": 6020.8974609375,
+  "stages": {
+    "prefix": 4,
+    "replay": 1,
+    "alias": 4,
+    "suffix": 135
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "scene": "car-turn",
+  "seed": 43,
+  "control": "469d05e166e3b2eb274a6d367ee70d210551f1ff15e661e6b65ce4e32a945af1",
+  "weights": "156e57f1325bc2247545b97f878c503a8dd09e258b1d03a6ced88f28f17efdc2",
+  "k": 2,
+  "noise": "8151cca9972476f74616193248adaca01cb3d33e0bb1d43af8aabc1a2b34dfb1",
+  "source": "686a526c281c2b6473e723721922dcfa011fd5abf4442d05b66b903d1654758a",
+  "branch_input": "f84e39753dac2ddacd52088a9f65160ba6a19dfad06c93792e75b09fbe371c9e",
+  "cache": "8f0ae332d8009b6d5f746b38ed9b9fe30dedac32793345c52d92553caba1d570",
+  "stamp": "b7ad298e8852c0e406d5c8b8bf77dc0c4552529561b35a6fa441009745c57703",
+  "arm": "F25",
+  "standalone": 60,
+  "nfe": 51,
+  "steps": [
+    {
+      "i": 2,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 3,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 4,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 5,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 6,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 7,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 8,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 9,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 10,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 11,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 12,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 13,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 14,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 15,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 16,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 17,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 18,
+      "d": true,
+      "c": false
+    },
+    {
+      "i": 19,
+      "d": true,
+      "c": false
+    }
+  ],
+  "q": 1.0,
+  "verified": false,
+  "fallback": false,
+  "rgb": "2d1438674d4f7d66bb0da0d77fad7c86fe1977996fe6161f2933b56fb047c939",
+  "seconds": 31.912863799996558,
+  "peak_mib": 6009.90673828125,
+  "finished": "2026-12-20T10:23:33+08:00"
+}

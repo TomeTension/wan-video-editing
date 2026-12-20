@@ -1,0 +1,19 @@
+{
+  "scene": "car-turn",
+  "arm": "BU",
+  "multiplier": 1.125,
+  "k": 3,
+  "plan": "536be0b1db8e80cff27e9bf12bbd61a520a129b382c65c76de2814cef5b1b3fd",
+  "phase": "refine",
+  "code": "54901f0e0722626b0c57966879ef32e98c2634d43bf6ae69407f7ed8087c5ad9",
+  "base_key": "0da29cba50f823d72c4f45c779bedca64b45a13f3f87d1584d40ef1b9ea76d40",
+  "branch_input": "59dd80b2cadd0321d2c89faa362f1a2d06804e173eba607467576f7e3e20a58a",
+  "rgb": "5d8d19efef205b44e626864be9ed569cbf1e7fd6d552b9d809f25fb6d9b9eedc",
+  "maps": "a5fcb64ae1b7719526efd4eafdb72aab9db68a74afa9435606bf65c5d0421b91",
+  "nfe": 48,
+  "standalone": 60,
+  "gram": [],
+  "seconds": 30.667209100000036,
+  "finished": "2026-12-20T06:02:18+08:00",
+  "peak_mib": 6007.1650390625
+}

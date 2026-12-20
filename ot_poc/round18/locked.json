@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "B0",
+    "B2",
+    "C2"
+  ],
+  "design": "1fa1d198adc7cc6bac4881e921b03ef76919e8fc2ce1817f7c361023866ad6a5",
+  "ranking": "On the five original clips within B2-B5 and C1-C4 separately maximize pairs jointly successful, then total joint, then pairs with WorstBinding>=.02, then mean WorstBinding after clipping negative foil gains to zero, then mean Gmin, then smaller index. No per-scene tuning. Keep B0 as mandatory reference, including if all alternatives fail. B1 and B6 are controls. Test the three on five other KITTI sequences with crops, targets and captions fixed before holdout generation. Avoid generalization claims in this small sample.",
+  "development": "f58beffd43627484fe7ec6fb76ec8caa037e84ec8b2386db605000fafe5ec317",
+  "inputs": "2045e0cd0ed39293fb47b70a154391c55dcd432921a711c4cf435c23315e6790",
+  "created": "2026-12-20T18:51:08+08:00"
+}

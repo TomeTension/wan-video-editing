@@ -1,0 +1,30 @@
+{
+  "new_calls": 15,
+  "prefix_new_calls": 15,
+  "cache_hits": 0,
+  "plan": {
+    "scene": "s101",
+    "event": 3,
+    "last_prefix": 3,
+    "prefix": 12,
+    "event_red_and_probes": 3,
+    "suffix": {},
+    "red_base": 0,
+    "new_min": 15,
+    "red_mask_extra_if_both": null,
+    "max_extra_if_both": 0
+  },
+  "bright_event": 3,
+  "checked_support": [
+    0.34612104049382975,
+    0.6974850437979909,
+    0.5143023254964525,
+    0.6847503649769267
+  ],
+  "seconds": 8.519114099995932,
+  "requested": [],
+  "executed": [],
+  "probe": true,
+  "version": "9b9adffbd89fa9f04acdcc0ba411fc1a78c8e094d8dfd840db5b9e977400b1fb",
+  "peak_mib": 5755.35302734375
+}

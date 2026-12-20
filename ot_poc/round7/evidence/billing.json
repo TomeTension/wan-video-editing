@@ -1,0 +1,39 @@
+{
+  "new_calls": 2328,
+  "cache_hits": 159,
+  "seconds": 1418.4794105999827,
+  "peak_mib": 6015.90673828125,
+  "max_global_error": 1.0026703511911705e-07,
+  "max_frame_match_error": 5.936392339337315e-08,
+  "max_shift": {
+    "scene": "car-shadow",
+    "arm": "shift_frame",
+    "step": 6,
+    "global_error": 5.016727699924672e-09,
+    "max_frame_rel_difference": 3.3234018497729164e-08,
+    "frame_matched": true,
+    "min_multiplier": 1.7479406301795843,
+    "max_multiplier": 5.567447489195843,
+    "max_at_frame": 0,
+    "zero_fallback": 0
+  },
+  "fallbacks": 0,
+  "stages": {
+    "core": {
+      "nfe": 1443,
+      "seconds": 885.2965299999851
+    },
+    "extra": {
+      "nfe": 762,
+      "seconds": 461.8498266999959
+    },
+    "probe": {
+      "nfe": 75,
+      "seconds": 41.43972959999519
+    },
+    "verify": {
+      "nfe": 48,
+      "seconds": 29.893324300006498
+    }
+  }
+}

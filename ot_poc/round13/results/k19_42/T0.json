@@ -1,0 +1,111 @@
+{
+  "scene": "k19",
+  "seed": 42,
+  "source": "4ab1a82fa3a3abf99fdd5cbe1ca40654d8a56e1f394158de628eddb6f9e47d94",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "883ef2ee026d7b0094f6373dcb2d95e155bfe6243c72ee2ed18d8b0c7207a7f7",
+  "cache": "b60f862830bc5035d8c17663e6ce47f6be120b524c2d5a0b49ab2b4bb102cbc0",
+  "k": 4,
+  "branch_input": "cccd24b3282facf98876427a57c2daeca8ad529ed020e870b77ad1b2013bcfd7",
+  "weights": "2ad0559ce70e95ced50149bd7d753846a02258e0c72a421aa0fb4460cd807702",
+  "stamp": "63f6546737d51ccb833cc3625ec089cb3a09ec9bca36e82ccbbe51b55a99ee91",
+  "arm": "T0",
+  "short": false,
+  "privileged": true,
+  "text": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "27aaa8b3904bd5dbc9c4f1b50cbc2c0f4f188d86a6512375dba30276541d49e3",
+    "d041fbc74780212be344e04a486f7c5e51d280187d03c4295b61af3b7adb4529"
+  ],
+  "standalone": 60,
+  "cut": 0,
+  "occupancy_sha256": "98b2a87dc00865929e1b4706e85700eb4d78091cd7cdb020b2e4cc3290a249ce",
+  "mass": 0.07412632554769516,
+  "trace": [
+    {
+      "step": 0,
+      "retained_norm": 0.7435992360115051
+    },
+    {
+      "step": 1,
+      "retained_norm": 0.7462285757064819
+    },
+    {
+      "step": 2,
+      "retained_norm": 0.7737882733345032
+    },
+    {
+      "step": 3,
+      "retained_norm": 0.7524570226669312
+    },
+    {
+      "step": 4,
+      "retained_norm": 0.6872434020042419
+    },
+    {
+      "step": 5,
+      "retained_norm": 0.5671222805976868
+    },
+    {
+      "step": 6,
+      "retained_norm": 0.41475895047187805
+    },
+    {
+      "step": 7,
+      "retained_norm": 0.3826834261417389
+    },
+    {
+      "step": 8,
+      "retained_norm": 0.35238203406333923
+    },
+    {
+      "step": 9,
+      "retained_norm": 0.3286340832710266
+    },
+    {
+      "step": 10,
+      "retained_norm": 0.3139090836048126
+    },
+    {
+      "step": 11,
+      "retained_norm": 0.2999729514122009
+    },
+    {
+      "step": 12,
+      "retained_norm": 0.30491676926612854
+    },
+    {
+      "step": 13,
+      "retained_norm": 0.3002393841743469
+    },
+    {
+      "step": 14,
+      "retained_norm": 0.2945708632469177
+    },
+    {
+      "step": 15,
+      "retained_norm": 0.2917766869068146
+    },
+    {
+      "step": 16,
+      "retained_norm": 0.29100826382637024
+    },
+    {
+      "step": 17,
+      "retained_norm": 0.2929089665412903
+    },
+    {
+      "step": 18,
+      "retained_norm": 0.28947457671165466
+    },
+    {
+      "step": 19,
+      "retained_norm": 0.28898826241493225
+    }
+  ],
+  "nfe": 57,
+  "rgb": "c018362b1b8a4941fda87e44461894bfb9fcf5636ccdc2ab94e6a224343e60c3",
+  "seconds": 35.05845440000121,
+  "peak_mib": 6025.92431640625,
+  "finished": "2026-12-20T10:55:41+08:00"
+}

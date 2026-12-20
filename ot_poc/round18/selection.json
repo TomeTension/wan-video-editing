@@ -1,0 +1,52 @@
+[
+  {
+    "seq": 1,
+    "start": 378,
+    "ab": [
+      1083,
+      1086
+    ],
+    "left": 122,
+    "aim": "short occlusion and recovery"
+  },
+  {
+    "seq": 3,
+    "start": 39,
+    "ab": [
+      1001,
+      1000
+    ],
+    "left": 531,
+    "aim": "large scale disparity"
+  },
+  {
+    "seq": 6,
+    "start": 107,
+    "ab": [
+      1006,
+      1010
+    ],
+    "left": 586,
+    "aim": "left and right"
+  },
+  {
+    "seq": 7,
+    "start": 219,
+    "ab": [
+      1026,
+      1024
+    ],
+    "left": 586,
+    "aim": "crossing horizontal tracks"
+  },
+  {
+    "seq": 8,
+    "start": 365,
+    "ab": [
+      1013,
+      1014
+    ],
+    "left": 239,
+    "aim": "both centroids on left"
+  }
+]

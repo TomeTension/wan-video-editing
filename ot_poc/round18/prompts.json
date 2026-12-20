@@ -1,0 +1,52 @@
+{
+  "h01": {
+    "record": [
+      "dark gray",
+      "station wagon initially on the left turning toward the camera",
+      "white",
+      "sedan initially on the right behind the crossing SUV"
+    ],
+    "side": "left",
+    "rgb": "2c204090ff83fa54e85196874808ed64823239544e58a4ee361b5aabd3378a5e"
+  },
+  "h03": {
+    "record": [
+      "black",
+      "large minivan initially on the right near the camera",
+      "black",
+      "smaller sedan farther ahead on the left"
+    ],
+    "side": "right",
+    "rgb": "fee783930c460ac53832c10c14d477c78169ac6afc0989198fc56f161411a080"
+  },
+  "h06": {
+    "record": [
+      "dark burgundy",
+      "station wagon initially on the left behind the red van",
+      "silver",
+      "sedan initially on the right of the station wagon"
+    ],
+    "side": "left",
+    "rgb": "34c43f4b7f60f1cfee6d78aabdb4c1a1c4362827dd1c4591fb26543fe50ea61d"
+  },
+  "h07": {
+    "record": [
+      "dark gray",
+      "station wagon initially to the right of the hatchback near the garages",
+      "black",
+      "hatchback initially to the left of the station wagon and closer to the camera"
+    ],
+    "side": "right",
+    "rgb": "a400af5c7e02e38ba8b4d698b1fcd1c31ff56bda898b51f3f65b28b89e15dde4"
+  },
+  "h08": {
+    "record": [
+      "dark red",
+      "car on the left of the two nearby cars",
+      "dark gray",
+      "hatchback on the right of the two nearby cars"
+    ],
+    "side": "left",
+    "rgb": "5ca8fcf3bff0a3774d1fc952090a7285d687c4785e6d4a36ec47e0971a513756"
+  }
+}

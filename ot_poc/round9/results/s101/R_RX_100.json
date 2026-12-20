@@ -1,0 +1,16 @@
+{
+  "scene": "s101",
+  "hist": "R",
+  "arm": "RX",
+  "q": 1.0,
+  "k": 3,
+  "seed": 42,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "branch_input": "70e6bcd97f4ea15a4df9a6ef019ebab150d652d91dce60806787c02dcb43193e",
+  "mask_source": "R",
+  "rgb": "96b3bad0015f0e45f07db26b0b7200dd165d4ae4228a20111ce8fec363b42b42",
+  "alias": "red_mask",
+  "nfe": 0,
+  "seconds": 0.0,
+  "peak_mib": 0
+}

@@ -1,0 +1,96 @@
+{
+  "cut": 2,
+  "nfe": 51,
+  "steps": [
+    {
+      "step": 2,
+      "mode": "none"
+    },
+    {
+      "step": 3,
+      "mode": "none"
+    },
+    {
+      "step": 4,
+      "mode": "none"
+    },
+    {
+      "step": 5,
+      "mode": "none"
+    },
+    {
+      "step": 6,
+      "mode": "none"
+    },
+    {
+      "step": 7,
+      "mode": "none"
+    },
+    {
+      "step": 8,
+      "mode": "none"
+    },
+    {
+      "step": 9,
+      "mode": "none"
+    },
+    {
+      "step": 10,
+      "mode": "none"
+    },
+    {
+      "step": 11,
+      "mode": "none"
+    },
+    {
+      "step": 12,
+      "mode": "none"
+    },
+    {
+      "step": 13,
+      "mode": "none"
+    },
+    {
+      "step": 14,
+      "mode": "none"
+    },
+    {
+      "step": 15,
+      "mode": "none"
+    },
+    {
+      "step": 16,
+      "mode": "none"
+    },
+    {
+      "step": 17,
+      "mode": "none"
+    },
+    {
+      "step": 18,
+      "mode": "none"
+    },
+    {
+      "step": 19,
+      "mode": "none"
+    }
+  ],
+  "plain": true,
+  "standalone": 61,
+  "branch_input": "e3190b4f00f8ee36e5a59a47ff66747ec7b48a0888960915873c00177a93857e",
+  "base_key": "dd9836055ed32fec86d5171ac610a23566d0101aae6210151ab579716ad68ece",
+  "red_key": "28cd09135070167b092df3300274271fd54a0ebe854ac384201d38b9f0f94baa",
+  "source": "4c0cb5d0c6512dc714da60c854005db61aca2c129cd71890392e310dda008f74",
+  "protocol": "a59523d77c1f2e79966f1b6eb29d62fef9c7079af31122ffe03ba01f92722d6e",
+  "control": "c4cc39d83df8e9dfa97d19ccc77662c60377607e54ca87486617b9cb2aea94a8",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "scene": "s103",
+  "arm": "late_red",
+  "alias": null,
+  "rgb": "7dc1fd7ec61294b252c9a282f5831f854ad19d5170a7a95f7394b4c3212e17b9",
+  "r6_event": 2,
+  "red_text_source": "explicit:3d648d68b43b3b5991841bbed90feda35e506178c3486a018d30a311468ab086#None",
+  "eta": 2.8125,
+  "code": "9b9adffbd89fa9f04acdcc0ba411fc1a78c8e094d8dfd840db5b9e977400b1fb",
+  "seed": 42
+}

@@ -1,0 +1,9 @@
+{
+  "method": "white_prompt",
+  "tau": null,
+  "eta": 0.0,
+  "seconds": 36.40623810000034,
+  "nfe": 40,
+  "peak_mib": 6000,
+  "injection": []
+}

@@ -1,0 +1,40 @@
+{
+  "date_bj": "2026-12-20",
+  "stage": "R8",
+  "sources": [
+    "car-turn",
+    "car-shadow",
+    "s101",
+    "s102",
+    "s103"
+  ],
+  "seed": 42,
+  "base": "R6 and R7 T2 prefixes at k, CFG=5, eta=2.8125. No ASTD, no feedback or evaluation masks during sampling",
+  "primary": [
+    "BU",
+    "BM",
+    "RU",
+    "RM"
+  ],
+  "reuse": {
+    "BU": "T2",
+    "BM": "mask",
+    "RU": "late_red",
+    "RM": "late_red_mask"
+  },
+  "multipliers": [
+    0.6,
+    0.8,
+    1,
+    1.25,
+    1.6
+  ],
+  "auxiliary": "Gram-preserving bright component control BG for first four sources only, same grid",
+  "target": "Per-scene T2 gain net of W0. W0 background PSNR >=15 dB vs source, source R>0 and G>=0.05 for all incl target",
+  "match": "All |G/T2_net-1|<=.05 AND max(G)/min(G)<=1.05. Select viable actual tuple by min max abs target gap, sum squared gaps, sum squared deviations of multipliers from 1, lexicographic ascending multipliers in BU BM RU RM order. No use of background quantities except W0 eligibility. No interpolated outputs.",
+  "controls": "Freeze selected primary tuple before BG comparison. Require same target and max/min with BM, prefer minimum absolute G/BM.G-1 then distance to 1 then multiplier. Also report all raw contrasts and matched pairs at identical multiplier. Do not count repeated comparisons as scenes.",
+  "outcomes": "B=mean absolute change of red chroma outside ROI vs source, then W0. D_B=BM/BU-1 and D_R=RM/RU-1. Interaction D_B-D_R and raw difference in differences. Include MAE PSNR SSIM flicker high red fraction, signed change, pads and residuals. Reversal means D_B<0 and D_R>0.",
+  "decision": "At least 3 primary matched incl >=1 real and strict majority reversals for further wording-specific interpretation. If <3 matches, predeclare single round of gain-only midpoint refinement on eligible but failed scenes: for each of four arms, include every consecutive grid interval bracketing target and both intervals adjacent to closest point (tie by |lambda-1| then lambda). For targets outside sampled range include 0.4 and 1.9. Assess separately. No further adaptive tuning on B. No new sources for this phase.",
+  "diagnostic": "Additive signed background and compensation against stop. Norm control preserves combined norm, component norm and cross term per latent frame. Near-degenerate frames revert to original. No claims of pure spatial identification.",
+  "count": "80 new main + 20 new Gram controls. Twenty original endpoints at lambda=1, 5 W0 and 5 stop reused. One replay of car-turn RM for verification, excluded from comparisons."
+}

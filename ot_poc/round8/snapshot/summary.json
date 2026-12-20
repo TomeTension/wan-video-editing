@@ -1,0 +1,38 @@
+{
+  "phase": "grid",
+  "partial": true,
+  "plan": "536be0b1db8e80cff27e9bf12bbd61a520a129b382c65c76de2814cef5b1b3fd",
+  "paired": 0,
+  "reversals": 0,
+  "scenes": [],
+  "new": {
+    "count": 24,
+    "calls": 1220,
+    "seconds": 764.227038099998
+  },
+  "peak_mib": 6010.46240234375,
+  "stages": {
+    "verify": {
+      "count": 1,
+      "calls": 48,
+      "seconds": 30.3980561999997
+    },
+    "grid": {
+      "count": 18,
+      "calls": 852,
+      "seconds": 539.1643910999992
+    },
+    "BG": {
+      "count": 5,
+      "calls": 320,
+      "seconds": 194.66459079999913
+    },
+    "refine": {
+      "count": 0,
+      "calls": 0,
+      "seconds": 0
+    }
+  },
+  "max_gram_error": 9.982811733259709e-09,
+  "fallback": 0
+}

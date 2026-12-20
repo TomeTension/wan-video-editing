@@ -1,0 +1,25 @@
+{
+  "scene": "k18",
+  "seed": 43,
+  "source": "aafb5a3fa67e008a41beba2845b1d4bdb44b9d9a3c0b0a9f4167ec81f2974fb0",
+  "noise": "8151cca9972476f74616193248adaca01cb3d33e0bb1d43af8aabc1a2b34dfb1",
+  "control": "13e0c6241dc5b8e070359b0a7c69a9b21f112bba1e05ae1d112f984e0a37b187",
+  "latent": "40e6cb68de33dbfc30f1b2c6123edc277fdabe6fc85952dedd2c5f2ac40bde30",
+  "mirror": false,
+  "text": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "27aaa8b3904bd5dbc9c4f1b50cbc2c0f4f188d86a6512375dba30276541d49e3",
+    "d041fbc74780212be344e04a486f7c5e51d280187d03c4295b61af3b7adb4529"
+  ],
+  "stamp": "bbd14d2b45e8f08b8d79a0d96b91f01cdc85d038dcfe1afeb14f9c92b4ae4ded",
+  "arm": "Direct",
+  "nfe": 40,
+  "standalone": 40,
+  "final_latent": "c7038e95625ef0b0487a8d6b1a71ab4c34aae7a477ab1e0789c15a39d938b2a3",
+  "gate": null,
+  "trace": [],
+  "rgb": "c76cd12b5ed31edcfa0d4d07d7c987ad5159f1ef9aba3c80bfc1df29629f8a36",
+  "seconds": 24.901701300012064,
+  "peak_mib": 6015.35888671875,
+  "finished": "2026-12-20T15:41:58+08:00"
+}

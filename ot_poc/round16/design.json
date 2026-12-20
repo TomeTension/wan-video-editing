@@ -1,0 +1,45 @@
+{
+  "created": "2026-12-20 15:21 +08:00",
+  "sources": [
+    "k00",
+    "k09",
+    "k11",
+    "k15",
+    "k18",
+    "k19",
+    "k20"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "reuse": [
+    "W0",
+    "BU",
+    "BM"
+  ],
+  "new": [
+    "VAE",
+    "Direct",
+    "Residual",
+    "ResidualM"
+  ],
+  "params": {
+    "steps": 20,
+    "eta": 2.8125,
+    "cfg": 5,
+    "astd": false,
+    "seed_control": 42,
+    "precision": "BF16 transformer and FP32 integration, normalized posterior mode",
+    "m": 0.02,
+    "p": 15,
+    "minimum_G": 0.05,
+    "min_vehicle_fraction": 0.01
+  },
+  "text": "Use exact archived R11 white and bright red descriptions across all methods, so prompt and target-conditioning changes are kept separate from source anchoring. No reference mask or extra localization model in generation. Test explicit instance prompts separately.",
+  "dynamics": "Source state (1-sigma)*z + sigma*eps. Euler delta starts at zero on the same 20 Wan grid intervals (first sigma slightly under 1), x_e=x_s+delta. Residual uses F=v_white, M=1. ResidualM uses the exact R11 mask made on the original BU prefix for that seed, active from step 0, no support threshold. Cache charged separately; six original-trajectory calls suffice for a fresh two-step prefix. No compensation, no prox. Direct uses UniPC and CFG 5 for bright red from normal initial noise. VAE given once per scene.",
+  "controls": "For seed 42 all seven scenes only. Independently integrate Euler BU and its eta=0 reconstruction E0 with CFG 5 from noise. Also integrate simple noise Euler Plain and Plain0 with F=v_white and no CFG. Dual uses anchor Euler with F=v_neg+5(v_white-v_neg) on both paths. All edited arms use eta 2.8125 except Direct (CFG 5 bright red, eta 5 equivalent). Check delta zero by a separate actual white prediction on each of 20 steps for the first sample.",
+  "scoring": "R = source-relative red change, G = change vs own no-edit reconstruction (W0 for Direct/BU/BM, VAE for anchored, matched E0 or Plain0 for Euler controls). Report old success and joint separately. Joint requires R>0, G>=0.05, final video exterior PSNR>=15dB and G - max(other G)>=0.02 on clips with material neighbours (per instance >=1% duration-area). Also report all tiny cars and pooled strong neighbour for comparability. Threshold p inherits R6. m chosen at 40% of the development edit floor before viewing R16. No threshold optimization. Equal-weight by scene, paired bootstrap over scenes. Temporal gradient residual, structural similarity on target after removing chroma, and source/output per-frame motion fidelity proxies. Never claim identity preservation from pixel metrics.",
+  "screen": "Test first that VAE reduces baseline error, that Residual beats BU on mean final background PSNR and on mean R without losing joint successes, and that the advantage in PSNR and R persists against seed-42 plain Euler from noise. Check dose, interaction with CFG, effect of mask, stability and failures separately. R17 depends on R15 binding and R16 anchoring, not just reconstruction."
+}

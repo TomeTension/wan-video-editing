@@ -1,0 +1,43 @@
+{
+  "new_model_calls": 0,
+  "first_upcrossing": 4,
+  "threshold": 0.49932417251097133,
+  "experiments": [
+    {
+      "budget": 0,
+      "probed": [],
+      "reasons": [],
+      "accepted": 0,
+      "equivalent_nfe": 60,
+      "same_final_latent": true
+    },
+    {
+      "budget": 1,
+      "probed": [
+        4
+      ],
+      "reasons": [
+        "nonlinear_preview"
+      ],
+      "accepted": 0,
+      "equivalent_nfe": 64,
+      "same_final_latent": true
+    },
+    {
+      "budget": 3,
+      "probed": [
+        4,
+        5,
+        11
+      ],
+      "reasons": [
+        "nonlinear_preview",
+        "nonlinear_preview",
+        "response_drift"
+      ],
+      "accepted": 0,
+      "equivalent_nfe": 72,
+      "same_final_latent": true
+    }
+  ]
+}

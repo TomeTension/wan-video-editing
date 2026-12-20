@@ -1,0 +1,22 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "diffusers": "0.36.0",
+  "model": "Wan2.1-VACE-1.3B-diffusers",
+  "precision": "bf16",
+  "shape": [
+    1,
+    16,
+    5,
+    32,
+    56
+  ],
+  "new_nfe": 20,
+  "relative_diff_first_state": 0.0,
+  "seconds_per_forward": [
+    0.5525695333334019,
+    0.5445586333333571,
+    0.5474541166666617
+  ],
+  "median_seconds": 0.5474541166666617
+}

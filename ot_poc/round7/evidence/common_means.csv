@@ -1,0 +1,29 @@
+﻿reference,criterion,contrast,scenes,usable,B_down,B_mean
+source,spatial_common,mask_vs_frame,s101,1,1,-0.02387641696585885
+source,spatial_common,mask_vs_shift_frame,s101,1,0,0.01940657634571674
+source,timing_common,mask_vs_fixed4,car-turn car-shadow s101 s102,4,2,0.002312691676100015
+source,timing_common,mask_vs_timing_swap,car-turn car-shadow s101 s102,4,3,-0.022818785248539253
+source,late_both,mask_vs_T2,car-turn car-shadow s101,3,3,-0.09400085577732364
+source,late_both,late_red_mask_vs_late_red,car-turn car-shadow s101,3,0,0.033087571849590804
+source,late_four,mask_vs_T2,s101,1,1,-0.06521219735645822
+source,late_four,late_red_mask_vs_late_red,s101,1,0,0.05595714973116839
+source,late_four,late_red_vs_T2,s101,1,1,-0.11032939937207065
+source,late_four,late_red_mask_vs_mask,s101,1,0,0.0049917521195153025
+source,full_four,mask_vs_T2,,0,0,
+source,full_four,red_mask_vs_red,,0,0,
+source,full_four,red_vs_T2,,0,0,
+source,full_four,red_mask_vs_mask,,0,0,
+white,spatial_common,mask_vs_frame,s101,1,1,-0.049691739473315955
+white,spatial_common,mask_vs_shift_frame,s101,1,0,0.027969941310258983
+white,timing_common,mask_vs_fixed4,car-turn car-shadow s101 s102,4,2,0.02081616428414737
+white,timing_common,mask_vs_timing_swap,car-turn car-shadow s101 s102,4,4,-0.12072942788596636
+white,late_both,mask_vs_T2,car-turn car-shadow s101,3,3,-0.13661559375910848
+white,late_both,late_red_mask_vs_late_red,car-turn car-shadow s101,3,0,0.13842070803515125
+white,late_four,mask_vs_T2,s101,1,1,-0.1288372999226126
+white,late_four,late_red_mask_vs_late_red,s101,1,0,0.018015119359873655
+white,late_four,late_red_vs_T2,s101,1,1,-0.1276808716899036
+white,late_four,late_red_mask_vs_mask,s101,1,0,0.019366487393936538
+white,full_four,mask_vs_T2,,0,0,
+white,full_four,red_mask_vs_red,,0,0,
+white,full_four,red_vs_T2,,0,0,
+white,full_four,red_mask_vs_mask,,0,0,

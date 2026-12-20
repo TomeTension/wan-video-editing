@@ -1,0 +1,25 @@
+{
+  "kind": "DAVIS",
+  "url": "https://data.vision.ee.ethz.ch/csergi/share/davis/DAVIS-2017-trainval-480p.zip",
+  "sequence": "car-shadow",
+  "frames": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32
+  ],
+  "transform": "center fit 448x256, Lanczos RGB, nearest for id 1"
+}

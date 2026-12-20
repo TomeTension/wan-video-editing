@@ -1,0 +1,40 @@
+{
+  "scene": "k19",
+  "seed": 42,
+  "source": "4ab1a82fa3a3abf99fdd5cbe1ca40654d8a56e1f394158de628eddb6f9e47d94",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "883ef2ee026d7b0094f6373dcb2d95e155bfe6243c72ee2ed18d8b0c7207a7f7",
+  "latent": "c8f23075c7e25ecec8c82b90700d79b39bd0746b9f9a2e893a33ed18bb3ad450",
+  "mirror": false,
+  "stamp": "e43ba5ef998082eada9e11be78464f0096cdbf212f11fb595633244be28d79f5",
+  "words": [
+    "A street scene. The sedan facing the camera next to the pedestrians is silver. The second car on the far right is black.",
+    "A street scene. The sedan facing the camera next to the pedestrians is bright red. The second car on the far right is black.",
+    "A street scene. The sedan facing the camera next to the pedestrians is silver. The second car on the far right is bright red.",
+    "A street scene. The sedan facing the camera next to the pedestrians is bright red. The second car on the far right is bright red."
+  ],
+  "embeddings": [
+    "295de0716eb6d3a55a080e7b5be26a084b32b3248b87bed2c9163d736f0b9b7a",
+    "72dacba05938f33a8f591e88ca4667b7aba981a768facb2e1a9d00d8b7ac6c22",
+    "4ffaf08aef218f5b1f3707fe12d19901d5c47f3aee1043d9a38d3240d1fd6f43",
+    "c71a47850ba85076110c4b389a258c21822c8de4e88bdcd66e425bd8db832b13"
+  ],
+  "mode": "main",
+  "steps": [
+    9,
+    15
+  ],
+  "sigmas": [
+    0.7853399515151978,
+    0.4996665418148041
+  ],
+  "states": [
+    "ee67e20b204a31f8f08c710aeea9ad4babf12388c7fc1a26b0605ecf35b0770a",
+    "2ee7dcd663ed4fc2663c9bbcf371e5f77e54226dded23bf407d1786c9e74b998"
+  ],
+  "file": "0a7dda6ff387258072524875951949530dc93f617a3c9c7be68e106c594c2a3e",
+  "nfe": 8,
+  "seconds": 8.73945680000179,
+  "peak_mib": 5758.47802734375,
+  "finished": "2026-12-20T15:21:34+08:00"
+}

@@ -1,0 +1,11 @@
+﻿scene,reference,spatial_common,timing_common,chain_common,late_both,late_four,full_four
+car-turn,source,False,True,False,True,False,False
+car-shadow,source,False,True,False,True,False,False
+s101,source,True,True,True,True,True,False
+s102,source,False,True,False,False,False,False
+s103,source,False,False,False,False,False,False
+car-turn,white,False,True,False,True,False,False
+car-shadow,white,False,True,False,True,False,False
+s101,white,True,True,True,True,True,False
+s102,white,False,True,False,False,False,False
+s103,white,False,False,False,False,False,False

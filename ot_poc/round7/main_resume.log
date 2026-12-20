@@ -1,0 +1,43 @@
+{"scene": "car-shadow", "event": 5, "last_prefix": 5, "prefix": 18, "event_red_and_probes": 3, "suffix": {"scalar": 42, "frame": 42, "shift_frame": 42, "fixed4": 45, "late_red": 42, "late_red_mask": 42}, "red_base": 0, "new_min": 276, "red_mask_extra_if_both": null, "max_extra_if_both": 0}
+{"scene": "s101", "event": 3, "last_prefix": 4, "prefix": 15, "event_red_and_probes": 3, "suffix": {"scalar": 48, "frame": 48, "shift_frame": 48, "fixed4": 45, "late_red": 48, "late_red_mask": 48}, "red_base": 0, "new_min": 303, "red_mask_extra_if_both": null, "max_extra_if_both": 0}
+{"scene": "s102", "event": 2, "last_prefix": 4, "prefix": 15, "event_red_and_probes": 3, "suffix": {"scalar": 51, "frame": 51, "shift_frame": 51, "fixed4": 45, "late_red": 51, "late_red_mask": 51}, "red_base": 0, "new_min": 318, "red_mask_extra_if_both": null, "max_extra_if_both": 0}
+{"scene": "s103", "event": 2, "last_prefix": 4, "prefix": 15, "event_red_and_probes": 3, "suffix": {"scalar": 51, "frame": 51, "shift_frame": 51, "fixed4": 45, "late_red": 51, "late_red_mask": 51}, "red_base": 0, "new_min": 318, "red_mask_extra_if_both": null, "max_extra_if_both": 0}
+Cold R7 budget ignoring resumed arms and existing R7 prefixes: 1215 to 1215 condition calls.
+Encoding prompts
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 46.87it/s]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.70s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.98s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.09s/it]
+Saved car-shadow scalar branch NFE 42
+Saved car-shadow frame branch NFE 42
+Saved car-shadow shift_frame branch NFE 42
+Saved car-shadow fixed4 branch NFE 45
+Saved car-shadow late_red branch NFE 42
+Saved car-shadow late_red_mask branch NFE 42
+car-shadow 255 new calls, 21 prediction hits.
+Saved s101 scalar branch NFE 48
+Saved s101 frame branch NFE 48
+Saved s101 shift_frame branch NFE 48
+Saved s101 fixed4 branch NFE 45
+Saved s101 late_red branch NFE 48
+Saved s101 late_red_mask branch NFE 48
+s101 288 new calls, 15 prediction hits.
+Saved s102 scalar branch NFE 51
+Saved s102 frame branch NFE 51
+Saved s102 shift_frame branch NFE 51
+Saved s102 fixed4 branch NFE 45
+Saved s102 late_red branch NFE 51
+Saved s102 late_red_mask branch NFE 51
+s102 306 new calls, 12 prediction hits.
+Saved s103 scalar branch NFE 51
+Saved s103 frame branch NFE 51
+Saved s103 shift_frame branch NFE 51
+Saved s103 fixed4 branch NFE 45
+Saved s103 late_red branch NFE 51
+Saved s103 late_red_mask branch NFE 51
+s103 306 new calls, 12 prediction hits.
+Total new conditional calls: 1155

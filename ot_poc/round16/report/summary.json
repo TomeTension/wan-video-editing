@@ -1,0 +1,9 @@
+{
+  "cases": 21,
+  "controls": 7,
+  "new": 105,
+  "nfe": 4738,
+  "seconds": 3031.366026100004,
+  "peak_mib": 6015.35888671875,
+  "screen": true
+}

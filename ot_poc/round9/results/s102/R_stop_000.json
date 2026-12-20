@@ -1,0 +1,19 @@
+{
+  "scene": "s102",
+  "hist": "R",
+  "arm": "stop",
+  "q": 0,
+  "k": 2,
+  "seed": 42,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "branch_input": "495a06593946e40cfb876fac4a40e3817dfff5600bda0b144cc3415ec6a6c7aa",
+  "mask_source": null,
+  "nfe": 34,
+  "steps": [],
+  "alias": null,
+  "verified": null,
+  "rgb": "fb0edd8f7fe4c4777e2303339185c8c9946c5f3bb02461a598047101b426ed08",
+  "seconds": 22.852673399997002,
+  "peak_mib": 6020.8974609375,
+  "finished": "2026-12-20T07:03:10+08:00"
+}

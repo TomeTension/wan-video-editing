@@ -1,0 +1,61 @@
+{
+  "scene": "h06",
+  "seed": 42,
+  "source": "34c43f4b7f60f1cfee6d78aabdb4c1a1c4362827dd1c4591fb26543fe50ea61d",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "dd93fd00fcb2b97953544aad6b3bb676f2786e348b1da4be2eb3b3a7f58de432",
+  "latent": "4a09b914659dd95fcbc667d21c9a8f6aae947741b403933ec5a77ac4d9789564",
+  "mirror": false,
+  "stamp": "4074bc6d801868465e6c58094bcd42c7d0c1cb087d13dd247abdb4e9ae967396",
+  "text": [
+    "a54c514aea7bc1a047419450530feab8399d015fad440d833af25144eec35165",
+    "d89c5f6cc9570e57e055bd3d54bbd62593779a2a9f4b0918a70e03ff27370557",
+    "3c386970fd59159b007f60720bba78c6e493c6a34b3e95ea6498e3839cd44d46",
+    "9fb6df04f7d850bd3f4fb0cab8aa7e515e3eb8dec169eb9442b5bf50af9f9097"
+  ],
+  "words": [
+    "A street scene. The station wagon initially on the left behind the red van is dark burgundy. The sedan initially on the right of the station wagon is silver.",
+    "A street scene. The station wagon initially on the left behind the red van is bright red. The sedan initially on the right of the station wagon is silver.",
+    "A street scene. The station wagon initially on the left behind the red van is dark burgundy. The sedan initially on the right of the station wagon is bright red.",
+    "A street scene. The station wagon initially on the left behind the red van is bright red. The sedan initially on the right of the station wagon is bright red."
+  ],
+  "raw": "f509df37e4823c91279bea7d87716a52654cdd0afeca7352f4dcdc7e1c2b8a9a",
+  "masks": {
+    "posA": "ec055516b3118981650d1bc44d532d3f7756e533db5adacc53d8f7167642762f",
+    "posB": "7e51bfde374d2ef82b793ca2079f0d1af18ac4282982918af5d662f10db44e63",
+    "cfA": "c25ca804a48533bcc5864cc41f858b778c5f65240053a04c4490426d9356d67e",
+    "cfB": "b78af0f481a190f70ef9baf18714879787cbd4ee7f8c35ff3567887792cfc7c3",
+    "shiftA": "e5dccd5c26e64c84beb4be843176cfd153a5fc7e75149433220c7efbe4fc4f91",
+    "shiftB": "c8d3439bd58415327fda40883cecb192ef9d2465ec7e3e6d6289609d45cee5d7",
+    "H": "3c9964b7986326afd9dfd716da021587431f6e18b9267f4435753679dacb7c78"
+  },
+  "source_v": [
+    "5709152defd9a2a41cca08041206d582b546e6c1143fb2f1fdcfb13a7d257519",
+    "373a21b975d9fb2bf307282ab12b9f951d558b55dc6ddcf9cb8773d47f66255c",
+    "4a7c74d0112385650f88c61dd01395488c83a66f97a9456e3bee976fa46eca63",
+    "c6a341a4ec291cad2c9b50d772b5c4dabbdbc8d3f9efe21c986d0a44b0dbf7c5",
+    "a73e74cb1af8fb3b390ba64b7669a0727478a63e6651780f9e8dca5becfd787e",
+    "e7e089a2b8063efcce921ea3f6964a31fb3452bd236460c80e7243f94284d654",
+    "0f737e49ccbcf7a16ce130d472d410682ed9b5d7611cb3d20323b1d0c48f0605",
+    "76e0777028c1316195034d362bd2641760b8d9f83579954b11bc9827c095b0be",
+    "86e6cdc1db60ceef736e152bba09e393174fd090daf27f56a7a89f14adea9f9d",
+    "51b943dcf6f05f56355bc198d683dc2cef1166d80f5e77a490c97feed1800171",
+    "8a10c1ba3f5f1d7abcf275b95261966ec0a79e313a2aac0b3e41588f52e459d1",
+    "f74daa40f63d3593fe28586b49a250d890d7a7361065fd88d9611f39628c482e",
+    "3b4d08be80b4f91a960521aa6bc2a91045982c385052184116ee1ad82bdfcf3a",
+    "e945140cbd3a34b32fc4373dff919f303e37c5f9fa246f976c2d9e431b90f6e7",
+    "7047679b9bf93442ce899d864dffe5ebe333c270a5b85132fdcc91d18d018e52",
+    "32af9dede2647484440d43f64e44a13b69e2ee7595d48140bdfb583364120fdb",
+    "6a292460e1363cdc750e21a58167789ad179cd2d438c6ee070cfa15042113be7",
+    "0e375864ab4c1a4aad6113f86a706b4890a03a2241df070f56070b113cdc3010",
+    "b4ee880e1e6f093b3e8e249fe14093f4bb98b3019c86d6d6e678271b919edd94",
+    "a7809fcad2e43bd3249e2dfcbc5f8b51beee9fadcb3a6858423ef2c5b99e4f6d"
+  ],
+  "arm": "VAE",
+  "nfe": 0,
+  "standalone": 0,
+  "rgb": "423170e373b0286f5dae3500aa6a3f0b4d6933c6ae6b898f54a1b865f1960448",
+  "seconds": 3.9030603999999585,
+  "peak_mib": 6033.34521484375,
+  "finished": "2026-12-20T18:59:12+08:00"
+}

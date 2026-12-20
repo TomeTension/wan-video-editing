@@ -1,0 +1,42 @@
+{
+  "round": 13,
+  "created_bj": "2026-12-20 09:33",
+  "sources": [
+    "k00",
+    "k09",
+    "k11",
+    "k15",
+    "k18",
+    "k19",
+    "k20"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "arms": [
+    "N0",
+    "NU",
+    "NM",
+    "TK",
+    "T0",
+    "M4"
+  ],
+  "new_text": [
+    "A bright red car driving along a road.",
+    "A white car driving along a road."
+  ],
+  "scope": "R11 diagnostic follow-up, not a pristine validation set. Freeze after first R11 seed. Same inputs, control latents, per-seed noise, original R6 doses, CFG and reach formula as R11. Never use masks or scores in neutral prompt or fixed-time generation.",
+  "meaning": {
+    "N0": "white CFG for the shorter prompt",
+    "NU": "bright text minus white on shorter prompts for all steps",
+    "NM": "shorter prompts and a recomputed early gate/event. Only changes beyond NU are the original BM rule",
+    "TK": "old prompt, dense direction before R11 k, multiply edit by visible target coverage from k inclusive",
+    "T0": "old prompt, target coverage applied to direction on every step",
+    "M4": "old prompt, R11 map, fixed start at index 4. Reuse BM at k=4."
+  },
+  "privileged": "TK and T0 are strictly offline label-dependent probes, reported separately. Template P is target occupancy pooled within each 8x8 pixel block for the five causal frames 0,4,8,12,16. No renormalization. Neither intervention forces image pixels or masks the base CFG. Controls confound dose and localization. No claim of upper bounds or text-only capability.",
+  "priority": "All 21 inputs for prompt-only controls and privileged diagnostics first. Then all 21 fixed-index controls. If the hard time limit interrupts work, label missing cells and never pool incomplete groups without their own denominators.",
+  "comparison": "N0 is the reference for NU,NM. Original W0 for BU,BM,H,M4,TK,T0. Target success as in R11. Counts of success, raw R and G, changes to other labeled cars, binding gap target_G-other_G for >=1% other area. B on pixels outside target and on MOTS id zero, mask-weight means and early energy. Failure of a hard edit does not prove recovery is impossible. Original prompt BU vs NU changes white baseline, report raw gain and reference changes separately. Source PSNR threshold 15. Matching over different white prompts not taken as equal edit semantics."
+}

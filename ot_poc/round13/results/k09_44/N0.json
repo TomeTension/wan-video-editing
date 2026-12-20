@@ -1,0 +1,26 @@
+{
+  "scene": "k09",
+  "seed": 44,
+  "source": "a9b81b9976e32c8704d451ebf45ba09b00761590136b107e485d894edd9526f3",
+  "noise": "c2df06a70d4349c9f7952288cdbc51181247f3e1051ebb8c2afd98884bd2e2b2",
+  "control": "5be58617e5af3d20984e99194ae9daf18043bb7dc3c32dfccfe2f86260b887a8",
+  "cache": "19b99b7cee156364efa6abb7bff9f02f609f07295228c19529eee98ee2f3c6f8",
+  "k": 4,
+  "branch_input": "472d24e5afe179e1ba261e17682f1823ff45093d18fb8183cd63b74a888d6726",
+  "weights": "f2d30a568845d71968ec49fe7aa687556009d46b0fd5e4efc80e1e307270a902",
+  "stamp": "63f6546737d51ccb833cc3625ec089cb3a09ec9bca36e82ccbbe51b55a99ee91",
+  "arm": "N0",
+  "short": true,
+  "privileged": false,
+  "text": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "abccdbc9ca0e1b2a1bbb7c96ab5b7a16ec1379db7f0ec452c2a281272bf6f0b0",
+    "b2c63720c1f3712b7ddaa49ea5f14530c3377cc7ad4a24069e92ef8f602e1af4"
+  ],
+  "standalone": 40,
+  "nfe": 40,
+  "rgb": "63214f53207dcad4e0d78e17c1acbc14f57c8010910644a9589a10aeed4075f8",
+  "seconds": 25.85475499999302,
+  "peak_mib": 6025.92431640625,
+  "finished": "2026-12-20T11:16:01+08:00"
+}

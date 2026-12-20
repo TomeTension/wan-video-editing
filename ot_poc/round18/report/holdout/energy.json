@@ -1,0 +1,25 @@
+{
+  "B0": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 38.0,
+    "retention": 1.0,
+    "max_norm_error": 0.0
+  },
+  "B2": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 38.0,
+    "retention": 0.8192537598335106,
+    "max_norm_error": 0.34409960573033027
+  },
+  "C2": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 57.0,
+    "retention": 2.599298374336476,
+    "max_norm_error": 2.371128666672117,
+    "switch_common": 0.7568488148982965,
+    "mean_scale": 1.0
+  }
+}

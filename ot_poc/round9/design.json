@@ -1,0 +1,44 @@
+{
+  "round": 9,
+  "created_bj": "2026-12-20 05:57",
+  "seed": 42,
+  "sources": [
+    "car-turn",
+    "car-shadow",
+    "s101",
+    "s102"
+  ],
+  "screen": "Four R7 scenes with effective T2. s103 has a failed baseline. Kept in R8, excluded from this mechanistic subset based on T2, not on response sign.",
+  "k": [
+    3,
+    5,
+    3,
+    2
+  ],
+  "q": [
+    0.8,
+    1,
+    1.25
+  ],
+  "shared": "R6 q=1 is 2.8125. Use same per-scene k and M_B in all primary cells. M_B derived from the bright path, independent of counterfactual. Rebuild scheduler+latent history for each prefix.",
+  "prefixes": {
+    "B": "bright",
+    "R": "ordinary red",
+    "W": "white CFG only"
+  },
+  "endpoints": {
+    "BU": "d",
+    "BM": "M_B d",
+    "RU": "c",
+    "RM": "M_B c",
+    "C": "M_B c+h",
+    "H": "c+M_B h",
+    "BX": "M_R d",
+    "RX": "M_R c",
+    "stop": "white CFG after k"
+  },
+  "new": "W and R prefixes x {BU,BM,RU,RM} x 3 + stop_R. B prefix x {C,H} x3. M_R transfer x {B,R} prefixes x {BX,RX} at q=1. Four scenes. 140 planned cells, reuse exact aliases from R7 when applicable. B prefix endpoints from R7/R8, W stop=W0, B stop=R6 stop. Replay one RU on R prefix at q=1 for verification.",
+  "primary": "No cross-dose matching. Same q within scene. D_B and D_R relative gate effects on source B, secondary W0. Report all cells, R6 within-word eligibility and common four-arm max/min <=1.05 separately. Causal perturbation on model at fixed settings, not a claim of equal endpoint strength. Per scene q=1 primary, .8 and 1.25 sensitivity, compare histories within scene.",
+  "measures": "For D=stop_e-W0, V_e=Y_e-stop_e and V_0=Y_W-W0 on background chroma, rho=-dot(D,V_e-V_0)/dot(D,D) if mean square D>1e-10. Also stop reference C+, C-, signed conditioned on stop sign, sign crossings, and algebraic cross-recombination without synthesizing images. B+/B- positive and negative parts in magnitude. G net gain. Full factorial effects rel BU in B prefix, residual interaction BM-C-H+BU.",
+  "decision": "Evidence of history dependence if a majority of the same 4 clips change sign for the red gate between B and R histories at q=1. If sign instead follows swapped map on most, prioritize map source. If H alone lowers B- in >=3/4 without notable G loss, examine on new seeds. Record contradictions and all unsuccessful cases separately. Non-matched effects only fixed-dose diagnostics. Treat rho and algebraic effects as descriptions, not independent causal tests."
+}

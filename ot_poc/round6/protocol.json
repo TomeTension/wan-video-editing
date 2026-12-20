@@ -1,0 +1,19 @@
+{
+  "inputs": ["car-turn", "car-shadow", "s101", "s102", "s103"],
+  "group": ["DAVIS light silver", "DAVIS light silver", "synthetic", "synthetic", "synthetic"],
+  "edit_seed": 42,
+  "steps": 20,
+  "cfg": 5,
+  "eta": 2.8125,
+  "astd": false,
+  "block": 2,
+  "coverage_multiplier": 1.2,
+  "minimum_step": 2,
+  "first_off_fixed": 4,
+  "trigger": "first strict crossing, change at current step, otherwise full FS",
+  "arms": ["W0", "T2", "fixed", "stop", "mask"],
+  "minimum_net_gain": 0.05,
+  "match_tolerance_net": 0.05,
+  "weak_source_reconstruction_dB": 15.0,
+  "notes": "Exploratory screening cutoffs chosen for this study. Keep all failures. Require positive source gain and net gain >=0.05 on both sides for matched pairs. Verify reconstruction visually. ROI is measurement only. No feedback or endpoint tuning on these inputs."
+}

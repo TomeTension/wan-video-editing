@@ -1,0 +1,49 @@
+{
+  "round": 12,
+  "created_bj": "2026-12-20 09:33",
+  "scope": "Exploratory R10 follow-up. First added seed 43 on all five original inputs, including weak W0. Selected for cost after R10 results, no new source claim. Reserve most compute for independent localization tests.",
+  "phases": [
+    {
+      "sources": [
+        "car-turn"
+      ],
+      "seeds": [
+        43
+      ],
+      "arms": [
+        "H"
+      ]
+    },
+    {
+      "sources": [
+        "car-turn",
+        "car-shadow",
+        "s101",
+        "s102",
+        "s103"
+      ],
+      "seeds": [
+        43
+      ],
+      "arms": [
+        "A",
+        "D",
+        "X",
+        "F25",
+        "P3",
+        "RU125"
+      ]
+    }
+  ],
+  "base": "B prefix, same k and M as R10, q=1 unless RU125. b=Md and y=c+M(d-c). Each intervention recomputes local directions at its own latent, per latent frame.",
+  "formula": {
+    "A": "BM direction with H norm",
+    "D": "H direction with BM norm",
+    "X": "orthogonal component from (1-roll(M))c, horizontal half-width, preserve H projection on BM and H norm",
+    "F25": "[M+0.25(1-M)]d",
+    "P3": "true H at k,k+5,k+10. On these steps compute per-frame projection of (1-M)c on (1-M)d. Use last scalar to scale (1-M)d on all other suffix steps; no clipping.",
+    "RU125": "switch to 1.25*c at k, cost 61 because the crossing is detected with d",
+    "H": "byte replay of R10 H"
+  },
+  "analysis": "Compare fixed policy and conditional pairs separately vs BU, BM and H. Maintain R6 eligibility. Report paired A and D vs BM and H and X vs H. Norm-only explanation would predict A follows H and D follows BM. Direction account predicts the converse. Small selected diagnostic, no deployment or causal inference from a small difference. Report costs and all misses. Historical R8/R9 RU search is retrospective, separate."
+}

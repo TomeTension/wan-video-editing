@@ -1,0 +1,375 @@
+{
+  "method": "grid",
+  "nfe": 65,
+  "probed": 1,
+  "accepted": 0,
+  "steps": [
+    {
+      "step": 0,
+      "support": 0.31828229734072655,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0
+    },
+    {
+      "step": 1,
+      "support": 0.5139246568442257,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0
+    },
+    {
+      "step": 2,
+      "support": 0.29917740462862213,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.0
+    },
+    {
+      "step": 3,
+      "support": 0.393217108906946,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.0
+    },
+    {
+      "step": 4,
+      "support": 0.8661121718145403,
+      "reason": "nonlinear_preview",
+      "extra_nfe": 5,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.42348787055507275,
+      "anchor_cos": 0.6938665587726123,
+      "guard_cos": 0.5908911878259006,
+      "k": 1.3243379577397398,
+      "gram": [
+        [
+          1.0,
+          -0.06581543033873487
+        ],
+        [
+          -0.06581543033873487,
+          5.048356696962194
+        ]
+      ],
+      "slope": -1.3901533930168533,
+      "curvature": 6.9765519725363685,
+      "b_max": 0.04699371209984867,
+      "proposal_w": 0.9377644432910771,
+      "proposal_b": 0.04699371209984867,
+      "proposed_scale": 0.9389411909581703,
+      "expected_guard": 0.9625,
+      "stencil": {
+        "status": "ok",
+        "input_distortion": 2.977650378862338,
+        "midpoint_defect": 0.01792544412144562,
+        "probe_distance_ratio": 1.9990310934052113,
+        "off_physical_ray": 6.25002694207904
+      },
+      "updated_gram": [
+        [
+          4.4072504124673175,
+          -2.6284230178781924
+        ],
+        [
+          -2.6284230178781924,
+          6.975674059002186
+        ]
+      ],
+      "old_prediction": {
+        "fit_error": 0.24285253247454844,
+        "motion_error": 0.8634732766095284,
+        "motion_cos": 0.5535368796356975,
+        "predicted_metric": 7851.030812306596,
+        "actual_metric": 81022.42301371186,
+        "metric_ratio": 0.09689948189994176,
+        "anchor_prediction_error": 0.007541446783364815,
+        "guard_prediction_error": 0.01190859515284738
+      },
+      "new_prediction": {
+        "fit_error": 0.23613400510360533,
+        "motion_error": 0.8395852455321213,
+        "motion_cos": 0.5433921847303896,
+        "predicted_metric": 24383.15290329854,
+        "actual_metric": 81022.42301371186,
+        "metric_ratio": 0.30094326973129465,
+        "anchor_prediction_error": 0.0070493945628329864,
+        "guard_prediction_error": 0.010500104623069224
+      },
+      "anchor_ratio": 1.00754149440189,
+      "guard_ratio": 0.974408699829597,
+      "fit_error": 0.23613400510360533,
+      "band": 0
+    },
+    {
+      "step": 5,
+      "support": 0.9128030371754658,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.45297709125064245
+    },
+    {
+      "step": 6,
+      "support": 0.9248495469981274,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.46010226838335433
+    },
+    {
+      "step": 7,
+      "support": 0.9302653684602523,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.4632454464714322
+    },
+    {
+      "step": 8,
+      "support": 0.917037546707321,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.45550302241841123
+    },
+    {
+      "step": 9,
+      "support": 0.9304559752157553,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.4633554022852211
+    },
+    {
+      "step": 10,
+      "support": 0.9164665506069867,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.4551637785576975
+    },
+    {
+      "step": 11,
+      "support": 0.8956806485190071,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.44251986091628137
+    },
+    {
+      "step": 12,
+      "support": 0.922361839009427,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.4586461067738645
+    },
+    {
+      "step": 13,
+      "support": 0.8936180651155359,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.4412331263173225
+    },
+    {
+      "step": 14,
+      "support": 0.9206822205802314,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.45765850436832833
+    },
+    {
+      "step": 15,
+      "support": 0.9033574473028735,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.44725736860664833
+    },
+    {
+      "step": 16,
+      "support": 0.9034480086188007,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.44731277533685365
+    },
+    {
+      "step": 17,
+      "support": 0.9081359137356839,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.45016581223292385
+    },
+    {
+      "step": 18,
+      "support": 0.9097099580356768,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.45111717410551977
+    },
+    {
+      "step": 19,
+      "support": 0.9430029210036854,
+      "reason": "fs",
+      "extra_nfe": 0,
+      "accepted": false,
+      "scale": 1.0,
+      "risk": 0.4704956247860659
+    }
+  ],
+  "settings": {
+    "self_test": false,
+    "run": null,
+    "mode": "joint",
+    "replay": null,
+    "eta": 2.8125,
+    "budget": 1,
+    "fast": false,
+    "block": 2,
+    "trigger": 1.2,
+    "radius": 0.2,
+    "ridge": 0.05,
+    "softness": 0.3,
+    "tol": 0.05,
+    "min_gain": 0.005
+  },
+  "bands": [
+    [
+      2,
+      4
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "cfg": 5.0,
+  "seconds": 38.105906400000094,
+  "input": {
+    "source_sha256": "b630fd9ee14a2c0fd32f1c911c41af46cda45534dfd29fd92b504d4a31d77214",
+    "noise_sha256": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+    "model": "Wan2.1-VACE-1.3B-diffusers",
+    "seed": 42,
+    "frames": 17,
+    "width": 448,
+    "height": 256,
+    "prompts": [
+      "A car driving along a road surrounded by trees.",
+      "低质量，过曝，模糊，扭曲，变形，闪烁，重影，重复物体，文字，字幕，水印，边框，噪点，画面抖动",
+      "A bright red car driving along a road surrounded by trees.",
+      "A white car driving along a road surrounded by trees."
+    ],
+    "sigmas": [
+      0.9996664524078369,
+      0.982419490814209,
+      0.9639410972595215,
+      0.9440944194793701,
+      0.9227216839790344,
+      0.8996397852897644,
+      0.8746352195739746,
+      0.847457230091095,
+      0.8178097009658813,
+      0.7853399515151978,
+      0.7496247887611389,
+      0.7101521492004395,
+      0.666296124458313,
+      0.6172835826873779,
+      0.5621483325958252,
+      0.4996665418148041,
+      0.42826521396636963,
+      0.34588751196861267,
+      0.24979163706302643,
+      0.1362396627664566,
+      0.0
+    ],
+    "timesteps": [
+      999,
+      982,
+      963,
+      944,
+      922,
+      899,
+      874,
+      847,
+      817,
+      785,
+      749,
+      710,
+      666,
+      617,
+      562,
+      499,
+      428,
+      345,
+      249,
+      136
+    ],
+    "cfg": 5.0,
+    "diffusers": "0.36.0",
+    "scheduler": {
+      "num_train_timesteps": 1000,
+      "beta_start": 0.0001,
+      "beta_end": 0.02,
+      "beta_schedule": "linear",
+      "trained_betas": null,
+      "solver_order": 2,
+      "prediction_type": "flow_prediction",
+      "thresholding": false,
+      "dynamic_thresholding_ratio": 0.995,
+      "sample_max_value": 1.0,
+      "predict_x0": true,
+      "solver_type": "bh2",
+      "lower_order_final": true,
+      "disable_corrector": [],
+      "solver_p": null,
+      "use_karras_sigmas": false,
+      "use_exponential_sigmas": false,
+      "use_beta_sigmas": false,
+      "use_flow_sigmas": true,
+      "flow_shift": 3.0,
+      "timestep_spacing": "linspace",
+      "steps_offset": 0,
+      "final_sigmas_type": "zero",
+      "rescale_betas_zero_snr": false,
+      "use_dynamic_shifting": false,
+      "time_shift_type": "exponential",
+      "_use_default_values": [
+        "time_shift_type",
+        "use_dynamic_shifting"
+      ],
+      "_class_name": "UniPCMultistepScheduler",
+      "_diffusers_version": "0.34.0.dev0"
+    }
+  }
+}

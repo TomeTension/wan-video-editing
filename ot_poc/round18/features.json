@@ -1,0 +1,23 @@
+{
+  "purpose": "Conditional exploratory check of internal time correspondence only. No generation endpoints, labels in evaluation only. Does not affect method ranking or captions. Fixed before extracting features.",
+  "created": "2026-12-20 18:32 +08:00",
+  "steps": [
+    9,
+    15
+  ],
+  "blocks": [
+    6,
+    16,
+    26
+  ],
+  "primary": {
+    "step": 15,
+    "block": 16
+  },
+  "comparisons": [
+    "velocity00",
+    "patch RGB distance",
+    "2D position distance"
+  ],
+  "definition": "Block numbers start from one. Collect outputs of unmodified Wan main blocks, verify exact 00 velocity on the archived source path. At patch positions use area fractions within 16x16 pixels at RGB frames 0,4,8,12,16 as evaluation weights. Unit-normalize tokens, average over an instance and unit-normalize the prototype. Compare first frame to each later co-visible frame via mean of AA and BB cosine minus mean of AB and BA. Average time within clip, then equal weight over clips. Report primary and all other settings. Use an exact two-sided clip sign test on the primary gap versus zero. Also test area-weighted token ranking between A and B from first-frame labeled prototypes, with 00 velocity, RGB and coordinate controls. This oracle first-frame analysis verifies representation only. No labels in sampling."
+}

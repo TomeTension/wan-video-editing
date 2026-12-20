@@ -1,0 +1,339 @@
+{
+  "source": "fixed_round3_candidates",
+  "steps": [
+    {
+      "step": 4,
+      "w": 0.9377644432910771,
+      "b": 0.04699371209984867,
+      "old_input_defect": 0.7922327280935275,
+      "ray": {
+        "status": "ok",
+        "input_distortion": 2.977650378862338,
+        "midpoint_defect": 0.704299429214198,
+        "probe_distance_ratio": 1.4294129170130228,
+        "off_physical_ray": 4.618967012803223,
+        "gram": [
+          [
+            3.998920097027407,
+            -2.323678621568612
+          ],
+          [
+            -2.323678621568612,
+            6.748269244358614
+          ]
+        ],
+        "fit_error": 0.23675943844888137,
+        "motion_error": 0.8418090023710704,
+        "motion_cos": 0.5398167123269617,
+        "predicted_metric": 22412.974895813317,
+        "actual_metric": 81022.42301371186,
+        "metric_ratio": 0.2766268159126795,
+        "anchor_prediction_error": 0.003200018224561955,
+        "guard_prediction_error": 0.0033915546458440217
+      },
+      "grid": {
+        "status": "ok",
+        "input_distortion": 2.977650378862338,
+        "midpoint_defect": 0.01792544412144562,
+        "probe_distance_ratio": 1.9990310934052113,
+        "off_physical_ray": 6.25002694207904,
+        "gram": [
+          [
+            4.4072504124673175,
+            -2.6284230178781924
+          ],
+          [
+            -2.6284230178781924,
+            6.975674059002186
+          ]
+        ],
+        "fit_error": 0.23613400510360533,
+        "motion_error": 0.8395852455321213,
+        "motion_cos": 0.5433921847303896,
+        "predicted_metric": 24383.15290329854,
+        "actual_metric": 81022.42301371186,
+        "metric_ratio": 0.30094326973129465,
+        "anchor_prediction_error": 0.007049395039018238,
+        "guard_prediction_error": 0.010500104623069224
+      },
+      "old": {
+        "gram": [
+          [
+            0.9999996061048393,
+            -0.06581515461212238
+          ],
+          [
+            -0.06581515461212238,
+            5.048356696962194
+          ]
+        ],
+        "fit_error": 0.24285253247454844,
+        "motion_error": 0.8634732766095284,
+        "motion_cos": 0.5535368741809568,
+        "predicted_metric": 7851.028303327929,
+        "actual_metric": 81022.42301371186,
+        "metric_ratio": 0.09689945093346884,
+        "anchor_prediction_error": 0.007541422497916975,
+        "guard_prediction_error": 0.011908570549337857
+      }
+    },
+    {
+      "step": 5,
+      "w": 0.9514443106349408,
+      "b": 0.020857753709130226,
+      "old_input_defect": 0.888296846926329,
+      "ray": {
+        "status": "ok",
+        "input_distortion": 3.6711856589906984,
+        "midpoint_defect": 0.7031451474503847,
+        "probe_distance_ratio": 1.4166972202372694,
+        "off_physical_ray": 6.903738046476775,
+        "gram": [
+          [
+            16.417221088093527,
+            -9.1525653820392
+          ],
+          [
+            -9.1525653820392,
+            12.726646391048854
+          ]
+        ],
+        "fit_error": 0.3709014360394701,
+        "motion_error": 0.8649458055179576,
+        "motion_cos": 0.5018916336236804,
+        "predicted_metric": 51442.10086194502,
+        "actual_metric": 197594.17098122535,
+        "metric_ratio": 0.2603421983881946,
+        "anchor_prediction_error": 0.008291970513121564,
+        "guard_prediction_error": 0.017820493401768417
+      },
+      "grid": {
+        "status": "ok",
+        "input_distortion": 3.6711856589906984,
+        "midpoint_defect": 0.014983479274421216,
+        "probe_distance_ratio": 1.9993258460659804,
+        "off_physical_ray": 8.638015167224786,
+        "gram": [
+          [
+            17.668672676801915,
+            -9.755676458155559
+          ],
+          [
+            -9.755676458155559,
+            13.013872218370667
+          ]
+        ],
+        "fit_error": 0.3654708127079619,
+        "motion_error": 0.8522815383689997,
+        "motion_cos": 0.5231206965825432,
+        "predicted_metric": 54963.04063072893,
+        "actual_metric": 197594.17098122535,
+        "metric_ratio": 0.2781612451308157,
+        "anchor_prediction_error": 0.00530352132897786,
+        "guard_prediction_error": 0.015034133287183197
+      },
+      "old": {
+        "gram": [
+          [
+            0.9999994665434169,
+            -0.1855417475653575
+          ],
+          [
+            -0.1855417475653575,
+            7.867694232075379
+          ]
+        ],
+        "fit_error": 0.39819639492026704,
+        "motion_error": 0.9285979187257858,
+        "motion_cos": 0.5016714666101688,
+        "predicted_metric": 5044.3471969902075,
+        "actual_metric": 197594.17098122535,
+        "metric_ratio": 0.02552882593621399,
+        "anchor_prediction_error": 0.00359693576135603,
+        "guard_prediction_error": 0.002121368133940827
+      }
+    },
+    {
+      "step": 11,
+      "w": 0.9619004611853127,
+      "b": 0.003377076971895283,
+      "old_input_defect": 0.9294790456643066,
+      "ray": {
+        "status": "ok",
+        "input_distortion": 3.0255367183743553,
+        "midpoint_defect": 0.7006375505995893,
+        "probe_distance_ratio": 1.4243875469502356,
+        "off_physical_ray": 4.918357427227278,
+        "gram": [
+          [
+            67.50788240141284,
+            -17.216750577305795
+          ],
+          [
+            -17.216750577305795,
+            15.88504137868601
+          ]
+        ],
+        "fit_error": 0.5210177025928532,
+        "motion_error": 0.8828175028646176,
+        "motion_cos": 0.4701430276811774,
+        "predicted_metric": 114618.49499725623,
+        "actual_metric": 481681.5569343167,
+        "metric_ratio": 0.23795491720038162,
+        "anchor_prediction_error": 0.009633176356869092,
+        "guard_prediction_error": 0.009043134607920614
+      },
+      "grid": {
+        "status": "ok",
+        "input_distortion": 3.0255367183743553,
+        "midpoint_defect": 0.023569042850396307,
+        "probe_distance_ratio": 1.998329290027241,
+        "off_physical_ray": 6.514658808624013,
+        "gram": [
+          [
+            70.95737243924657,
+            -17.23632863093152
+          ],
+          [
+            -17.23632863093152,
+            15.861410756396824
+          ]
+        ],
+        "fit_error": 0.5223082743502757,
+        "motion_error": 0.885004260302005,
+        "motion_cos": 0.4663015495462693,
+        "predicted_metric": 120217.32872392479,
+        "actual_metric": 481681.5569343167,
+        "metric_ratio": 0.24957843411953162,
+        "anchor_prediction_error": 0.002355404698417678,
+        "guard_prediction_error": 0.02640138536296369
+      },
+      "old": {
+        "gram": [
+          [
+            0.9999994771457416,
+            -0.8382874521252233
+          ],
+          [
+            -0.8382874521252233,
+            13.504059888623079
+          ]
+        ],
+        "fit_error": 0.5740952984207789,
+        "motion_error": 0.9727527015607044,
+        "motion_cos": 0.40821921724992033,
+        "predicted_metric": 2034.560488472821,
+        "actual_metric": 481681.5569343167,
+        "metric_ratio": 0.004223870437186489,
+        "anchor_prediction_error": 0.01915480619913325,
+        "guard_prediction_error": 0.01294596698241995
+      }
+    }
+  ],
+  "new_nfe": 9,
+  "input_only": false,
+  "input": {
+    "source_sha256": "b630fd9ee14a2c0fd32f1c911c41af46cda45534dfd29fd92b504d4a31d77214",
+    "noise_sha256": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+    "model": "Wan2.1-VACE-1.3B-diffusers",
+    "seed": 42,
+    "frames": 17,
+    "width": 448,
+    "height": 256,
+    "prompts": [
+      "A car driving along a road surrounded by trees.",
+      "低质量，过曝，模糊，扭曲，变形，闪烁，重影，重复物体，文字，字幕，水印，边框，噪点，画面抖动",
+      "A bright red car driving along a road surrounded by trees.",
+      "A white car driving along a road surrounded by trees."
+    ],
+    "sigmas": [
+      0.9996664524078369,
+      0.982419490814209,
+      0.9639410972595215,
+      0.9440944194793701,
+      0.9227216839790344,
+      0.8996397852897644,
+      0.8746352195739746,
+      0.847457230091095,
+      0.8178097009658813,
+      0.7853399515151978,
+      0.7496247887611389,
+      0.7101521492004395,
+      0.666296124458313,
+      0.6172835826873779,
+      0.5621483325958252,
+      0.4996665418148041,
+      0.42826521396636963,
+      0.34588751196861267,
+      0.24979163706302643,
+      0.1362396627664566,
+      0.0
+    ],
+    "timesteps": [
+      999,
+      982,
+      963,
+      944,
+      922,
+      899,
+      874,
+      847,
+      817,
+      785,
+      749,
+      710,
+      666,
+      617,
+      562,
+      499,
+      428,
+      345,
+      249,
+      136
+    ],
+    "cfg": 5.0,
+    "diffusers": "0.36.0",
+    "scheduler": {
+      "num_train_timesteps": 1000,
+      "beta_start": 0.0001,
+      "beta_end": 0.02,
+      "beta_schedule": "linear",
+      "trained_betas": null,
+      "solver_order": 2,
+      "prediction_type": "flow_prediction",
+      "thresholding": false,
+      "dynamic_thresholding_ratio": 0.995,
+      "sample_max_value": 1.0,
+      "predict_x0": true,
+      "solver_type": "bh2",
+      "lower_order_final": true,
+      "disable_corrector": [],
+      "solver_p": null,
+      "use_karras_sigmas": false,
+      "use_exponential_sigmas": false,
+      "use_beta_sigmas": false,
+      "use_flow_sigmas": true,
+      "flow_shift": 3.0,
+      "timestep_spacing": "linspace",
+      "steps_offset": 0,
+      "final_sigmas_type": "zero",
+      "rescale_betas_zero_snr": false,
+      "use_dynamic_shifting": false,
+      "time_shift_type": "exponential",
+      "_use_default_values": [
+        "time_shift_type",
+        "use_dynamic_shifting"
+      ],
+      "_class_name": "UniPCMultistepScheduler",
+      "_diffusers_version": "0.34.0.dev0"
+    }
+  },
+  "seconds": 5.074618099999498,
+  "archive": "ot_poc/joint",
+  "checked_replay": true,
+  "method": "both",
+  "astd": false,
+  "probe_nfe": 6,
+  "replay_nfe": 3,
+  "peak_allocated_mib": 5745.46142578125
+}

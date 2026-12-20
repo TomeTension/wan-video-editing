@@ -1,0 +1,27 @@
+{
+  "inputs": [
+    "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+    "86e833ada2fcca81a081d10d8c9f5d30b18e8c27993a2f9f448b7dce28a4a954",
+    "af9b7caa0d02c487f1d892d0287c1fb17fdc9b032d4f0f52a0661e5e9a7268d2",
+    "bfe450ca160dccd44ef031bcb8c079357e82498f9dd761639c9396d737cf9133",
+    "63bf75ce3b1eb52a95d0565f2a641580d5737babb26ff5eb408bf1788dff1662"
+  ],
+  "matched_inputs": 15,
+  "previews": [
+    "0",
+    "F",
+    "Q",
+    "C"
+  ],
+  "history": [
+    "86a67a8bca4fc33c5479040d0abcbc3bb760bccc4ad7aba2708f047ef2f4f5e0",
+    "b2b979f59fc7a6ba91bf70da51c53db24db0c6bef57045ae86c9cfa2edbb727f"
+  ],
+  "step": 4,
+  "w": 0.9377644432910771,
+  "b": 0.04699371209984867,
+  "as_control_and_text_in_R4": true,
+  "astd": false,
+  "eta": 2.8125,
+  "seed": 42
+}

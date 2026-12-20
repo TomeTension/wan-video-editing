@@ -1,0 +1,40 @@
+{
+  "scene": "k00",
+  "seed": 42,
+  "source": "83c29bf69072ce731029d0c94325c49448fe8de2ada75c6317b8fcdc3ea6163b",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "ef71848285809f2921e1468c4031460decd70eab6e6300d983a9f39ebc813ee2",
+  "latent": "12abe06fdea9833b7abf2c6a7e544526c67da95e093e83e19cd30da7bb202acf",
+  "mirror": false,
+  "stamp": "e43ba5ef998082eada9e11be78464f0096cdbf212f11fb595633244be28d79f5",
+  "words": [
+    "A street scene. The hatchback parked nearest the camera on the right is silver. The sedan parked just ahead on the left is dark brown.",
+    "A street scene. The hatchback parked nearest the camera on the right is bright red. The sedan parked just ahead on the left is dark brown.",
+    "A street scene. The hatchback parked nearest the camera on the right is silver. The sedan parked just ahead on the left is bright red.",
+    "A street scene. The hatchback parked nearest the camera on the right is bright red. The sedan parked just ahead on the left is bright red."
+  ],
+  "embeddings": [
+    "7710da7cccbc05036cf5a45a6a5eb20b7da72d767ba15e8827ea1ee41d277376",
+    "31387626f8f257301f274b177717ec4dea5adae7749ec50d8b34025c2f80e01b",
+    "5462e462a237641c11a894b5a07b5aba82be773ab050e17b5a77bf4f3292fd51",
+    "38634fa27452498f139275628c6927826544a8179c382f6c904106f9964c779e"
+  ],
+  "mode": "main",
+  "steps": [
+    9,
+    15
+  ],
+  "sigmas": [
+    0.7853399515151978,
+    0.4996665418148041
+  ],
+  "states": [
+    "8efe75c7bdc2b4aeadb0f9fe147f3ce9cb901d77f6a1e537dbbf3ef764dd5b69",
+    "bab10c9bc055ec77cf59e4c7567be2f9f5699d69f7ca01bb2e4990143bfc242b"
+  ],
+  "file": "d6f997d06c5276a0c863c42d4fac0fc9ba7bb7d76f3a2e924269f96a80b47f0a",
+  "nfe": 8,
+  "seconds": 8.794230900006369,
+  "peak_mib": 5752.71240234375,
+  "finished": "2026-12-20T15:20:50+08:00"
+}

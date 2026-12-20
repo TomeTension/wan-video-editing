@@ -1,0 +1,92 @@
+{
+  "B1": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 38.0,
+    "retention": 0.5492454394342443,
+    "max_norm_error": 0.651881189002986
+  },
+  "B2": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 38.0,
+    "retention": 0.8506715750719357,
+    "max_norm_error": 0.31827133492874315
+  },
+  "B3": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 38.0,
+    "retention": 0.968137579460457,
+    "max_norm_error": 0.084369491467291
+  },
+  "B4": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 38.0,
+    "retention": 0.9999999999204272,
+    "max_norm_error": 8.362833092689925e-09,
+    "max_frame_error": 2.9916638596138367e-08,
+    "identity_error": 1.1035318964895242e-08,
+    "cost_drop": 0.0435978985991113,
+    "descent": 20.0
+  },
+  "B5": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 38.0,
+    "retention": 0.9999999999877962,
+    "max_norm_error": 2.0017805413274914e-08,
+    "max_frame_error": 7.806430592429721e-08,
+    "identity_error": 1.6390510129679842e-09,
+    "cost_drop": 0.0776311168998616,
+    "descent": 20.0
+  },
+  "B6": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 38.0,
+    "retention": 1.0000000001316915,
+    "max_norm_error": 2.484207883846068e-08,
+    "max_frame_error": 6.664969561529522e-08,
+    "identity_error": 2.6250521582716986e-09,
+    "cost_drop": 0.06453092727240765,
+    "descent": 20.0
+  },
+  "C1": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 57.0,
+    "retention": 1.3275938572284751,
+    "max_norm_error": 0.9480643040802033,
+    "switch_common": 0.592018665277194,
+    "mean_scale": 1.0
+  },
+  "C2": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 57.0,
+    "retention": 2.2033952386706988,
+    "max_norm_error": 2.940923256464288,
+    "switch_common": 0.5831073026027165,
+    "mean_scale": 1.0
+  },
+  "C3": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 57.0,
+    "retention": 0.9999999996042854,
+    "max_norm_error": 5.604441111195513e-08,
+    "switch_common": 0.5947704615743995,
+    "mean_scale": 0.757670178790758
+  },
+  "C4": {
+    "n": 10,
+    "fallback": 0,
+    "nfe": 57.0,
+    "retention": 0.9999999987363039,
+    "max_norm_error": 5.533519309430801e-08,
+    "switch_common": 0.5925128696279847,
+    "mean_scale": 0.46291853431815
+  }
+}

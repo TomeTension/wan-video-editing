@@ -1,0 +1,10 @@
+# Historical SHA-256 checks compare the original bytes, including line endings.
+*.py -text
+*.json -text
+*.csv -text
+*.md -text
+*.html -text
+*.cmd -text
+*.npy binary
+*.mp4 binary
+*.png binary

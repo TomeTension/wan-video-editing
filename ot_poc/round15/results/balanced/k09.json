@@ -1,0 +1,40 @@
+{
+  "scene": "k09",
+  "seed": 42,
+  "source": "a9b81b9976e32c8704d451ebf45ba09b00761590136b107e485d894edd9526f3",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "5be58617e5af3d20984e99194ae9daf18043bb7dc3c32dfccfe2f86260b887a8",
+  "latent": "4163b18f61990056354ce69dda250a5f8c8c40ff5447b5d23e9341d96c969437",
+  "mirror": false,
+  "stamp": "e43ba5ef998082eada9e11be78464f0096cdbf212f11fb595633244be28d79f5",
+  "words": [
+    "The original white sedan initially on the right facing the camera is now unchanged. The original dark blue SUV initially on the left moving out of view is now unchanged.",
+    "The original white sedan initially on the right facing the camera is now bright red. The original dark blue SUV initially on the left moving out of view is now unchanged.",
+    "The original white sedan initially on the right facing the camera is now unchanged. The original dark blue SUV initially on the left moving out of view is now bright red.",
+    "The original white sedan initially on the right facing the camera is now bright red. The original dark blue SUV initially on the left moving out of view is now bright red."
+  ],
+  "embeddings": [
+    "5f7bdefc5210f1fa1c02e01e2acff8506fe2dd9c5513d96f392f0c66ee8cc1a0",
+    "36b9deef864bc29c0a89876eac3992072eeaf2c454a0b64418337a321833a67d",
+    "66a4e84edd5e69696ac5c64499a432491dc47c647444a3eaf05220858e625a57",
+    "084a6525a7625dae45d6b1e5f1ba5030e6ee1df96bfb172d5f59a377a3654c73"
+  ],
+  "mode": "balanced",
+  "steps": [
+    9,
+    15
+  ],
+  "sigmas": [
+    0.7853399515151978,
+    0.4996665418148041
+  ],
+  "states": [
+    "fe262b9f29d54f6e0c8d2153c04f01ecbb020be0d306fe409ea792296de02265",
+    "0f9c8a386b3f5892b8ff20c4e4cb647e6a7d5cf0465372c7ecd0e91671cc1e47"
+  ],
+  "file": "de6a47ec61190b3ed0efa8d2225dcffb13d716d8379558f62000152e20bd5335",
+  "nfe": 8,
+  "seconds": 8.748472599996603,
+  "peak_mib": 5758.47802734375,
+  "finished": "2026-12-20T15:23:28+08:00"
+}

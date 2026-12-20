@@ -1,0 +1,19 @@
+{
+  "scene": "car-shadow",
+  "hist": "R",
+  "arm": "stop",
+  "q": 0,
+  "k": 5,
+  "seed": 42,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "branch_input": "ca7055ab6eb7444f6244c2f6f5b37771f6030e19d52335b8cd13d8121c342f82",
+  "mask_source": null,
+  "nfe": 28,
+  "steps": [],
+  "alias": null,
+  "verified": null,
+  "rgb": "6374c9d49d2a4c0f8a9c369d457394e0a3351ca6b5665362c036d0001bdc5a01",
+  "seconds": 19.424479499997688,
+  "peak_mib": 6018.7099609375,
+  "finished": "2026-12-20T06:29:31+08:00"
+}

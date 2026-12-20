@@ -1,0 +1,39 @@
+{
+  "created": "2026-12-20 17:57 +08:00",
+  "sources": [
+    "k00",
+    "k09",
+    "k11",
+    "k18",
+    "k20"
+  ],
+  "seed": 42,
+  "steps": 20,
+  "eta": 2.8125,
+  "astd": false,
+  "prox": 0,
+  "gamma": 0.75,
+  "sigmas": [
+    9,
+    15
+  ],
+  "offset": 28,
+  "eps": 1e-12,
+  "factor": "R17 main 00,10,01,11 prompts. 00 source velocity path, 10 or 01 target, same grid and BF16 transformer. FP32 updates. Reuse R17 TextA/B as B0=C0 on development. Shared zero is the source VAE per clip. A uses R15 raw and R17 archives before generating new endpoints. R17 logged weighted pre/post only. Bound the unweighted factor and replay Full to measure unweighted factors and feedback vectors. Replay is not a new result.",
+  "maps": "H is R16 generic M via R11. s=2<p,q>/(p^2+q^2+eps) pooled over channels and both original states. Rival b = relu(-s) for A or relu(s) for B. Position b is linear from 0 on the requested side to 1 on the opposite side based on wording alone. B6 rolls only the B5 competition map by 28 columns. Redistribute per step and latent frame with exact H*energy weighted mean, leave near-empty candidate regions unchanged. C3 and C4 normalize each full step over the video to the original direction norm.",
+  "arms": {
+    "B0": "Text",
+    "B1": "H*d",
+    "B2": "position suppress",
+    "B3": "counterfactual suppress",
+    "B4": "position redistribute",
+    "B5": "counterfactual redistribute",
+    "B6": "shifted counterfactual redistribute",
+    "C1": "k2",
+    "C2": "k4",
+    "C3": "k2 norm",
+    "C4": "k4 norm"
+  },
+  "eval": "R17 joint per request = R>0, G>=.05, exterior PSNR>=15dB and G>=max(rival, all other cars >=1%)+.02. Pair requires both. Report K, U, K-|U|, Gmin, negative rival gain, absolute rival color shifts. No filtering, one seed and equal scene weights. Report also diagnostic G<=-.05 for rival and both-pass after penalizing negative rival shifts. Exploratory scene bootstraps only.",
+  "select": "On the five original clips within B2-B5 and C1-C4 separately maximize pairs jointly successful, then total joint, then pairs with WorstBinding>=.02, then mean WorstBinding after clipping negative foil gains to zero, then mean Gmin, then smaller index. No per-scene tuning. Keep B0 as mandatory reference, including if all alternatives fail. B1 and B6 are controls. Test the three on five other KITTI sequences with crops, targets and captions fixed before holdout generation. Avoid generalization claims in this small sample."
+}

@@ -1,0 +1,74 @@
+{
+  "new_nfe": 0,
+  "requested": [
+    "car-turn",
+    "car-shadow",
+    "s101",
+    "s102",
+    "s103"
+  ],
+  "missing": [],
+  "scenes": {
+    "car-turn": {
+      "steps": [
+        0,
+        2,
+        3
+      ],
+      "red_key": "28cd09135070167b092df3300274271fd54a0ebe854ac384201d38b9f0f94baa",
+      "event_source": "trace",
+      "sha256": "45370481808d162974d0bad8e7d14bd19dcf5fdbe1848d58ffdc0c7b86037f88",
+      "local_skipped": []
+    },
+    "car-shadow": {
+      "steps": [
+        0,
+        4,
+        5
+      ],
+      "red_key": "28cd09135070167b092df3300274271fd54a0ebe854ac384201d38b9f0f94baa",
+      "event_source": "trace",
+      "sha256": "8a7e5a9a246a6256427bfe4e2776ba0e9da668179ffe0916d48b0f389a6424bc",
+      "local_skipped": []
+    },
+    "s101": {
+      "steps": [
+        0,
+        2,
+        3
+      ],
+      "red_key": "28cd09135070167b092df3300274271fd54a0ebe854ac384201d38b9f0f94baa",
+      "event_source": "trace",
+      "sha256": "7c8db0581d4faec19755ebc774f07a44436a388e2e787f839fade91643e5dd3d",
+      "local_skipped": []
+    },
+    "s102": {
+      "steps": [
+        0,
+        1,
+        2
+      ],
+      "red_key": "28cd09135070167b092df3300274271fd54a0ebe854ac384201d38b9f0f94baa",
+      "event_source": "trace",
+      "sha256": "601c3b5747261be60f463b7baa8b461f8a6c4133430b8ad4f9092d682f32727f",
+      "local_skipped": []
+    },
+    "s103": {
+      "steps": [
+        0,
+        1,
+        2
+      ],
+      "red_key": "28cd09135070167b092df3300274271fd54a0ebe854ac384201d38b9f0f94baa",
+      "event_source": "trace",
+      "sha256": "b4a751fd226b5b1e55fd889918c06b4e8970a7817195a0a3db433ccfa57d5325",
+      "local_skipped": []
+    }
+  },
+  "interpretation": "Same T2 prefix. M applied offline. No edited rollout. Undefined ratios left blank.",
+  "n_local_steps": 15,
+  "n_local_frames": 75,
+  "n_event": 5,
+  "n_transitions": 5,
+  "max_residual_over_sum": 1.5359485609977587e-16
+}

@@ -1,0 +1,95 @@
+{
+  "scene": "k00",
+  "seed": 43,
+  "source": "83c29bf69072ce731029d0c94325c49448fe8de2ada75c6317b8fcdc3ea6163b",
+  "noise": "8151cca9972476f74616193248adaca01cb3d33e0bb1d43af8aabc1a2b34dfb1",
+  "control": "ef71848285809f2921e1468c4031460decd70eab6e6300d983a9f39ebc813ee2",
+  "cache": "bf78d0333ae97f981a21a02847b1056215ef07b0189d4343b1630fd60c1a7512",
+  "k": 4,
+  "branch_input": "e5022d8c225f9d8a3832757dfa6274b5870f5e1dfcee0cacb599fd58c01d2872",
+  "weights": "a2858d3a85f96e12c969c160d495c45d79f88677921932e5c105fea5d35d7969",
+  "stamp": "63f6546737d51ccb833cc3625ec089cb3a09ec9bca36e82ccbbe51b55a99ee91",
+  "arm": "TK",
+  "short": false,
+  "privileged": true,
+  "text": [
+    "c3c8c33e05288fefcae544abc8ff2b718c57283f9c5af6dd1456b275bc3194ae",
+    "27aaa8b3904bd5dbc9c4f1b50cbc2c0f4f188d86a6512375dba30276541d49e3",
+    "d041fbc74780212be344e04a486f7c5e51d280187d03c4295b61af3b7adb4529"
+  ],
+  "standalone": 60,
+  "cut": 4,
+  "occupancy_sha256": "b12dc07812b80d6ac0fddf4ff8916c61426f50802535095b627cfe5072e22681",
+  "mass": 0.06480887532234192,
+  "trace": [
+    {
+      "step": 4,
+      "retained_norm": 0.5692939162254333
+    },
+    {
+      "step": 5,
+      "retained_norm": 0.571317732334137
+    },
+    {
+      "step": 6,
+      "retained_norm": 0.5241832137107849
+    },
+    {
+      "step": 7,
+      "retained_norm": 0.45957228541374207
+    },
+    {
+      "step": 8,
+      "retained_norm": 0.4160624146461487
+    },
+    {
+      "step": 9,
+      "retained_norm": 0.35632824897766113
+    },
+    {
+      "step": 10,
+      "retained_norm": 0.33075380325317383
+    },
+    {
+      "step": 11,
+      "retained_norm": 0.3102005124092102
+    },
+    {
+      "step": 12,
+      "retained_norm": 0.3038540184497833
+    },
+    {
+      "step": 13,
+      "retained_norm": 0.30633169412612915
+    },
+    {
+      "step": 14,
+      "retained_norm": 0.3005465567111969
+    },
+    {
+      "step": 15,
+      "retained_norm": 0.2979230582714081
+    },
+    {
+      "step": 16,
+      "retained_norm": 0.28903868794441223
+    },
+    {
+      "step": 17,
+      "retained_norm": 0.28510692715644836
+    },
+    {
+      "step": 18,
+      "retained_norm": 0.285331130027771
+    },
+    {
+      "step": 19,
+      "retained_norm": 0.26896658539772034
+    }
+  ],
+  "nfe": 45,
+  "rgb": "61109e281adcff01f7dc3b87b32f1e5f2255ddb860957b3a4858a784836d4fbb",
+  "seconds": 28.63153009999951,
+  "peak_mib": 6025.92431640625,
+  "finished": "2026-12-20T10:59:28+08:00"
+}

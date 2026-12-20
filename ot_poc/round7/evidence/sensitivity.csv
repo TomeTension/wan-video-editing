@@ -1,0 +1,85 @@
+﻿contrast,tolerance,n,names,mean_B_change
+mask_vs_frame,0.01,0,,
+mask_vs_frame,0.03,1,s101,-0.02387641696585885
+mask_vs_frame,0.05,1,s101,-0.02387641696585885
+mask_vs_frame,0.1,1,s101,-0.02387641696585885
+mask_vs_shift_frame,0.01,1,s101,0.01940657634571674
+mask_vs_shift_frame,0.03,1,s101,0.01940657634571674
+mask_vs_shift_frame,0.05,1,s101,0.01940657634571674
+mask_vs_shift_frame,0.1,1,s101,0.01940657634571674
+frame_vs_scalar,0.01,3,car-shadow s101 s102,-0.0007658327506402755
+frame_vs_scalar,0.03,4,car-turn car-shadow s101 s102,0.0014363736035103991
+frame_vs_scalar,0.05,4,car-turn car-shadow s101 s102,0.0014363736035103991
+frame_vs_scalar,0.1,4,car-turn car-shadow s101 s102,0.0014363736035103991
+mask_vs_fixed4,0.01,3,car-turn car-shadow s101,0.0009408629434782082
+mask_vs_fixed4,0.03,4,car-turn car-shadow s101 s102,0.002312691676100015
+mask_vs_fixed4,0.05,4,car-turn car-shadow s101 s102,0.002312691676100015
+mask_vs_fixed4,0.1,4,car-turn car-shadow s101 s102,0.002312691676100015
+mask_vs_timing_swap,0.01,3,car-shadow s101 s102,-0.017561935486049268
+mask_vs_timing_swap,0.03,4,car-turn car-shadow s101 s102,-0.022818785248539253
+mask_vs_timing_swap,0.05,4,car-turn car-shadow s101 s102,-0.022818785248539253
+mask_vs_timing_swap,0.1,4,car-turn car-shadow s101 s102,-0.022818785248539253
+mask_vs_T2,0.01,1,car-shadow,-0.11060784517231526
+mask_vs_T2,0.03,2,car-shadow s101,-0.08791002126438674
+mask_vs_T2,0.05,3,car-turn car-shadow s101,-0.09400085577732364
+mask_vs_T2,0.1,4,car-turn car-shadow s101 s102,-0.08629446965867318
+mask_vs_scalar,0.01,1,s101,-0.022874521721235608
+mask_vs_scalar,0.03,1,s101,-0.022874521721235608
+mask_vs_scalar,0.05,1,s101,-0.022874521721235608
+mask_vs_scalar,0.1,1,s101,-0.022874521721235608
+mask_vs_stop,0.01,0,,
+mask_vs_stop,0.03,1,s101,-0.01131787230399628
+mask_vs_stop,0.05,1,s101,-0.01131787230399628
+mask_vs_stop,0.1,1,s101,-0.01131787230399628
+stop_vs_T2,0.01,1,s101,-0.054511276721523894
+stop_vs_T2,0.03,1,s101,-0.054511276721523894
+stop_vs_T2,0.05,1,s101,-0.054511276721523894
+stop_vs_T2,0.1,1,s101,-0.054511276721523894
+fixed4_vs_T2,0.01,1,car-shadow,-0.09759156031878835
+fixed4_vs_T2,0.03,2,car-shadow s101,-0.08016391607513473
+fixed4_vs_T2,0.05,2,car-shadow s101,-0.08016391607513473
+fixed4_vs_T2,0.1,4,car-turn car-shadow s101 s102,-0.08827475955118069
+frame_vs_shift_frame,0.01,1,s101,0.04434171457781666
+frame_vs_shift_frame,0.03,1,s101,0.04434171457781666
+frame_vs_shift_frame,0.05,1,s101,0.04434171457781666
+frame_vs_shift_frame,0.1,1,s101,0.04434171457781666
+scalar_vs_T2,0.01,1,s101,-0.0433288012403501
+scalar_vs_T2,0.03,1,s101,-0.0433288012403501
+scalar_vs_T2,0.05,1,s101,-0.0433288012403501
+scalar_vs_T2,0.1,1,s101,-0.0433288012403501
+stop_vs_fixed,0.01,0,,
+stop_vs_fixed,0.03,2,car-turn s101,0.00830410090088507
+stop_vs_fixed,0.05,2,car-turn s101,0.00830410090088507
+stop_vs_fixed,0.1,2,car-turn s101,0.00830410090088507
+fixed4_vs_fixed,0.01,1,s101,-0.005339606634196192
+fixed4_vs_fixed,0.03,1,s101,-0.005339606634196192
+fixed4_vs_fixed,0.05,1,s101,-0.005339606634196192
+fixed4_vs_fixed,0.1,1,s101,-0.005339606634196192
+fixed_vs_T2,0.01,0,,
+fixed_vs_T2,0.03,1,s101,-0.05770478605573304
+fixed_vs_T2,0.05,1,s101,-0.05770478605573304
+fixed_vs_T2,0.1,1,s101,-0.05770478605573304
+late_red_vs_T2,0.01,0,,
+late_red_vs_T2,0.03,1,s101,-0.11032939937207065
+late_red_vs_T2,0.05,2,s101 s102,-0.09519943820232357
+late_red_vs_T2,0.1,3,car-shadow s101 s102,-0.122562649912008
+late_red_mask_vs_mask,0.01,1,s101,0.0049917521195153025
+late_red_mask_vs_mask,0.03,2,s101 s102,-0.0057499394870120235
+late_red_mask_vs_mask,0.05,2,s101 s102,-0.0057499394870120235
+late_red_mask_vs_mask,0.1,3,car-shadow s101 s102,-0.01816853917683921
+late_red_mask_vs_late_red,0.01,1,s101,0.05595714973116839
+late_red_mask_vs_late_red,0.03,4,car-turn car-shadow s101 s102,0.02520820814034802
+late_red_mask_vs_late_red,0.05,4,car-turn car-shadow s101 s102,0.02520820814034802
+late_red_mask_vs_late_red,0.1,4,car-turn car-shadow s101 s102,0.02520820814034802
+red_vs_T2,0.01,0,,
+red_vs_T2,0.03,0,,
+red_vs_T2,0.05,0,,
+red_vs_T2,0.1,0,,
+red_mask_vs_red,0.01,1,s102,0.007099134920131256
+red_mask_vs_red,0.03,4,car-turn car-shadow s101 s102,0.01160214514483443
+red_mask_vs_red,0.05,4,car-turn car-shadow s101 s102,0.01160214514483443
+red_mask_vs_red,0.1,4,car-turn car-shadow s101 s102,0.01160214514483443
+red_mask_vs_mask,0.01,0,,
+red_mask_vs_mask,0.03,0,,
+red_mask_vs_mask,0.05,0,,
+red_mask_vs_mask,0.1,0,,

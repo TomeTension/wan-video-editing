@@ -1,0 +1,19 @@
+{
+  "scene": "car-shadow",
+  "k": 5,
+  "nfe": 13,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "forks": {
+    "B": "4ca242ec4bf03f01d2016c1fb4a6c1eec6a121b16dc4e6d5bc90fb44c7db91bb",
+    "R": "ca7055ab6eb7444f6244c2f6f5b37771f6030e19d52335b8cd13d8121c342f82",
+    "W": "176925071d044fdffc30c12ff5c7be3f8b0cf28aeb5da51714dbbaaa2512e7e4"
+  },
+  "maps": {
+    "B": "4eaf3cd0982e99ea12918280aa265c5f4329238af356550d988c6686239e96a1",
+    "R": "55a273b30b15361e0db20886cc67a9fa9c0f5f1be028a4767b6a7d39acebe144"
+  },
+  "mean_absolute_difference": 0.09160622209310532,
+  "seconds": 11.989820700000564,
+  "finished": "2026-12-20T06:29:12+08:00",
+  "peak_mib": 6018.14697265625
+}

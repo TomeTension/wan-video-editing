@@ -1,0 +1,50 @@
+{
+  "round": 10,
+  "created_bj": "2026-12-20 06:40",
+  "scope": "Noise replication on the same five inputs. R9 first car observed. Additional seeds excluded from all earlier decisions. No change to text, sampler, threshold, gain, or mask geometry.",
+  "sources": [
+    "car-turn",
+    "car-shadow",
+    "s101",
+    "s102",
+    "s103"
+  ],
+  "seeds": [
+    43,
+    44,
+    45,
+    46
+  ],
+  "replay": [
+    [
+      "car-turn",
+      42
+    ]
+  ],
+  "prefix": "B with the R6 event recomputed from each source and seed. Fallback BU if no valid event. No saved map from another seed.",
+  "arms": [
+    "W0",
+    "BU",
+    "BM",
+    "RU",
+    "RM",
+    "H",
+    "C",
+    "stop"
+  ],
+  "q": 1,
+  "controls": {
+    "BU": "d = bright - white",
+    "BM": "M*d",
+    "RU": "c = red - white",
+    "RM": "M*c",
+    "H": "c + M*(d-c)",
+    "C": "M*c + d-c, with d-c formed first",
+    "stop": "zero edit after k incl k",
+    "W0": "zero edit from step zero"
+  },
+  "main": "Pre-specified comparisons BM/BU, H/BU, H/BM on exterior absolute red-axis error B against source RGB and change in net gain. Mechanism C/BU and RM/RU. RU/BU and H/RU measure switching alternative. Report ITT, directional pair and common triple, including weak baseline, weak edit, strength mismatch and no-event. First run seed 42 car-turn for byte equality only, exclude from statistics.",
+  "eligibility": "W0 bg PSNR >= 15, both R>0 and net G>=.05, |Ga/Gb-1|<=.05. Common triple requires all three successful and max/min<=1.05. Require primary comparisons at fixed q=1. No selecting on background. Include every seed even if unmatched in the fixed-dose table.",
+  "analysis": "Average within each input first. No pooling across G regimes without denominators. B+/B- and pad8, fidelity, flicker, W0-relative B, net G, W0 quality, common-match BM/B/U/H. Report how often signs repeat in a scene over four seeds. Do not infer effect on new scenes from more noise draws.",
+  "decision": "Support H as a candidate over BU only if >=3 inputs each have >=2 eligible H/BU pairs, mean B decreases on >=3 of these inputs and is lower across all source means. Prefer BM over the extra forward pass unless H also wins on >=3 eligible common-triple scene means. Separate confirmed result from exploratory mechanism. Include independent inputs in R11 regardless of outcome."
+}

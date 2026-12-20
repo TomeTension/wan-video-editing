@@ -1,0 +1,15 @@
+{
+  "eta": 2.8375,
+  "first_off": 4,
+  "seed": 42,
+  "cfg": 5.0,
+  "astd": false,
+  "rgb": "1b6e45649c40daea27b4d6c15ae3b07ac587f4406745eda8fce40dcd00889ce6",
+  "source": "4c0cb5d0c6512dc714da60c854005db61aca2c129cd71890392e310dda008f74",
+  "noise": "f3df781d0727e030622f780a855b4d64a4074c16db6d5da947ae5c983cced3f0",
+  "control": "c4cc39d83df8e9dfa97d19ccc77662c60377607e54ca87486617b9cb2aea94a8",
+  "new_calls": 44,
+  "standalone": 44,
+  "alias": null,
+  "seconds": 26.84133230000043
+}

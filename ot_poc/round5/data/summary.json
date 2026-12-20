@@ -1,0 +1,79 @@
+{
+  "comparisons": [
+    {
+      "step": 4,
+      "w": 0.9377644432910771,
+      "b": 0.04699371209984867,
+      "ray_mid": 0.704299429214198,
+      "grid_mid": 0.01792544412144562,
+      "input_drop_pct": 97.45485465728045,
+      "old_fit_pct": 24.285253247454843,
+      "ray_fit_pct": 23.67594384488814,
+      "grid_fit_pct": 23.61340051036053,
+      "grid_gain_old_pp": 0.6718527370943111,
+      "grid_gain_ray_pp": 0.06254333452760386,
+      "grid_gain_old_pct": 2.7665049659909235,
+      "grid_move": 0.8395852455321213,
+      "grid_cos": 0.5433921847303896,
+      "grid_metric": 0.30094326973129465
+    },
+    {
+      "step": 5,
+      "w": 0.9514443106349408,
+      "b": 0.020857753709130226,
+      "ray_mid": 0.7031451474503847,
+      "grid_mid": 0.014983479274421216,
+      "input_drop_pct": 97.86907734075226,
+      "old_fit_pct": 39.8196394920267,
+      "ray_fit_pct": 37.09014360394701,
+      "grid_fit_pct": 36.54708127079619,
+      "grid_gain_old_pp": 3.272558221230515,
+      "grid_gain_ray_pp": 0.5430623331508233,
+      "grid_gain_old_pct": 8.218452660491305,
+      "grid_move": 0.8522815383689997,
+      "grid_cos": 0.5231206965825432,
+      "grid_metric": 0.2781612451308157
+    },
+    {
+      "step": 11,
+      "w": 0.9619004611853127,
+      "b": 0.003377076971895283,
+      "ray_mid": 0.7006375505995893,
+      "grid_mid": 0.023569042850396307,
+      "input_drop_pct": 96.63605771197584,
+      "old_fit_pct": 57.40952984207789,
+      "ray_fit_pct": 52.10177025928532,
+      "grid_fit_pct": 52.23082743502757,
+      "grid_gain_old_pp": 5.178702407050317,
+      "grid_gain_ray_pp": -0.12905717574225317,
+      "grid_gain_old_pct": 9.02063197747115,
+      "grid_move": 0.885004260302005,
+      "grid_cos": 0.4663015495462693,
+      "grid_metric": 0.24957843411953162
+    }
+  ],
+  "targets": {
+    "fit_lt": 0.1,
+    "move_lt": 0.5,
+    "cos_gt": 0.9,
+    "metric_range": [
+      0.8,
+      1.2
+    ]
+  },
+  "steps": [
+    4
+  ],
+  "reasons": [
+    "nonlinear_preview"
+  ],
+  "accepted": 0,
+  "nfe": 65,
+  "live_seconds": 38.105906400000094,
+  "archive_nfe": 9,
+  "archive_seconds": 5.074618099999498,
+  "npy_hash_equal": true,
+  "mp4_hash_equal": true,
+  "changed_pixels": 0,
+  "max_channel_delta": 0
+}

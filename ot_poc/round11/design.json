@@ -1,0 +1,35 @@
+{
+  "round": 11,
+  "created_bj": "2026-12-20 06:47",
+  "sources": [
+    "k00",
+    "k09",
+    "k11",
+    "k15",
+    "k18",
+    "k19",
+    "k20"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "replay": [],
+  "arms": [
+    "W0",
+    "BU",
+    "BM",
+    "RU",
+    "RM",
+    "H",
+    "C",
+    "stop"
+  ],
+  "q": 1,
+  "source_record": "selection.json and SOURCES.md. Inputs locked before rendering. No R10 outcomes seen. Same protocol as R10. Every scene retained including multisubject and weak controls.",
+  "scope": "Assess transfer of BM and H vs BU, H vs BM. Same solver, prompts, gain, trigger and masks. Same R6 fixed dose, 17 consecutive frames, RGB input crop, no labels inside sampler. Ground-truth masks define crop beforehand and metrics afterward. Include W0-relative exterior error and report on other labeled vehicles and on unlabelled background (id 0).",
+  "eligibility": "W0 exterior PSNR >=15 dB, R>0 and G>=.05 for both arms, |Ga/Gb-1| <= .05. Common triple uses max/min<=1.05 for BU,BM,H. Include weak pairs in fixed-dose diagnostics with labels. Mark if another labeled vehicle group has higher G than the intended car when its area >= 1% of clip.",
+  "analysis": "Count distinct sources first. All-seed scene means then equal weight per scene. Report eligible scene means and number of successful seeds, never treat seeds as independent sources. Sign direction and sensitivity by reference and error sign. Explain limitations of fixed-pixel scores for moving and multiply-occluded traffic.",
+  "decision": "External support for reduction vs BU requires at least four of seven scenes with two or more matched seeds and a strict majority of those scene means directionally favorable, plus a lower mean over all seven. H replaces equal-cost BM only if the same condition holds versus BM on jointly matched BU,BM,H triples. If baseline G or W0 reconstruction often fails, report applicability before method ranking. No dosing changes, inference mask or tuning on this set."
+}

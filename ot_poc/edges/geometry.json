@@ -1,0 +1,9 @@
+{
+  "nfe": 75,
+  "seconds": 41.57708389999971,
+  "stable": {
+    "0.03": true
+  },
+  "selected_tau": 0.03,
+  "matched": true
+}

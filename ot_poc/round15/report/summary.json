@@ -1,0 +1,37 @@
+{
+  "main_A": {
+    "mode": "main",
+    "requested": "A",
+    "map": "M",
+    "pool": "pair",
+    "n": 5,
+    "target": 0.1783402022613088,
+    "other": 0.12380200574140347,
+    "sel": 0.054538196519905345,
+    "auc": 0.6092840744059785,
+    "wins": 4
+  },
+  "reworded_B": {
+    "mode": "reverse",
+    "requested": "B",
+    "map": "M",
+    "pool": "pair",
+    "n": 5,
+    "target": 0.12414443830372066,
+    "other": 0.047649476679918715,
+    "sel": 0.0764949616238019,
+    "auc": 0.597127567146606,
+    "wins": 4
+  },
+  "dual": 3,
+  "binding_screen": true,
+  "nfe": 176,
+  "by_mode": {
+    "main": 56,
+    "reverse": 40,
+    "mirror": 40,
+    "balanced": 40
+  },
+  "seconds": 192.30776869996043,
+  "peak_mib": 5758.47802734375
+}

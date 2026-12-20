@@ -1,0 +1,37 @@
+{
+  "cross": {
+    "predictor": "C2",
+    "truth": "C0",
+    "r_source": 10.433233528431742,
+    "r_target": 11.274783835944675,
+    "r_ratio": 0.92535996079765,
+    "p_norm": 0.4709057545934466,
+    "m_norm": 3.171041713134075,
+    "fit_error": 0.2774364783782613,
+    "move_error": 0.9864380871953475,
+    "cosine": 0.16495652193691593,
+    "p_over_m": 0.14850191110479918,
+    "triangle_bound": 0.8361737363761688,
+    "norm_bound": 0.8514980888952008,
+    "true_move_cos": 0.1643722481625818,
+    "anchor_error_over_r": 0.005643304043515693,
+    "guard_error_over_r": 0.0029003972758454804,
+    "inside_over_r": 0.003916260383744218,
+    "outside_over_r": 0.27740883626794977,
+    "outside_energy_frac": 0.999800741896481
+  },
+  "reference": {
+    "B2_source_minus_white": 3.3837212254688755e-05,
+    "reference_cross": 3.3837212254687535e-05,
+    "closure": 1.2197274440461925e-18
+  },
+  "trajectory": {
+    "latent_cells": 8960,
+    "inside": 2529,
+    "rho": 0.28225446428571427,
+    "pixel_fraction": 0.2823609424238445,
+    "threshold": 0.49932420591768295,
+    "first_event": 4
+  },
+  "nfe": 0
+}

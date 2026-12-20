@@ -1,0 +1,39 @@
+{
+  "new_calls": 147,
+  "prefix_new_calls": 0,
+  "cache_hits": 12,
+  "plan": {
+    "scene": "car-shadow",
+    "event": 5,
+    "last_prefix": 2,
+    "prefix": 9,
+    "event_red_and_probes": 0,
+    "suffix": {
+      "timing_swap": 51
+    },
+    "red_base": 58,
+    "new_min": 118,
+    "red_mask_extra_if_both": "3*(19-k_red) if triggered, else 0",
+    "max_extra_if_both": 51
+  },
+  "bright_event": 5,
+  "checked_support": [
+    0.40729280005096224,
+    0.3892179938576239,
+    0.3522447737776908
+  ],
+  "seconds": 89.35015489999932,
+  "requested": [
+    "timing_swap",
+    "red",
+    "red_mask"
+  ],
+  "executed": [
+    "timing_swap",
+    "red",
+    "red_mask"
+  ],
+  "probe": false,
+  "version": "9b9adffbd89fa9f04acdcc0ba411fc1a78c8e094d8dfd840db5b9e977400b1fb",
+  "peak_mib": 6015.90673828125
+}

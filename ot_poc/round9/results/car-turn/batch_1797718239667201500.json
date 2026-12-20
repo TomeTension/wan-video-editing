@@ -1,0 +1,19 @@
+{
+  "scene": "car-turn",
+  "k": 3,
+  "nfe": 9,
+  "stamp": "d015ebc4e0fd99104b6a6035d6f4d63c285ee7b4ac377b460d1c5ab1636fb048",
+  "forks": {
+    "B": "59dd80b2cadd0321d2c89faa362f1a2d06804e173eba607467576f7e3e20a58a",
+    "R": "2a6f56b0fee2b9a634e3fba345e0bb5383e9bf90f0bc18af9c6ab15e6dcf44c8",
+    "W": "aa02350c47521bf7877b4672ee7c588604ce089f807825e946198a21db3a32ee"
+  },
+  "maps": {
+    "B": "7192bf3a98ece00edbb0c9c252b8e48db6c946790e6d885af2e8e26d03b3d364",
+    "R": "ebd4f1734e9fefc502f6ba3945767a821ff7dc138bb191812c8f4f1e99730e3d"
+  },
+  "mean_absolute_difference": 0.02692435123026371,
+  "seconds": 9.855928400000266,
+  "finished": "2026-12-20T06:10:39+08:00",
+  "peak_mib": 5752.71240234375
+}

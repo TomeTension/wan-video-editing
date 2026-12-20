@@ -1,0 +1,41 @@
+{
+  "phase": "grid",
+  "partial": false,
+  "plan": "536be0b1db8e80cff27e9bf12bbd61a520a129b382c65c76de2814cef5b1b3fd",
+  "paired": 2,
+  "reversals": 2,
+  "scenes": [
+    "car-shadow",
+    "s101"
+  ],
+  "new": {
+    "count": 101,
+    "calls": 5148,
+    "seconds": 3220.647871999965
+  },
+  "peak_mib": 6011.00927734375,
+  "stages": {
+    "verify": {
+      "count": 1,
+      "calls": 48,
+      "seconds": 30.3980561999997
+    },
+    "grid": {
+      "count": 80,
+      "calls": 3840,
+      "seconds": 2421.5401870999704
+    },
+    "BG": {
+      "count": 20,
+      "calls": 1260,
+      "seconds": 768.7096286999949
+    },
+    "refine": {
+      "count": 0,
+      "calls": 0,
+      "seconds": 0
+    }
+  },
+  "max_gram_error": 1.1643623323172253e-08,
+  "fallback": 0
+}

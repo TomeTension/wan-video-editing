@@ -1,0 +1,20 @@
+{
+  "created": "2026-12-20 11:44 +08:00",
+  "inputs": [
+    "k00",
+    "k09",
+    "k11",
+    "k15",
+    "k18",
+    "k19",
+    "k20"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "scope": "Post-hoc diagnostic added after k00 seed 42 cross finished. No edits to the endpoint protocol. For all 21 previously sampled input/noise contexts, evaluate whether threshold inflation persists at the old first updated state.",
+  "calls": "At x0 verify N step 0 with three predictions. Reuse O cached v0,d0 to produce x1O. At x1O evaluate N white and bright only. S1N(x1N) and O supports come from R13 and R11. Five actual transformer calls per case.",
+  "metrics": "tau=0.6*(S0+S1). tau_mixed uses N contrast at x0 and x1O. Report tau_mixed - tau_old and tau_new - tau_mixed. This is an ordered decomposition, not a unique attribution. Also compare same-state N/O contrast cosine and norm ratio at steps 0 and 1. No frame labels, threshold tuning or generation."
+}
